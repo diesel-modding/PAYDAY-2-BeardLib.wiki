@@ -1,4 +1,4 @@
-ScriptData is the base class that is used by the classes such as EnvironmentData, SequenceData and ContinentData. This page will detail the base functions and how to use them which will also apply to the classes mentioned above that inherit these functions. On its own, this class will not function as the `ProcessScriptData` function does nothing.
+ScriptData is the base class that is used by the classes such as EnvironmentData, SequenceData and ContinentData. This page will detail the base functions and how to use them which will also apply to the classes mentioned above that inherit these functions. On its own, this class will not function as the `ProcessScriptData` function is empty and should be modified by classes that inherit this class.
 
 # Functions
 
@@ -28,3 +28,25 @@ This function is used to make new mods that modify ScriptData files. All the dat
 #### Optional
 * `priority` This is a number that defines the priority of the mod, meaning that it will modify a file before another that has a lower priority.
 * `use_callback` This is a function which will be called at the application of a mod to determine if the mod should be applied or not. Function should return a boolean, true = apply mod, false = don't apply mod.
+
+## ScriptData:IsModRegistered(ModID)
+
+This function will return a boolean stating if a mod of a certain ID has been registered.
+* `ModID` The ID of the mod that has been registered using `CreateMod`
+
+## ScriptData:GetScriptDataMods(fileKey, extKey)
+
+This will return a table containing a sorted (by priority) list of mods that modify the ScriptData file with the passed file path and extension
+* `fileKey` This is the Idstring():key() representation of the file path that is modified by the mods you are looking for.
+* `extKey` This is the Idstring():key() representation of the extension of the file path that is modified by the mods you are looking for. (Optional if class has a valid `_extension` parameter)
+
+## ScriptData:ParseJsonData(section_data)
+
+This function Registers a mod with the data taken from `section_data`.
+* `section_data` This is a lua table that has mod data that should be taken from a json file
+
+## ScriptData:WriteJsonData(ModID, save_path)
+
+This function writes the data of the mod with ID `ModID` to a file with path `save_path` in a way that can be read by BeardLib's automatic JsonMod reader to register the mod.
+* `ModID` Is the ID of the mod you wish to save
+* `save_path` Is the string representation of the file you wish to save the data to. (Will overwrite existing data in the file and should include extension)
