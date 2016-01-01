@@ -11,13 +11,15 @@ This function will add a mod to a unit in the continent file modified by the mod
 * `UnitName` the name_id parameter of the unit which you want to modify
 * `data` the data which should be merged with the unit_data of the unit with name_id `UnitName`
 
-The Unit mod will be added to the table 'UnitMods' in the data of the mod. With the index `UnitName` which equals the table `data`. Which can be included at the creation of the mod.
+The Unit mod will be added to the table 'UnitMods' in the data of the mod before application. With the index `UnitName` which equals the table `data`. Which can be included at the creation of the mod.
 
 ## ContinentData:AddUnit(ModID, data)
 
 This function will add a unit to the continent file modified by the mod with ID `ModID`.
 * `ModID` the ID of the mod which this Unit will by added to.
 * `data` the lua table which includes the data for the new unit
+
+The new unit will be added to the table 'NewUnits' in the data of the mod before application. Which can be included at the creation of the mod.
 
 ### `data` parameters
 * `continent` name of the continent that the unit is applied to
@@ -47,3 +49,10 @@ ContinentData:AddUnit("ContinentTest", {
 })
 ```
 This example will add the unit 'units/payday2/props/gen_prop_container/gen_prop_container' to the middle of the main building in Slaughterhouse and will run the sequence 'var_set_color_green'.
+
+## ContinentData:RemoveUnit(ModID, name)
+
+This function will remove a particular unit from the continent file modified by the mod with ID `ModID`.
+* `ModID` the ID of the mod this modification will be added to.
+* `name` the name_id of the unit that should be removed from the continent file
+
