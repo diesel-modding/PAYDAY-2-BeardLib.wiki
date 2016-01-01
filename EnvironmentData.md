@@ -23,6 +23,8 @@ This function will add a new modification of a parameter in the Environment file
 * `paramPath` is the string representation of the parameters 'path' that should be modified.
 * `newValue` is the value that the parameter of path `paramPath` should be modified to have.
 
+The parameter value is added to the table `ParamMods` in the mod with ID `ModID`, which you create immediately with your param mods when you create your mod.
+
 ### Example
 ```lua
 EnvironmentData:AddParamMod("TestMod", "others/sun_ray_color", Vector3(0.7, 0.5, 0.5))
@@ -45,10 +47,14 @@ This function will a new 'group' of parameters with data `data` to the Environme
 * `groupPath` This is the path that the group should be created at.
 * `data` The initial data that should be in the created group. Must include a `_meta` parameter
 
+The parameter value is added to the table `NewGroups` in the mod with ID `ModID`, which you create immediately with your param mods when you create your mod.
+
 ## EnvironmentData:AddNewParam(ModID, groupPath, name, value)
 
 This function will create a new parameter to the environment file modified by mod with ID `ModID` in the group of path `groupPath` with the name `name` and the value `value`.
 * `ModID` is the ID of the mod you wish to add this new parameter to
 * `groupPath` is the path of the group the parameter should be added to
 * `name` the name of the new parameter
-* `value` the value of the new paramater
+* `value` the value of the new parameter
+
+The parameter value is added to the table `NewGroups` in the mod with ID `ModID`, which you create immediately with your param mods when you create your mod.
