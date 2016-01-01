@@ -11,6 +11,8 @@ This function will add a sequence modification of the sequence with name `Sequen
 * `SequenceName` the name of the sequence that should be modified
 * `data` is a lua table which contains the data which should be merged with the sequence, overwriting any variables that overlap.
 
+The sequence mod is added to the table `SequenceMods` in the data of the mod of ID `ModID`. This table can be included on mod creation if you would like to skip using this function.
+
 ### Optional data variables
 Variables that can be included in the `data` table
 * `NewElements`  this is a table that can be included to add table elements to the sequence. Tables in the `NewElements` with a number index will be inserted at the end of the existing tables with number indexes. If it has a string index it will attempt to insert it and will overwrite any variable with the same index.
@@ -38,3 +40,11 @@ ElementMods = {
 }
 ```
 This will modify the table with name "'g_drill'" to have the variable `enabled` have the value of `true`
+
+## SequenceData:AddSequence(ModID, data)
+
+This function will add a sequence to the sequence_manager file that the mod of ID `ModID` modifies.
+* `ModID` is the ID of the mod which you want to add this modification to
+* `data` this is a lua table which will be inserted as a sequence. Must include the base paramaters of a sequence such as '_meta'
+
+The new sequence is added to the table `NewSequences` in the data of the mod of ID `ModID`. This table can be included on mod creation if you would like to skip using this function.
