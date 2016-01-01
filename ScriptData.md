@@ -52,3 +52,8 @@ This function Registers a mod with the data taken from `section_data`.
 This function writes the data of the mod with ID `ModID` to a file with path `save_path` in a way that can be read by BeardLib's automatic JsonMod reader to register the mod.
 * `ModID` Is the ID of the mod you wish to save
 * `save_path` Is the string representation of the file you wish to save the data to. (Will overwrite existing data in the file and should include extension)
+
+## ScriptData:GetMod(ModID)
+
+This function will return the data of the mod with ID `ModID`
+* `ModID` the ID of the mod you want to get.
