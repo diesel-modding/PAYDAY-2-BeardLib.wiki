@@ -26,7 +26,7 @@ This function will create a new menu, not a node a menu. As in 'start_menu' or '
 * `init_node : align_line` 
 * `init_node : back_callback` string representation of the function that should be called upon leaving the node. (Should be a function in the callback_handler used by the menu)
 * `init_node : gui_class` string representation of the class which should be used to form the gui of the node (Defaut is "MenuNodeMainGui")
-* `init_node : menu_components` string which contains a list of the components which should be shown in the menu, separated with a space 
+* `init_node : menu_components` string which contains a list of the components which should be shown in the menu (separated with a space) 
 * `init_node : modifier` string representation of the class(es) that should be used as the 'modifier' of the node (separated using a space)
 * `init_node : refresh` string representation of the class(es) that should be used as the 'refresh' object of the node (separated using a space)
 * `init_node : topic_id` string which is the ID of the topic of the node
@@ -45,15 +45,21 @@ This will create a node in the menu with the name `MenuName` and the parameters 
 
 * `name` name of the node (Required)
 * `align_line`
-* `back_callback`
-* `gui_class`
-* `menu_components`
-* `modifier`
-* `refresh`
+* `back_callback` string representation of the function to be called when leaving the node
+* `gui_class` string representation of the class that should be used to create the gui of the node (Default = "MenuNodeGui")
+* `menu_components` string which contains a list of the components which should be shown in the menu (separated with a space) 
+* `modifier` string representation of the class(es) that should be used as the 'modifier' of the node (separated using a space)
+* `refresh` string representation of the class(es) that should be used as the 'refresh' object of the node (separated using a space)
 * `stencil_align`
 * `stencil_image`
-* `topic_id`
-* ``
-* ``
-* ``
+* `topic_id` string which is the ID of the topic of the node
+* `type` string representation of the class that should be used to create the node (Default = "CoreMenuNode.MenuNode")
+* `update` string representation of the class(es) that should be used as the 'update' object of the node (separated using a space)
+* `scene_state` the scene in MenuSceneManager that should be used for the node
+* `merge_data` table which contains any data that you wish to be merged with the parameters of the node
+* `legends` table containing any legends you wish to be added to the node
+* `legends :: name` name of the legend
+* `legends :: pc` bool that determines if it should be shown when using a keyboard (Default is false)
+* `legends :: visible_callback` string representation of a function which would return a bool that determines if the legend is visible
+* `callback_overwrite` string representation of the class that should overwrite the menu's default callback handler
 
