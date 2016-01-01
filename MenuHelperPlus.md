@@ -34,3 +34,20 @@ This function will create a new menu, not a node a menu. As in 'start_menu' or '
 * `init_node : legends :: name` name of the legend
 * `init_node : legends :: pc` bool that determines if it should be shown when using a keyboard (Default is false)
 * `init_node : legends :: visible_callback` string representation of a function which would return a bool that determines if the legend is visible
+
+## MenuHelperPlus:NewNode(MenuName, params)
+
+This will create a node in the menu with the name `MenuName` and the parameters `params`
+* `MenuName` This is the **name** of the menu you wish to create the node in. (Defaults to "menu_main" at the menu and "menu_pause" when in-game)
+* `params` table of variables that are used to create the node
+
+### `params` parameters
+
+#### Required
+* ``
+* ``
+* ``
+* ``
+* ``
+
+#### Optional
