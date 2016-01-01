@@ -1,13 +1,27 @@
 EnvironmentData is a class which inherits the class [ScriptData](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/ScriptData) so everything in `ScriptData` also applies here. The functions here are all in reference to ScriptData files with the extension `environment`.
 
+BeardLib has a default instantiation of this class under `BeardLib.ScriptData.Environment`. So this should be used as the object to call these functions on, unless you are creating your own instantiation of this class.
+
+'path' will be mentioned throughout this page. This is a string of the _meta's (and the name of the parameter if the path is referencing a parameter).
+For Example:
+```lua
+"_meta": "sky_orientation",
+"1": {
+    "_meta": "param",
+    "key": "rotation",
+    "value": 0.0
+}
+```
+Will have a path of "sky_orientation/rotation"
+
 # Functions
 
 ## EnvironmentData:AddParamMod(ModID, paramPath, newValue)
 
 This function will add a new modification of a parameter in the Environment file modified by the mod of ID `ModID`.
-* `ModID` is the ID of a registered mod that this parameter mod should be added to
-* `paramPath` is the string representation of the parameters 'path' that should be modified
-* `newValue` is the value that the parameter of path `paramPath` should be modified to have
+* `ModID` is the ID of a registered mod that this parameter mod should be added to.
+* `paramPath` is the string representation of the parameters 'path' that should be modified.
+* `newValue` is the value that the parameter of path `paramPath` should be modified to have.
 
 ### Example
 ```lua
@@ -23,3 +37,10 @@ This function will add multiple parameter mods. Similar to `AddParamMod` except 
     [paramPath] = newValue
 }
 ```
+
+## EnvironmentData:AddNewGroup(ModID, groupPath, data)
+
+This function will a new 'group' of parameters with data `data` to the Environment file that the mod of ID `ModID` modifies with the path `groupPath`.
+* `ModID` The ID of the mod that you wish to add this modification to.
+* `groupPath` This is the path that the group should be created at.
+* `data` The initial data that should be in the created group.
