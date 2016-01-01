@@ -43,4 +43,4 @@ This function will add multiple parameter mods. Similar to `AddParamMod` except 
 This function will a new 'group' of parameters with data `data` to the Environment file that the mod of ID `ModID` modifies with the path `groupPath`.
 * `ModID` The ID of the mod that you wish to add this modification to.
 * `groupPath` This is the path that the group should be created at.
-* `data` The initial data that should be in the created group.
+* `data` The initial data that should be in the created group. Must include a `_meta` parameter
