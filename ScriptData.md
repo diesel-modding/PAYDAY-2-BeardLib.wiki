@@ -20,7 +20,7 @@ This is the function that the registered hook (Mentioned above) calls when it re
 This function is used to make new mods that modify ScriptData files. All the data for a mod can be passed along in this function if you don't want to use the seperate functions that add pieces of data to the mod.
 * `data` is a lua table that contains data for the creation of the mod
 
-### data parameters
+### `data` Parameters
 
 #### Required
 * `ID` This is the ID of the mod that is being created, this must be unique
