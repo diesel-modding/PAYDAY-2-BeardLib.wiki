@@ -1,4 +1,4 @@
-ContinentData is a class which inherits the class [ScriptData](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/ScriptData) so everything in `ScriptData` also applies here. The functions here are all in reference to ScriptData files with the extension `sequence_manager`.
+SequenceData is a class which inherits the class [ScriptData](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/ScriptData) so everything in `ScriptData` also applies here. The functions here are all in reference to ScriptData files with the extension `sequence_manager`.
 
 BeardLib has a default instantiation of this class under `BeardLib.ScriptData.Sequence`. So this should be used as the object to call these functions on, unless you are creating your own instantiation of this class.
 
