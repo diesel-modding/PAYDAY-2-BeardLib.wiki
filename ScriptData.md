@@ -28,7 +28,7 @@ This function is used to make new mods that modify ScriptData files. All the dat
 * `extension` This is the string representation of the extension of the ScriptData that you wish to modify. This parameter is optional if the class has a `_extension` parameter which means that it can only modify ScriptData of that extension
 
 #### Optional
-* `priority` This is a number that defines the priority of the mod, meaning that it will modify a file before another that has a lower priority.
+* `priority` This is a number that defines the priority of the mod, meaning that it will modify a file before another that has a lower priority. (Default is 0)
 * `use_callback` This is a function which will be called at the application of a mod to determine if the mod should be applied or not. Function should return a boolean, true = apply mod, false = don't apply mod.
 
 ## ScriptData:IsModRegistered(ModID)
