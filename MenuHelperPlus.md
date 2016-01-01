@@ -43,11 +43,17 @@ This will create a node in the menu with the name `MenuName` and the parameters 
 
 ### `params` parameters
 
-#### Required
-* ``
-* ``
+* `name` name of the node (Required)
+* `align_line`
+* `back_callback`
+* `gui_class`
+* `menu_components`
+* `modifier`
+* `refresh`
+* `stencil_align`
+* `stencil_image`
+* `topic_id`
 * ``
 * ``
 * ``
 
-#### Optional
