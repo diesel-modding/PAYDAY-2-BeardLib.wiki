@@ -1,4 +1,4 @@
-ScriptData is the base class that is used by the classes such as EnvironmentData, SequenceData and ContinentData. This page will detail the base functions and how to use them which will also apply to the classes mentioned above that inherit these functions. On its own, this class will not function as the `ProcessScriptData` function is empty and should be modified by classes that inherit this class.
+ScriptData is the base class that is used by the classes such as EnvironmentData, SequenceData and ContinentData. This page will detail the base functions and how to use them which will also apply to the classes mentioned above that inherit these functions. On its own, this class will not function as the `ProcessScriptData` function is empty and should be modified by classes that inherit this class. This class should be instantiated using the method `ScriptData:new(ID)`, with `ID` being the unique ID of this instance of the class.
 
 # Functions
 
