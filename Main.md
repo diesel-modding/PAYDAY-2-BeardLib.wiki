@@ -116,3 +116,7 @@ This is the hook that is first called when the game attempts to get some ScriptD
 ## (Hook) BeardLibProcessScriptData
 
 This hook should be used if you are processing the data in a particular way that the classes do not provide.
+
+## (Hook) GameSetupPauseUpdate
+
+This hook is called when the 'paused_update' is called in the GameSetup, so this can be used to update things when the game is paused, who would've though.
