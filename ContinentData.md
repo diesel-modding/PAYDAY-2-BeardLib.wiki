@@ -9,7 +9,7 @@ BeardLib has a default instantiation of this class under `BeardLib.ScriptData.Co
 This function will add a mod to a unit in the continent file modified by the mod with ID `ModID`.
 * `ModID` the ID of the mod which this modification will be added to.
 * `UnitName` the name_id parameter of the unit which you want to modify
-* `data` the data which should be merged with the unit_data of the unit with name_id `UnitName`
+* `data` the data which should be [merged](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/Main#tablemergebase_table-new_table) with the unit_data of the unit with name_id `UnitName`
 
 The Unit mod will be added to the table 'UnitMods' in the data of the mod before application. With the index `UnitName` which equals the table `data`. Which can be included at the creation of the mod.
 
