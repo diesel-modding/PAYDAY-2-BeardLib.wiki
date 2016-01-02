@@ -103,3 +103,8 @@ Possible variables for the inserted data are:
 * `path` string of the path of the variable (used for saving, so not needed unless save = true)
 
 ## (table) BeardLib.script_data_paths
+
+Table which contains tables of data that should be used for the shortcuts in the ScriptData converter.
+Possible variables:
+* `path` path of the folder that should be used. (Using / instead of \ and should include a / at the end)
+* `name` title to be displayed in the menu.
