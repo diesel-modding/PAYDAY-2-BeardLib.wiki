@@ -11,3 +11,4 @@ Welcome to the PAYDAY-2 BeardLib wiki!
 
 # Miscellaneous
 * [Main](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/Main)
+* [Environment Editor](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/Environment-Editor)
