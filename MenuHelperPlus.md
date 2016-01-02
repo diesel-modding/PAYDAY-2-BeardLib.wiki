@@ -189,3 +189,7 @@ Will create a keybinding button in the node of your choice with the parameters `
 * `params : button` default binding on the button (Default unbound)
 * `params : merge_data` table of data that should be merged with the table of parameters for the keybinding.
 * `params : position` index that the keybinding should be inserted at in the node.
+
+## MenuHelperPlus:GetMenus()
+
+returns the table of menus that have been created through MenuHelperPlus.
