@@ -1,6 +1,9 @@
 The ScriptData Converter can be found under Options -> BeardLib Main Menu -> ScriptData Converter. The initial opening of the menu will show shortcuts to different folders, such as your Documents or your active drives. Clicking on one of those will open that folder showing all the sub-folders and files with valid extensions (The full list can be found in the BeardLib.script_file_extensions table).
+
 Key:
+
 yellow = folder
+
 white = file
 
 When in a folder it will always show you three buttons that are above the folders.
