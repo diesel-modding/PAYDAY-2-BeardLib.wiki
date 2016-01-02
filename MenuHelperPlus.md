@@ -170,3 +170,22 @@ Will create a multi-choice item in the node of your choice with the parameters `
 * `params : merge_data` table of data that should be merged with the table of parameters for the multi-choice.
 * `params : enabled` bool to set whether the multi-choice is enabled or disabled.
 * `params : position` index that the multi-choice should be inserted at in the node.
+
+## MenuHelperPlus:AddKeybinding(params)
+
+Will create a keybinding button in the node of your choice with the parameters `params` that you define. returns the created item.
+* `params` table of parameters (Required)
+* `params : id` unique name of the keybinding (Required)
+* `params : node` the node that the keybinding should be added to.
+* `params : menu` menu that the node is present in (Not needed if `node` is passed) (Defaults to "menu_main" at the menu and "menu_pause" when in-game)
+* `params : node_name` name of the node that the keybinding should be created on (Only required if `node` isn't passed)
+* `params : desc` string description of the keybinding. Can be localization ID.
+* `params : callback` string representation of the function that will be called on keybinding press. Should be a function that is present in the node's callback handler.
+* `params : disabled_colour` `Color` that should be used when the keybinding is disabled (Default = Color(0.25, 1, 1, 1))
+* `params : localized` bool to determine if the title of the keybinding should be localized.
+* `params : localized_help` bool to determine if the description of the keybinding should be localized.
+* `params : connection_name` unique name to save the keybind as.
+* `params : binding` default binding on the button (Default unbound)
+* `params : button` default binding on the button (Default unbound)
+* `params : merge_data` table of data that should be merged with the table of parameters for the keybinding.
+* `params : position` index that the keybinding should be inserted at in the node.
