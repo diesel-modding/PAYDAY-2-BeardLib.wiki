@@ -193,3 +193,13 @@ Will create a keybinding button in the node of your choice with the parameters `
 ## MenuHelperPlus:GetMenus()
 
 returns the table of menus that have been created through MenuHelperPlus.
+
+# Hooks
+
+## BeardLibCreateCustomMenus
+
+This hook should be used to create all your Menus
+
+## BeardLibCreateCustomNodesAndButtons
+
+This hook should be used to create your nodes and buttons.
