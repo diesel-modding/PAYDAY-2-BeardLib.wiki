@@ -2,9 +2,10 @@ The ScriptData Converter can be found under Options -> BeardLib Main Menu -> Scr
 
 Key:
 
+```
 yellow = folder
-
 white = file
+```
 
 When in a folder it will always show you three buttons that are above the folders.
 'Back to Shortcuts' will take you back to the shortcuts section.
