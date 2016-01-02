@@ -40,7 +40,7 @@ Both forms will return the same result.
 
 ## BeardLib:CreateInputPanel(params)
 
-Will create a panel that allows text input with the parameters `params`.
+Will create a panel that allows text input with the parameters `params`. Should only be used when a menu is active, as it hooks into the node gui.
 * `params` table of parameters for the input panel
 * `params : value` string which is the starting text of the input panel.
 * `params : title` string to display as the title of the input panel
