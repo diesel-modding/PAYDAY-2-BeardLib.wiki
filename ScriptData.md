@@ -57,3 +57,9 @@ This function writes the data of the mod with ID `ModID` to a file with path `sa
 
 This function will return the data of the mod with ID `ModID`
 * `ModID` the ID of the mod you want to get.
+
+# Hooks
+
+## BeardLibCreateScriptDataMods
+
+This hook is called with no parameters and should be used for the creation of ScriptData mods and adding data to them.
