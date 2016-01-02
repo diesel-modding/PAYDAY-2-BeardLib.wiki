@@ -66,8 +66,8 @@ This function will completely replace a script_data file that the game attempts 
 Example:
 ```lua
 BeardLib:GetSubValues({
-    [1] = {test = false},
-    [2] = {test = true}
+    [1] = {test = false, test2 = "this wont come through"},
+    [2] = {test = true, test3 = "this also wont come through"}
 }, "test")
 ```
 will return table:
