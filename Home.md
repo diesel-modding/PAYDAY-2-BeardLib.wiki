@@ -10,4 +10,4 @@ Welcome to the PAYDAY-2 BeardLib wiki!
 * [MenuHelperPlus](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/MenuHelperPlus/)
 
 # Miscellaneous
-* [Utils]()
+* [Utils](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/Utils)
