@@ -101,3 +101,5 @@ Possible variables for the inserted data are:
 * `value` the new value of the variable. If the variable is a `Vector3` then setting sections to have the value `nil` will use the current value of the variable for the section.
 * `save` bool which determines if the new value should be saved. (Used for the saving on the Environment Editor, so shouldn't normally be used)
 * `path` string of the path of the variable (used for saving, so not needed unless save = true)
+
+## (table) BeardLib.script_data_paths
