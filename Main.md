@@ -54,7 +54,7 @@ Will read the json file passed with path `path` and will parse it to the necessa
 
 ## BeardLib:ReplaceScriptData(replacementPath, typ, path, extension, prevent_get)
 
-This function will completely replace a script_data file that the game attempts to get with your own file. Should use the [ScriptData Create Hook](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/ScriptData#beardlibcreatescriptdatamods) to call this function.
+This function will completely replace a script_data file that the game attempts to get with your own file. Should use the [ScriptData Create Mods Hook](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/ScriptData#beardlibcreatescriptdatamods) to call this function.
 * `replacementPath` string file path of your file with the data to be used with the replacement
 * `typ` the format your file is in. Options are "json", "xml", "custom_xml", "generic_xml" and "binary"
 * `path` string representation of the filepath of the script data file you want to replace. (Doesn't include extension)
