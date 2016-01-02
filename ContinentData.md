@@ -28,7 +28,7 @@ The new unit will be added to the table 'NewUnits' in the data of the mod before
 * `position` position of the unit (in Vector3 form)
 * `rotation` rotation of the unit (in Rotation form)
 * `unit_id` unique number ID of the unit
-* `merge_data` a table of data which will be merged with the parameters of the unit. (Should be used for any variables that are not in the list above)
+* `merge_data` a table of data which will be [merged](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/Main#tablemergebase_table-new_table) with the parameters of the unit. (Should be used for any variables that are not in the list above)
 
 Example:
 ```lua
@@ -55,4 +55,3 @@ This example will add the unit 'units/payday2/props/gen_prop_container/gen_prop_
 This function will remove a particular unit from the continent file modified by the mod with ID `ModID`.
 * `ModID` the ID of the mod this modification will be added to.
 * `name` the name_id of the unit that should be removed from the continent file
-
