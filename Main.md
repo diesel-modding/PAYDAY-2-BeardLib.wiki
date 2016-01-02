@@ -108,3 +108,11 @@ Table which contains tables of data that should be used for the shortcuts in the
 Possible variables:
 * `path` path of the folder that should be used. (Using / instead of \ and should include a / at the end)
 * `name` title to be displayed in the menu.
+
+## (Hook) BeardLibPreProcessScriptData
+
+This is the hook that is first called when the game attempts to get some ScriptData. This hook is usually used by the classes such as 'EnvironmentData' to process any mods that may be present.
+
+## (Hook) BeardLibProcessScriptData
+
+This hook should be used if you are processing the data in a particular way that the classes do not provide.
