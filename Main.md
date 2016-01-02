@@ -6,7 +6,7 @@ This is a variation of the default json encoder that comes bundled with BLT. Thi
 
 ## json.custom_decode(tbl)
 
-Similar to the custom_encode it is a variation of the default json decoder that comes bundled with BLT. This decoder will parse `Vector3`, `Color` etc and will attempt to do conversions for the json ScriptData output created from the DieselScriptTool.
+Similar to the [custom_encode function]() it is a variation of the default json decoder that comes bundled with BLT. This decoder will parse `Vector3`, `Color` etc and will attempt to do conversions for the json ScriptData output created from the DieselScriptTool.
 
 # General Functions
 
