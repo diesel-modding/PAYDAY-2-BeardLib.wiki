@@ -92,3 +92,12 @@ returns data in the form of the type `typ` from the lua table `data`.
 * `data` lua table to convert
 * `typ` string type you wish to convert into. Options are "json", "xml", "custom_xml", "generic_xml" and "binary"
 
+# Others
+
+## (table) BeardLib.NewEnvData
+
+A table which contains new variables which should be assigned to the active environment in all the viewports. Adding information to this should be in the form of a new table inside the NewEnvData table with the index of the key of the variables path.
+Possible variables for the inserted data are:
+* `value` the new value of the variable. If the variable is a `Vector3` then setting sections to have the value `nil` will use the current value of the variable for the section.
+* `save` bool which determines if the new value should be saved. (Used for the saving on the Environment Editor, so shouldn't normally be used)
+* `path` string of the path of the variable (used for saving, so not needed unless save = true)
