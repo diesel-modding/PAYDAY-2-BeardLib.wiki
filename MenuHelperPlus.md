@@ -72,3 +72,9 @@ This function will add a legend to the node of name `node_name` with the paramet
 * `params :: name` name of the legend
 * `params :: pc` bool that determines if it should be shown when using a keyboard (Default is false)
 * `params :: visible_callback` string representation of a function which would return a bool that determines if the legend is visible
+
+## MenuHelperPlus:GetNode(menu_name, node_name)
+
+This function will return the node in menu `menu_name` with the name `node_name`
+* `menu_name` (Defaults to "menu_main" at the menu and "menu_pause" when in-game)
+* `node_name` Node name (Required)
