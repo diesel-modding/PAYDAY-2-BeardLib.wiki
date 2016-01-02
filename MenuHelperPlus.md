@@ -63,3 +63,12 @@ This will create a node in the menu with the name `MenuName` and the parameters 
 * `legends :: visible_callback` string representation of a function which would return a bool that determines if the legend is visible
 * `callback_overwrite` string representation of the class that should overwrite the menu's default callback handler
 
+## MenuHelperPlus:AddLegend(MenuId, node_name, params)
+
+This function will add a legend to the node of name `node_name` with the parameters of `params`
+* `MenuId` The ID of the menu that the node is present in. (Defaults to "menu_main" at the menu and "menu_pause" when in-game)
+* `node_name` The name of the node the legend should be added to
+* `params` The parameters of the legend
+* `params :: name` name of the legend
+* `params :: pc` bool that determines if it should be shown when using a keyboard (Default is false)
+* `params :: visible_callback` string representation of a function which would return a bool that determines if the legend is visible
