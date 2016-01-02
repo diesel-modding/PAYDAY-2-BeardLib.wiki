@@ -76,5 +76,5 @@ This function will add a legend to the node of name `node_name` with the paramet
 ## MenuHelperPlus:GetNode(menu_name, node_name)
 
 This function will return the node in menu `menu_name` with the name `node_name`
-* `menu_name` (Defaults to "menu_main" at the menu and "menu_pause" when in-game)
+* `menu_name` (Defaults to "menu_main" at the menu and "menu_pause" when in-game if the passed parameter is nil)
 * `node_name` Node name (Required)
