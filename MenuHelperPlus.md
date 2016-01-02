@@ -30,7 +30,7 @@ This function will create a new menu, not a node a menu. As in 'start_menu' or '
 * `init_node : modifier` string representation of the class(es) that should be used as the 'modifier' of the node (separated using a space)
 * `init_node : refresh` string representation of the class(es) that should be used as the 'refresh' object of the node (separated using a space)
 * `init_node : topic_id` string which is the ID of the topic of the node
-* `init_node : legends` table of legends which should be added to the node
+* `init_node : legends` table of tables for legends which should be added to the node
 * `init_node : legends :: name` name of the legend
 * `init_node : legends :: pc` bool that determines if it should be shown when using a keyboard (Default is false)
 * `init_node : legends :: visible_callback` string representation of a function which would return a bool that determines if the legend is visible
@@ -57,7 +57,7 @@ This will create a node in the menu with the name `MenuName` and the parameters 
 * `update` string representation of the class(es) that should be used as the 'update' object of the node (separated using a space)
 * `scene_state` the scene in MenuSceneManager that should be used for the node
 * `merge_data` table which contains any data that you wish to be merged with the parameters of the node
-* `legends` table containing any legends you wish to be added to the node
+* `legends` table containing tables of the legends you wish to be added to the node
 * `legends :: name` name of the legend
 * `legends :: pc` bool that determines if it should be shown when using a keyboard (Default is false)
 * `legends :: visible_callback` string representation of a function which would return a bool that determines if the legend is visible
@@ -78,3 +78,54 @@ This function will add a legend to the node of name `node_name` with the paramet
 This function will return the node in menu `menu_name` with the name `node_name`
 * `menu_name` (Defaults to "menu_main" at the menu and "menu_pause" when in-game if the passed parameter is nil)
 * `node_name` Node name (Required)
+
+## MenuHelperPlus:AddButton(params)
+
+This function will add a normal button to a node of your choice with the parameters `params` that you define. returns the created item
+* `params` table of parameters (Required)
+* `params : id` unique name of the button (Required)
+* `params : title` string title of the button. Can be localization ID (Required)
+* `params : node` the node that the button should be added to.
+* `params : menu` menu that the node is present in (Not needed if `node` is passed) (Defaults to "menu_main" at the menu and "menu_pause" when in-game)
+* `params : node_name` name of the node that the button should be created on (Only required if `node` isn't passed)
+* `params : desc` string description of the button. Can be localization ID.
+* `params : callback` string representation of the function that will be called on button press. Should be a function that is present in the node's callback handler.
+* `params : disabled_colour` `Color` that should be used when the button is disabled (Default = Color(0.25, 1, 1, 1))
+* `params : next_node` name of the node that should be opened on button press
+* `params : localized` bool to determine if the title of the button should be localized.
+* `params : localized_help` bool to determine if the description of the button should be localized.
+* `params : merge_data` table of data that should be merged with the table of parameters for the button.
+* `params : enabled` bool to set whether the button is enabled or disabled.
+* `params : position` index that the button should be inserted at in the node.
+
+## MenuHelperPlus:AddDivider(params)
+
+Will create a divider in the node of your choice with the parameters `params` that you define. returns the created item.
+* `params` table of parameters (Required)
+* `params : id` unique name of the divider (Required)
+* `params : node` the node that the divider should be added to.
+* `params : menu` menu that the node is present in (Not needed if `node` is passed) (Defaults to "menu_main" at the menu and "menu_pause" when in-game)
+* `params : node_name` name of the node that the divider should be created on (Only required if `node` isn't passed)
+* `params : size` height of the divider.
+* `params : no_text` bool to toggle the showing of text.
+* `params : merge_data` table of data that should be merged with the table of parameters for the divider.
+* `params : position` index that the divider should be inserted at in the node.
+
+## MenuHelperPlus:AddToggle(params)
+
+Will create a toggle button in the node of your choice with the parameters `params` that you define. returns the created item.
+* `params` table of parameters (Required)
+* `params : id` unique name of the toggle (Required)
+* `params : node` the node that the toggle should be added to.
+* `params : menu` menu that the node is present in (Not needed if `node` is passed) (Defaults to "menu_main" at the menu and "menu_pause" when in-game)
+* `params : node_name` name of the node that the toggle should be created on (Only required if `node` isn't passed)
+* `params : desc` string description of the toggle. Can be localization ID.
+* `params : callback` string representation of the function that will be called on toggle press. Should be a function that is present in the node's callback handler.
+* `params : disabled_colour` `Color` that should be used when the toggle is disabled (Default = Color(0.25, 1, 1, 1))
+* `params : localized` bool to determine if the title of the toggle should be localized.
+* `params : localized_help` bool to determine if the description of the toggle should be localized.
+* `params : icon_by_text` bool which toggles the showing of an icon beside the text (Defaults to false)
+* `params : value` bool which is the default value of the node. (ticked or not ticked) (Defaults to false)
+* `params : merge_data` table of data that should be merged with the table of parameters for the toggle.
+* `params : enabled` bool to set whether the toggle is enabled or disabled.
+* `params : position` index that the toggle should be inserted at in the node.
