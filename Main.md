@@ -120,3 +120,7 @@ This hook should be used if you are processing the data in a particular way that
 ## (Hook) GameSetupPauseUpdate
 
 This hook is called when the 'paused_update' is called in the GameSetup, so this can be used to update things when the game is paused, who would've though.
+
+## (Folder) BeardLibJsonMods
+
+This folder will be created on first startup and any file present in the folder will be attempted to be loaded as a json mod on startup.
