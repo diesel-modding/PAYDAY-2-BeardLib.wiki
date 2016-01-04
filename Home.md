@@ -13,3 +13,4 @@ Welcome to the PAYDAY-2 BeardLib wiki!
 * [Main](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/Main)
 * [Environment Editor](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/Environment-Editor)
 * [ScriptData Converter](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/ScriptData-Converter)
+* [Implementing into your mod](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/Implementing-into-your-mod)
