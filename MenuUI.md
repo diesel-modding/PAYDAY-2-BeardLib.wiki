@@ -9,9 +9,9 @@ local menu = MenuUI:new({
     marker_color = Color("33476a"):with_alpha(0),
     marker_highlight_color = Color("33476a"),
     mouse_clbk_override = true,
-    mousepressed = callback(self, self, "mouse_pressed"),
-    mouserelease = callback(self, self, "mouse_released"),
-    mousemoved = callback(self, self, "mouse_moved"),
+    mouse_pressed = callback(self, self, "mouse_pressed"),
+    mouse_released = callback(self, self, "mouse_released"),
+    mouse_moved = callback(self, self, "mouse_moved"),
     create_items = callback(self, self, "create_items"),
 }) 
 ```
@@ -28,7 +28,7 @@ marker_color_highlight : The color of the items marker when highlighted.
 ***
 * Callbacks:
 
-You can add callbacks to mouse_pressed, mouse_released, mouse_moved, key_press and key_release after MenuUI is done with those functions.
+You can add callbacks to mouse_pressed, mouse_released, mouse_moved, key_pressed and key_released after MenuUI is done with those functions.
 mouse_clbk_override : enabled by default.
 ***
 * Creating the items: 
