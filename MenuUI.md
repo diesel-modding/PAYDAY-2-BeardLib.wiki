@@ -1,6 +1,6 @@
 MenuUI is a new UI class that will allow you to build much more customizable menus currently its still WIP.
 ***
-Building a new menu: 
+* Building a new menu: 
 ```Lua
 local menu = MenuUI:new({
     background_alpha = 0.4,
