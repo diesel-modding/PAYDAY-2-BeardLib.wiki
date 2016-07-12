@@ -1,17 +1,16 @@
 Welcome to the PAYDAY-2 BeardLib wiki!
 
-# Lua Classes (non-static)
-* [ScriptData](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/ScriptData)
-* [EnvironmentData](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/EnvironmentData)
-* [SequenceData](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/SequenceData)
-* [ContinentData](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/ContinentData)
-* [MenuUI](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/MenuUI)
+NOTE: The wiki is currently incomplete and will be continued to be updated ASAP
 
 # Lua Classes
+* [MenuUI](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/MenuUI)
+* [ModCore](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/ModCore)
+* [ModuleBase](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/ModuleBase)
 * [MenuHelperPlus](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/MenuHelperPlus/)
+* [MapFramework](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/MapFramework)
 
 # Miscellaneous
-* [Main](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/Main)
-* [Environment Editor](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/Environment-Editor)
-* [ScriptData Converter](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/ScriptData-Converter)
+* [Main Utils](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/Main-Utils)
+* [Module Config](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/Module-Config)
+* [Adding Files!](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/Adding-Files)
 * [Implementing into your mod](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/Implementing-into-your-mod)
