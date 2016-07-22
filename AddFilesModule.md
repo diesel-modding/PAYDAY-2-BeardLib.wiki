@@ -6,17 +6,18 @@ The module is inherited from [ModuleBase](https://github.com/GreatBigBushyBeard/
 
 The name of the module you use as the meta of the module definition is 'AddFiles' or 'AddFilesModule' if `_force_search` is set to true in the module definition.
 
-## Main parameters
+## XML Structure
+```xml
+<AddFiles directory>
+    <extension path force/>
+</AddFiles>
+```
 
+#### `<AddFiles directory>`
 * `directory` string directory/path relative to the mods directory which contains all files to be added
 
-## Child nodes
-
-Any child nodes/tables of the main module definition will be attempted to be loaded as file additions.
-
-The meta of the table/node determines the extension or type of the file being added.
-
-### Parameters
+#### `<extension path force/>`
+* `extension` The extension/type of the file you are adding
 * `path` string which is the path of the file you wish to add (WITHOUT EXTENSION), relative to your mod's directory and the directory you may or may not have specified in the main node.[REQUIRED]
 * `force` bool that determines if the file should be forced to be added even if a file with the extension and path is already in the database. This should be used if you wish to overwrite an existing file.
 

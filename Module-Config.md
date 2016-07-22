@@ -1,14 +1,20 @@
-# Generic example
+# XML Structure
 
 ```xml
-<table name="Mod Name" global_key="GlobalKey">
-    <ModuleName name="unique-name" params... />
+<table name global_key>
+    <ModuleName name _force_search ... />
 </table>
 ```
 
+#### `<table name global_key>`
 See [ModCore](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/ModCore) for the parameters in the root table of the xml.
 
-The ModuleName meta is the registered key of the module, if you want to use the Class name you need to specify `_force_search="true"` in the module definition.
+#### `<ModuleName name _force_search ... />`
+Most modules will use [ModuleBase](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/ModuleBase) as a base, so see this page for the common base parameters for modules.
+
+* `ModuleName` The registered key of the module or the name of the class
+* `_force_search` Bool that determines if the global table should be searched to find the class with the name `ModuleName` if that name was not registered with BeardLib.
+
 
 If you would like to see a full example see: [mod template](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/tree/master/mods/BeardLib/Examples/Mod%20template)
 

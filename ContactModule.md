@@ -6,13 +6,26 @@ The module is inherited from [ModuleBase](https://github.com/GreatBigBushyBeard/
 
 The name of the module you use as the meta of the module definition is 'contact' or 'ContactModule' if `_force_search` is set to true in the module definition.
 
-## Main parameters
+## XML Structure
+
+```xml
+<contact id name_id desc_id package assets_gui>
+    <merge_data ... >
+        ...
+    </merge_data>
+</contact>
+```
+
+#### `<contact id name_id desc_id package assets_gui>`
 
 * `id` string id of the contact [REQUIRED]. This is used as the key for when it is added to the tweak_data
 * `name_id` The localization id for the name of the contact, this is localized when the name of the contact is being displayed.
 * `desc_id` The localization id for the description of the contact.
 * `package` The package/bundle to be loaded which contains the assets used for the contact.
 * `assets_gui` The path of the gui file which is to be used by the contact.
+
+#### `<merge_data ... > ...`
+* `...` Any data which is not in the main contact node definition, but you wish to be included in the tweak data definition
 
 ## Example
 

@@ -6,15 +6,18 @@ The module is inherited from [ModuleBase](https://github.com/GreatBigBushyBeard/
 
 The name of the module you use as the meta of the module definition is 'Classes' or 'ClassesModule' if `_force_search` is set to true in the module definition.
 
-## Main parameters
+## XML Structure
 
+```xml
+<Classes directory>
+    <class file/>
+</Classes>
+```
+
+#### `<Classes directory>`
 * `directory` string directory/path relative to the mods directory which contains all the clases being used. [OPTIONAL]
 
-## Child nodes
-
-Any child nodes of the main module definition should have the meta 'class' if they are to be loaded as classes
-
-### Parameters
+#### `<class file/>`
 * `file` string which is the filename of the class relative to the Mod directory and the directory defined in the main node if it was specified.
 
 ## Example

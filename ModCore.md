@@ -17,3 +17,9 @@ Calls the post init on all the modules used by the mod. Should only be called if
 ## ModCore:init_modules()
 
 Initializes all the modules that have been defined by the mod. Calling this is only necessary when `load_modules` passed to init/new is false.
+
+## ModCore:GetRealFilePath(path, lookup_tbl)
+
+Returns a version of the passed string `path` with patterns such as '$variable$' being corrected to the value of the variable with that key in the `lookup_tbl`.
+
+* `lookup_tbl` The table to use as a lookup for found variables, defaults to the ModCore table
