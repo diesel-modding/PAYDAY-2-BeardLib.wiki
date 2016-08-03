@@ -15,7 +15,7 @@ The name of the module you use as the meta of the module definition is 'Classes'
 ```
 
 #### `<Classes directory>`
-* `directory` string directory/path relative to the mods directory which contains all the clases being used. [OPTIONAL]
+* `directory` string directory/path relative to the mods directory which contains all the classes being used. [OPTIONAL]
 
 #### `<class file/>`
 * `file` string which is the filename of the class relative to the Mod directory and the directory defined in the main node if it was specified.
@@ -31,9 +31,7 @@ This example is what you would put inside your main node within your [mod config
 ```
 
 For this example your class like this:
-mods/MyMod/Classes/my_class.lua
-
-If you are using this module in a BLT mod.
+`mods/MyMod/Classes/my_class.lua`. If you are using this module in a BLT mod.
 
 # Functions
 

@@ -9,17 +9,20 @@ The name of the module you use as the meta of the module definition is 'AddFiles
 ## XML Structure
 ```xml
 <AddFiles directory>
-    <extension path force/>
+    <extension path force load reload unload/>
 </AddFiles>
 ```
 
 #### `<AddFiles directory>`
 * `directory` string directory/path relative to the mods directory which contains all files to be added
 
-#### `<extension path force/>`
+#### `<extension path force load reload unload/>`
 * `extension` The extension/type of the file you are adding
 * `path` string which is the path of the file you wish to add (WITHOUT EXTENSION), relative to your mod's directory and the directory you may or may not have specified in the main node.[REQUIRED]
 * `force` bool that determines if the file should be forced to be added even if a file with the extension and path is already in the database. This should be used if you wish to overwrite an existing file.
+* `load` bool that determines if the file should be loaded through dyn_resource as soon as it is available
+* `reload` bool that determines if the file should be called with PackageManager:reload after it has been added
+* `unload` bool that determines if the file should be unloaded when the AddFilesModule is unloaded. [DEFAULT: true]
 
 ## Example
 

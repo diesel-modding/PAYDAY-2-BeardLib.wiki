@@ -28,4 +28,5 @@ If you would like to see a full example see: [mod template](https://github.com/G
 * [LevelModule](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/LevelModule)
 * [LocalizationModule](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/LocalizationModule)
 * [MenuModule](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/MenuModule)
+* [PackageModule](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/PackageModule)
 * [ScriptReplacementsModule](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/ScriptReplacementsModule)

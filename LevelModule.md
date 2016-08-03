@@ -22,9 +22,9 @@ The name of the module you use as the meta of the module definition is 'level' o
     <hooks ...>
         ...
     </hooks>
-    <custom_packages>
+    <packages>
         <value_node value/>
-    </custom_packages>
+    </packages>
     <assets>
         <asset name exclude/>
         <NewAsset ...>

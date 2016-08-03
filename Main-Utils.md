@@ -68,7 +68,7 @@ This function will completely replace a script_data file or merge with the exist
 * `extension` string representation of the extension of the script data file you wish to replace.
 * `options` table that includes the options that should be used with the script replacement.
 * `options:merge_mode` determines how the script data will be merged with the existing one. Possible values are `script_merge`, `merge` and `add`, all using the table functions documented above.
-* `options:use_clbk`
+* `options:use_clbk` Callback which returns a bool that determines if the file modification should be used
 
 ## BeardLib.Utils:GetSubValues(tbl, key)
 

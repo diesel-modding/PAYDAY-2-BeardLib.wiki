@@ -67,7 +67,7 @@ The main purpose of the MapFramework is to load maps from the `Maps` folder. It 
             <file type="generic_xml" file="nav_manager_data.nav_data"/>
             <file type="generic_xml" file="world.world"/>
             <file type="custom_xml" file="world_sounds.world_sounds"/>
-            <file type="custom_xml" file="mission.mission"/>
+            <file type="generic_xml" file="mission.mission"/>
             <file type="custom_xml" file="cover_data.cover_data"/>
             <file type="custom_xml" file="continents.continents"/>
 

@@ -9,10 +9,8 @@ The name of the module you use as the meta of the module definition is 'contact'
 ## XML Structure
 
 ```xml
-<contact id name_id desc_id package assets_gui>
-    <merge_data ... >
-        ...
-    </merge_data>
+<contact id name_id desc_id package assets_gui ...>
+    ...
 </contact>
 ```
 
@@ -23,8 +21,6 @@ The name of the module you use as the meta of the module definition is 'contact'
 * `desc_id` The localization id for the description of the contact.
 * `package` The package/bundle to be loaded which contains the assets used for the contact.
 * `assets_gui` The path of the gui file which is to be used by the contact.
-
-#### `<merge_data ... > ...`
 * `...` Any data which is not in the main contact node definition, but you wish to be included in the tweak data definition
 
 ## Example

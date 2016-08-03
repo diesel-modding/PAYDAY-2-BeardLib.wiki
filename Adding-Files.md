@@ -8,6 +8,6 @@ NOTE: If you're adding a model you must have a cooked_physics file with the same
 
 ```xml
 <table>
-    <texture path="path/to/my/texture" force="true/false"/>
+    <texture path="path/to/my/texture" force="true/false" load="true/false" unload="true/false" reload="true/false"/>
 </table>
 ```
