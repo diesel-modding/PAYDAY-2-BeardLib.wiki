@@ -24,6 +24,7 @@ If you would like to see a full example see: [mod template](https://github.com/G
 * [ClassesModule](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/ClassesModule)
 * [ContactModule](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/ContactModule)
 * [HooksModule](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/HooksModule)
+* [ModAssetModule (Mod Updating)](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/ModAssetModule)
 * [NarrativeModule](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/NarrativeModule)
 * [LevelModule](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/LevelModule)
 * [LocalizationModule](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/LocalizationModule)
