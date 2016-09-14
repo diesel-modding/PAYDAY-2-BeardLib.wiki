@@ -24,5 +24,8 @@ They are now part of the [BeardLib Editor](https://github.com/GreatBigBushyBeard
 ## How can I create my own modules for BeardLib?
 Currently it is not possible to create your own custom modules, due to when they are loaded & used. However this is being worked on and will be possible in the future.
 
+## I would like to contribute to BeardLib, what do I do?
+You should create a fork of this repository, once you have made your changes/additions you should create a pull request to the main repository. If you have some else in mind, then please contact me at simon@lastbullet.net
+
 ## How can I use BeardLib's awesome features?
 Read [Implementing into your mod](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/Implementing-into-your-mod)
