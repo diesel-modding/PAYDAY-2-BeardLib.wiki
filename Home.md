@@ -5,7 +5,6 @@ Welcome to the PAYDAY-2 BeardLib wiki!
 NOTE: The wiki is currently incomplete and will be continued to be updated ASAP
 
 # Lua Classes
-* [MenuUI](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/MenuUI)
 * [ModCore](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/ModCore)
 * [ModuleBase](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/ModuleBase)
 * [MenuHelperPlus](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/MenuHelperPlus/)
