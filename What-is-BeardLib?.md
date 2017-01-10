@@ -13,7 +13,7 @@ With the XML format, a lot of information is repeated in various places. i.e. No
 That lua file is used as the point of 'intercepting' various game functions to allow for certain features to work. If you go to the line mentioned, most likely it is a 'self:FUNCTION' call. These are the calls that call the original function after what BeardLib does has been finished. Therefore, the crash is not BeardLib's fault and the Script Stack should be considered as one ignoring that line. There is nothing I can do about this issue as intercepting a game engine function to add features will always harm the stack.
 
 ## My game crashes and I think BeardLib is the cause!
-Please read the above question, if your crash does not fit into that bracket, please check if you have any mods that run under BeardLib as they could be the cause of the issue, not BeardLib (see below). Otherwise, please post an issue on this repository.
+Please read the above question, if your crash does not fit into that bracket, please check if you have any mods that run under BeardLib as they could be the cause of the issue not BeardLib (see below). Otherwise, please post an issue on this repository.
 
 ## What does BeardLib do on its own?
 BeardLib does very little unless a mod is using some of its features. The only noticeable thing you will see if you are not using any mods that use BeardLib, is a 'BeardLib Main Menu' in the Options menu which is used by the [BeardLib Editor](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib-Editor) as an access point for the editor features.
