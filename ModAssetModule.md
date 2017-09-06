@@ -20,7 +20,7 @@ The name of the module you use as the meta of the module definition is 'AssetUpd
 </AssetUpdates>
 ```
 
-#### `<AssetUpdates id provider install_directory use_local_dir use_local_path folder_name version version_file is_standalone>`
+#### `<AssetUpdates id provider install_directory use_local_dir use_local_path folder_name version version_file important is_standalone>`
 * `id` The id of the mod on the server
 * `provider` The provider of updates for the mod/assets. Currently implemented is 'lastbullet'
 * `install_directory` The directory that contains the folder for the mod
