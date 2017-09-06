@@ -3,5 +3,5 @@
 * [Utils](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/Main-Utils)
 * [Adding Files!](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/Adding-Files)
 * [Implementing into your mod](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/Implementing-into-your-mod)
-* [Module System](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/Module-Config)
+* [Modules](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/Module-Config)
 * [MenuHelperPlus](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/MenuHelperPlus/)
