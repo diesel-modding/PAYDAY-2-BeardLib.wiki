@@ -21,7 +21,6 @@ The name of the module you use as the meta of the module definition is 'Hooks' o
 * `source_file` The path of the lua source file you wish to hook to. [REQ]
 * `file` string which is the filepath of the file that is hooking to the `source_file` [REQ]
 * `type` The type of hook. If this is set to `pre` then the hook will be called before the source_file is loaded, otherwise it will be called after.
-* `use_clbk` A string pointer to a function which may return a value that determines if the hook file should be loaded.
 
 ## Example
 
