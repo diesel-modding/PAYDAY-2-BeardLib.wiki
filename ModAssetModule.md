@@ -30,7 +30,7 @@ The name of the module you use as the meta of the module definition is 'AssetUpd
 * `version`(optional) The current version of the mod, every time you update the mod you should increase the version number for example, from 1.11 to 1.12, just make sure the number is larger than the older one
 * `version_file`(optional) The version file which is used to determine the current version of the mod. Defaults to InstallDirectory/FirstFolderName/version.txt. To assign this you can do it as just a path relative to the InstallDirectory
 * `important` If the bool is set to true every time the mod will receive an update the game will notify the user by a dialog(by default the user will only see that the mods manager has mods that need updating and can mostly ignore it) 
-* `is_standalone`(defaults to true) This bool is mostly used for custom maps where users can download them by joining a game. However, this shouldn't apply to all mods due to some mods needing assets/code which means the map cannot run without these important assets/code, setting is_standalone to false will disable it and users will simply disconnect from the server if they don't have the map
+* `is_standalone`(defaults to true) This bool is mostly used for custom maps where users can download them by joining a game. However, this shouldn't apply to all maps due to some maps needing assets/code which means the map cannot run without these important assets/code, setting is_standalone to false will disable it and users will simply disconnect from the server if they don't have the map
 ## Example
 
 This example is what you would put inside your main node within your [mod config](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/Module-Config)
