@@ -87,6 +87,14 @@ The `<value_node value/>` allows you to have a value which is part of the table.
 #### `<option type="vector" scale_factor step min max ...> ... </option>`
 * `scale_factor` `step` `min` `max` Same as defined above with the colour option.
 
+#### `<option type="table"/>`
+The table option type is used to save tables into the options config, the menu will not create anything for this item, mostly this item is the same as the others just that default_value is a table like seen in here:
+```xml
+<option name="Something" type="table">
+	<default_value/>
+</option>
+```
+
 #### `<option_group build_menu ...> ... </option_group>`
 The option_group is used for grouping of similar options, this will create a sub menu in the parent node for the options.
 * `build_menu` Bool that determines if this sub menu should be built in the options menu
