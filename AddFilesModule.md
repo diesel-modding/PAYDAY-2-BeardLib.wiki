@@ -8,14 +8,15 @@ The name of the module you use as the meta of the module definition is 'AddFiles
 
 ## XML Structure
 ```xml
-<AddFiles directory>
+<AddFiles directory force_all use_clbk>
     <extension path force load reload unload/>
 </AddFiles>
 ```
 
-#### `<AddFiles directory>`
+#### `<AddFiles directory force_all use_clbk>`
 * `directory` string directory/path relative to the mods directory which contains all files to be added
-
+* `force_all` bool that can automatically put force on all of the files defined in the the module
+* `use_clbk` string pointer to a function which may return a value that determines if the AddFiles should be loaded
 #### `<extension path force load reload unload/>`
 * `extension` The extension/type of the file you are adding
 * `path` string which is the path of the file you wish to add (WITHOUT EXTENSION), relative to your mod's directory and the directory you may or may not have specified in the main node.[REQUIRED]
