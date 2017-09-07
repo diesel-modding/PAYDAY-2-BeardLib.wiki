@@ -12,6 +12,6 @@ NOTE: The wiki is currently incomplete and will be continued to be updated ASAP
 
 # Miscellaneous
 * [Main Utils](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/Main-Utils)
-* [Module Config](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/Module-Config)
+* [Modules](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/Module-Config)
 * [Adding Files!](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/Adding-Files)
 * [Implementing into your mod](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/Implementing-into-your-mod)
