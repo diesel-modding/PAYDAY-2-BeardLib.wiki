@@ -39,5 +39,5 @@ This example is what you would put inside your main node within your [mod config
 ```
 # Functions
 
-## ContactModule:RegisterHook()
+## CrimeSpreeMissionModule:AddMissionDataToTweak(crimespree_tweak_data, tweak_data)
 The function that injects the crimespree mission to the crimespree tweak data.
