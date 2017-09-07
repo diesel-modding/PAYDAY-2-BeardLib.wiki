@@ -25,6 +25,8 @@ will return
     [3] = false
 }
 ```
+## table.careful_merge(base_table, new_table)
+Same as normal merge just doesn't merge anything that is not a table(any tables that have type_name set to something else)
 
 ## table.add(t, items)
 
@@ -57,6 +59,10 @@ local str = "test"
 str:key()
 ```
 Both forms will return the same result.
+
+## string.pretty2(str)
+
+Adds spaces to strings like this "SomethingOneTwo" so it turns to "Something One Two".
 
 ## BeardLib:ReplaceScriptData(replacementPath, typ, path, extension, options)
 
@@ -120,34 +126,117 @@ Returns the table `table` with all values with string indexes removed
 
 Returns a string version of the passed `str` which is encoded for urls
 
-## BeardLib.Utils.Path:GetDirectory(path)
+## BeardLib.Utils:RefreshCurrentNode()
+
+Refreshes the current menu node
+
+## BeardLib.Utils:DownloadMap(level_name, update_key, done_callback)
+
+Opens a dialog to download a map, `level_name` is a string that should show in the dialog, `update_key` is the download id from modworkshop and `done_callback` is used in BeardLib to let the game know that the user has installed the map and it's safe to proceed
+
+## BeardLib.Utils.Math:Round(val, dp)
+Rounds a number that is given in `val` with the amount of decimal places in `dp`
+
+## Path:GetDirectory(path)
 
 Returns the containing directory path of the passed `path`
 
-## BeardLib.Utils.Path:GetFileName(str)
+## Path:GetFileName(str)
 
 Returns the file or folder name from the passed path `str`
 
-## BeardLib.Utils.Path:GetFileNameWithoutExtension(str)
+## Path:GetFileNameWithoutExtension(str)
 
 Returns the file name from the passed path `str` without an extension
 
-## BeardLib.Utils.Path:Normalize(str)
+## Path:Normalize(str)
 
 Returns a normalized version of the path `str`. Currently cleans the separators to all be '/'
 
-## BeardLib.Utils.Path:Combine(start, ...)
+## Path:Combine(start, ...)
 
 Returns a normalized and combined version of the passed paths. Starting with `start` and adding the passed `...`
 
+## NotNil(...)
+
+returns the first non nil object that is passed in the function if it doesn't find any it will return the last one which is probably a nil.
+
+## SimpleClbk(func, ...)
+
+Like callback but allows multiple arguments to be passed, in callback you'd write: `callback(self, self, "something", arg1)` here you'd write `SimpleClbk(self.something, self, arg1, arg2, ...)`
+
+## ClassClbk(clss, func, ...)
+
+allows to write the class once instead of twice(one for the class itself and one for the object) so you'd write: `ClassClbk(self, "something", arg1, arg2, ...)`
+
+## SafeClbk(func, ...)
+
+Same as SimpleClbk just wraps the function in pcall(as of BLT 2.0 this shouldn't really be used)
+
+# Color
+
+## Color:from_hex(hex)
+
+Pretty much like calling Color("ffffff") but this supports alpha and you can write the hash character so you can write Color:from_hex("#00ffffff") which is white color with alpha set to 0
+
+## Color:to_hex()
+
+Returns the hex string of the color, supports alpha
+
+## Color:contrast(white, black)
+
+Returns a color(white or black but can modified by passing them in the argument) that fits the color the best, this is used in BeardLib to make an automatic text color that fits the background
+
+# Input
+## BeardLib.Utils.Input:Down(Idstring key)
+
+Returns true if the key that is passed in `key` is pressed down
+
+## BeardLib.Utils.Input:Released(Idstring key)
+
+Returns true if the key that is passed in `key` was released in the last frame
+
+## BeardLib.Utils.Input:Pressed(Idstring key)
+
+Returns true if the key that is passed in `key` was pressed in the last frame
+
+## BeardLib.Utils.Input:Trigger(Idstring key, function clbk)
+
+Adds a trigger, basically every time the key gets pressed the callback will run, returns a trigger object
+
+## BeardLib.Utils.Input:RemoveTrigger(Userdata trigger) 
+
+Removes a trigger by passing a trigger object.
+
+## BeardLib.Utils.Input:TriggerRelease(Idstring key, function clbk)
+
+Adds a release trigger, same as trigger just for releasing the key and returns a trigger object also.
+
+``` Same functions exist for BeardLib.Utils.MouseInput, mouse input supports strings so you can write BeardLib.Utils.MouseInput:Down("0") instead of BeardLib.Utils.MouseInput:Down(Idstring("0"))```
+
+# Rotation math
+
+## mrotation.copy(rot)
+
+Same as mvector3.copy this copies the given rotation and returns it.
+
+## mrotation.set_yaw(rot, yaw)
+## mrotation.set_pitch(rot, pitch)
+## mrotation.set_roll(rot, roll)
+
+Quick functions to either set yaw, pitch or roll without needing to write for example: mrotation.set_yaw_pitch_roll(rot, rot:yaw(), rot:pitch(), roll)
+
+
 # Others
+## Hooks:RemovePostHookWithObject(object, id)
+Removes a post hook from an object, id being the id of the original post hook
 
-## (table) BeardLib.definitions.script_data_paths
+## Hooks:RemovePreHookWithObject(object, id)
+Same as Hooks:RemovePostHookWithObject just for pre hooks
 
-Table which contains tables of data that should be used for the shortcuts in the ScriptData converter.
-Possible variables:
-* `path` path of the folder that should be used. (Using / instead of \ and should include a / at the end)
-* `name` title to be displayed in the menu.
+## (table) BeardLib.config.script_data_types
+
+Table that contains the string names of thescript data file types of the game.
 
 ## (Hook) BeardLibPreProcessScriptData
 
@@ -163,4 +252,4 @@ This hook is called when the 'paused_update' is called in the GameSetup, so this
 
 ## (Folder) Maps
 
-This folder will be created on first startup and any folder present in it will be attempted to be loaded as a map. The sub-folders should contain a 'main.xml' file which is structured as a [module config]()
+This folder will be created on first startup and any folder present in it will be attempted to be loaded as a map. The sub-folders should contain maps that were created by the BeardLib-Editor or manually.
