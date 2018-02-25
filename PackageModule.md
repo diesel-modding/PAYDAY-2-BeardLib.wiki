@@ -29,7 +29,7 @@ This example is what you would put inside your main node within your [mod config
 ```xml
 <Package id="packages/my_test_package" directory="mod_assets">
     <texture path="guis/textures/my_texture"/>
-</AddFiles>
+</Package>
 ```
 
 For this example you would have your custom texture like this:
