@@ -43,7 +43,7 @@ If you are using this module in a BLT mod.
 
 ## PackageModule:Load()
 
-This function will is used to add/load all the assets defined in the package. This is usually called by the PackageManager:load function.
+This function is used to add/load all the assets defined in the package. This is usually called by the PackageManager:load function.
 
 ## PackageModule:Unload()
 
