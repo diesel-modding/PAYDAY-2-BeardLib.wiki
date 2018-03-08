@@ -14,7 +14,7 @@ When I started working on the editor I was in a dilemma on whether to use the in
 * 4 ways to position items, normal(rows), grid(fit items), position string(left, right, center, bottom, top, etc) and position function(function is called when the items need to get re-positioned)
 * More
 
-## MenuUI Object
+# MenuUI Object
 The root of your menu, this will take care of events to supply to the items such as mouse movement and keyboard input and to toggle your menu.
 
 You can create the menu anytime. However, if you're creating it before managers.gui_data gets initialized you'll have to use the "create_items" value callback so MenuUI can create the items when it's ready.
