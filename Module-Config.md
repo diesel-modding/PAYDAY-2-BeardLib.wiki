@@ -33,3 +33,4 @@ If you would like to see a full example see: [mod template](https://github.com/G
 * [ScriptReplacementsModule](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/ScriptReplacementsModule)
 * [CrimeSpreeMissionModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/CrimeSpreeMissionModule)
 * [KeybindModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/KeybindModule)
+* [SoundsModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/SoundsModule)
