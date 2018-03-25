@@ -1,3 +1,4 @@
+
 **This page is missing some information and will be updated**
 
 All items including menus inherit the **Item** class, this means that all values and functions that this class has they have too.
@@ -5,23 +6,29 @@ All items including menus inherit the **Item** class, this means that all values
 ## Item
 ### Basic values
 * `name` [String] The name of the item, used to identify the item.
-* `text` [String] The text or string_id(if localized) of the item's title. 
+* `text` [String] The text or string_id(if localized) of the item's title.
+* `help` [String] If defined, this will show help text in a tooltip near the item.
 * `on_callback` [Function] The function that should be called if the item got its value changed or pressed(buttons only) The function gets called with the "item" parameter which you can use to get the value from.
 * `enabled` [Boolean] Is the item enabled. If disabled, the item is grayed out.
 * `visible` [Boolean] Should the item be rendered?
-* `label` [Anything] Sets a "label" to the item, can be used if you need to mark a few item, delete items with label x or get items with label x.
+* `label` [Anything] Sets a "label" to the item, can be used if you need to mark a few items, delete items with label x or get items with label x.
 * `position` [Function/String/Table]  Sets a custom position for the item, this overrides align items.
   * Function: function(item) item:Panel():set_position(0, 10) end
   * String: Left, Right, Top, Bottom, Center(can be combined)
   * Table: {0, 10}
+* `items` [Table] Tells the item you need a context menu, the items can be defined like this: 
+   * {{text = "Item" on_callback = ClassClbk(self, "clbk")}, "An item without callback"} *Currently you can't use a context menu on a ComboBox*.
+
 ### Inherit values
 *Values that if are defined from a menu, are inherited by their items.*
 To make the values private, put them inside a table named "private" when instantiating the item*
+* `localized` [Boolean] Is the item localized? defaults to false.
+* `localized_items` [Boolean] Are context menu or combobox items localized? Defaults to `localized` value.
+* `localized_help` [Boolean] Is the help text localized? Defaults to `localized` value.
 * `size` [Number] The size of the item, defaults to 18.
 * `offset`[Number/Table] How much is the item pushed in its x and y position(will shrink the item horizontally).
 Typing a number will use that number for x,y offset.
 * `text_offset`[Number/Table] Like offset but inside the item itself(will grow the item vertically).
-* `localized` [Boolean] Is the item localized?
 * `font` [String] Font of the item. Defaults to "fonts/font_large_mf"
 * `font_size` [Number] The size of the font(currently it might not be recommended to use it, use "size" instead.
 * `kerning` [Number] The kerning of the text, like spacing between characters.
@@ -38,6 +45,7 @@ Typing a number will use that number for x,y offset.
 * `background_color` Color of the background for the item.
 * `highlight_color` The color of the background for the item but when highlighted.
 * `accent_color` Accent color of the item, is set automatically for things like border color, scroll color and more.
+* `line_color` Some items like the texbox and combobox have a line below their control, this controls their color, defaults to accent_color.
 * `enabled_alpha`[Number 0-1] The opacity of the item while enabled, defaults to 1.
 * `disabled_alpha` [Number 0-1] The opacity of the item when disabled, defaults to 0.5.
 * `control_slice` [Number 0-1] The "slice" of the control, for example, the slider's slide, defaults to 0.5(50%).
@@ -66,3 +74,36 @@ Typing a number will use that number for x,y offset.
 * `border_width` [Number] Width of the border.
 * `border_height` [Number] Height of the border.
 * `override_panel` [MenuUI Item] Can be used to override the panel of the item. For example, if you want to put the item inside a button.
+
+# ComboBox
+
+## Values
+* `items` [Table] The items of the ComboBox, can be like:
+    * {"First", "Second", "Third"}
+    * {{name = "First" whatever="yes"}, "Second", {name = "Third" whatever="lol"}}
+    * They can even have their own callback: {{name = "Item with a callback", on_callback = ClassClbk(self, "clbk")}} note: The original callback still runs.
+* `value` [Anything] Index/Key of the selected item, if free_typing is enabled can be a string.
+* `free_typing` [Boolean] Should the combobox act as a textbox? This means the values will save even if it's not inside the items, calling Item:Value() or item.value will not always return an index. 
+
+## Functions
+* `Value()` Returns the index/key of the selected item.
+* `SetItems(table items)` Sets the items of the ComboBox, items being the new items.
+* `SetValue(anything value, boolean run_callback, boolean no_items_clbk)` Sets the value of the ComboBox. `value` is mostly the index of the selected item but can be a string if free_typing is enabled, `run_callback` determines if any callback should be called and `no_items_clbk` will disable individual callbacks for items if enabled.
+* `SetSelectedItem(string/table item, boolean run_callback, boolean no_items_clbk)` Sets the selected item or if free_typing is enabled sets the value. Note: `item` has to be the exact value of what you want to select, if it's a table then you need to give this function the table.
+* `SelectedItem()` Returns the currently selected items or if free_typing is enabled the value written.
+
+# Slider
+
+## Values
+* `value` [Number] Value of the slider, has to be in range of the set min/max. Defaults to 0.
+* `min` [Number] The minimum value that can be set in the slider. Defaults to `value`'s number..
+* `max` [Number] The maximum value that can be set in the slider. Defaults to `value`'s number..
+* `step` [Number] How much should be added/subtracted to the value every time you slide the number. Defaults to 1.
+* `floats` [Number] How much decimal points does the number allowed to have? Defaults to 3 and can be inherited.
+* `wheel_control` [Boolean] Should the slider be controlled by the mouse wheel as well? Defaults to false and can be inherited.
+
+## Functions
+* `Value()` Returns the number value of the slider.
+* `SetValue(number value, boolean run_callback)` Sets the value of the slider. `value` is the number value and `run_callback` decides whether to run the callback with setting the value.
+* `SetValueByPercentage(number percent, boolean run_callback)` like `SetValue` but sets using a percentage value.
+* `SetStep(number step)` Sets the step value. 
