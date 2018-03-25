@@ -3,8 +3,8 @@
 
 All items including menus inherit the **Item** class, this means that all values and functions that this class has they have too.
 
-## Item
-### Basic values
+# Item / Button
+## Basic values
 * `name` [String] The name of the item, used to identify the item.
 * `text` [String] The text or string_id(if localized) of the item's title.
 * `help` [String] If defined, this will show help text in a tooltip near the item.
@@ -19,7 +19,7 @@ All items including menus inherit the **Item** class, this means that all values
 * `items` [Table] Tells the item you need a context menu, the items can be defined like this: 
    * {{text = "Item" on_callback = ClassClbk(self, "clbk")}, "An item without callback"} *Currently you can't use a context menu on a ComboBox*.
 
-### Inherit values
+## Inherit values
 *Values that if are defined from a menu, are inherited by their items.*
 To make the values private, put them inside a table named "private" when instantiating the item*
 * `localized` [Boolean] Is the item localized? defaults to false.
@@ -36,7 +36,7 @@ Typing a number will use that number for x,y offset.
 * `text_vertical` [String top/center/bottom] Same as text_vertical but vertically, defaults to top.
 * `size_by_text` [Boolean] Sets the item's size based of its text(used mostly by buttons and dividers)
 * `ignore_align` [Boolean] Should align items ignore the item when aligning?
-### Customization
+## Customization
 *Who doesn't like that ;)*
 \* - *Does not inherit*
 * `foreground` The foreground color, this includes text, anything beyond the background.
@@ -56,10 +56,10 @@ Typing a number will use that number for x,y offset.
 *`min_height`[Number] This sets a minimum value for the height.
 * `last_y_offset` [Number] Normally when the align items function reaches the end, it takes the last item's offset(or the one with largest bottom position) and adds it to the menu's height, this overrides it.
 * `background_alpha` [Number] Opacity for the background.
-### Animations
+## Animations
 *Hopefully expanded in the future*
 * `animate_colors` Should colors in the item be animated(on highlighting/un-highlighting)
-### Border
+## Border
 * `border_color` Color for the border if used.
 * `border_visible` [Boolean] Sets the whole border visible.
 * `border_left` [Boolean] Sets the left border visible.
@@ -75,6 +75,8 @@ Typing a number will use that number for x,y offset.
 * `border_height` [Number] Height of the border.
 * `override_panel` [MenuUI Item] Can be used to override the panel of the item. For example, if you want to put the item inside a button.
 
+## Functions
+
 # ComboBox
 
 ## Values
@@ -88,7 +90,7 @@ Typing a number will use that number for x,y offset.
 ## Functions
 * `Value()` Returns the index/key of the selected item.
 * `SetItems(table items)` Sets the items of the ComboBox, items being the new items.
-* `SetValue(anything value, boolean run_callback, boolean no_items_clbk)` Sets the value of the ComboBox. `value` is mostly the index of the selected item but can be a string if free_typing is enabled, `run_callback` determines if any callback should be called and `no_items_clbk` will disable individual callbacks for items if enabled.
+* `SetValue(anything value, boolean run_callback, boolean no_items_clbk)` Sets the value of the item. `value` is mostly the index of the selected item but can be a string if free_typing is enabled, `run_callback` determines if any callback should be called and `no_items_clbk` will disable individual callbacks for items if enabled.
 * `SetSelectedItem(string/table item, boolean run_callback, boolean no_items_clbk)` Sets the selected item or if free_typing is enabled sets the value. Note: `item` has to be the exact value of what you want to select, if it's a table then you need to give this function the table.
 * `SelectedItem()` Returns the currently selected items or if free_typing is enabled the value written.
 
@@ -98,12 +100,68 @@ Typing a number will use that number for x,y offset.
 * `value` [Number] Value of the slider, has to be in range of the set min/max. Defaults to 0.
 * `min` [Number] The minimum value that can be set in the slider. Defaults to `value`'s number..
 * `max` [Number] The maximum value that can be set in the slider. Defaults to `value`'s number..
-* `step` [Number] How much should be added/subtracted to the value every time you slide the number. Defaults to 1.
+* `step` [Number] How much should be added/subtracted to the value every time you increase/decresae the number using wheel control. Defaults to 1.
 * `floats` [Number] How much decimal points does the number allowed to have? Defaults to 3 and can be inherited.
 * `wheel_control` [Boolean] Should the slider be controlled by the mouse wheel as well? Defaults to false and can be inherited.
 
 ## Functions
 * `Value()` Returns the number value of the slider.
-* `SetValue(number value, boolean run_callback)` Sets the value of the slider. `value` is the number value and `run_callback` decides whether to run the callback with setting the value.
+* `SetValue(number value, boolean run_callback)` Sets the value of the item. `value` is the number value and `run_callback` decides whether to run the callback after the value is set.
 * `SetValueByPercentage(number percent, boolean run_callback)` like `SetValue` but sets using a percentage value.
-* `SetStep(number step)` Sets the step value. 
+* `SetStep(number step)` Sets the step value.
+
+
+# TextBox / NumberBox
+## Why would you use NumberBox instead of Slider?
+* You don't have to set a minimum and a maximum.
+* Sliding is not based on mouse position but is based on step.
+* You prefer the style of the numberbox.
+
+
+## Values
+* `value` [String] Value of the textbox.
+* `filter` [String] Currently only used to make the textbox numbers only by setting this value to "number"(NumberBox pretty much)
+* `lines` [Number]
+* `forbidden_chars` [Table] Characters that the textbox shouldn't allow to type(does not affect SetValue).
+* `focus_mode` [Boolean] Normally if the mouse exits the textbox this closes the textbox, if you turn this on, only when you press enter or click with the mouse somewhere it will close the textbox.
+* `auto_focus` [Boolean] If `focus_mode` is on, this will auto focus the textbox without you actually press the mouse, this is used in the InputDialog so you can type as soon as the dialog opens.
+* `step` [Number] How much should be added/subtracted to the value every time you slide the number by holding right mouse button and move the mouse.
+* `floats` [Number] Same as slider the one in slider but only active with NumberBox(filter="number").
+* `no_slide` [Boolean] Turns off sliding of the number if the textbox is a numberbox.
+
+## Functions
+* `Value()` Returns the value of the textbox.
+* `SetValue(String/Number value, Boolean run_callback)` Sets the value of the item. `value` is the string value if it's a textbox or number value if it's a numberbox, `run_callback` decides whether to run the callback after the value is set.
+* `SetStep(number step)` Sets the step value, use only if it's a numberbox.
+
+# Toggle
+
+## Values
+* `value` [Boolean] Value of the toggle true for on false for off.
+## Functions
+* `Value()` Returns the boolean value of the toggle.
+* `SetValue(boolean value, boolean run_callback)` Sets the value of the item. `value` is the boolean value and `run_callback` decides whether to run the callback after the value is set.
+
+# Keybind
+
+## Values
+* `value` [String] The keybind key. Defaults to none.
+* `supports_keyboard` [Boolean] Should the item listen to the keyboard? Defaults to true and the value can be inherited.
+* `supports_mouse` [Boolean] Should the item listen to the mouse? Defaults to false and the value can be inherited.
+
+## Functions
+* `Value()` Returns the keybind as a string
+* `GetKeyBind()` Returns the keybind but in idstring form.
+* `SetValue(string value, boolean run_callback)` Sets the value of the item. `value` is the keybind key and `run_callback` decides whether to run the callback after the value is set.
+
+# ImageButton
+
+## Values
+
+## Functions
+
+# ColorTextBox
+
+## Values
+
+## Functions
