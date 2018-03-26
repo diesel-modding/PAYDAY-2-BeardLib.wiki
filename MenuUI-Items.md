@@ -1,6 +1,5 @@
-**This page is missing some information and will be updated**
 
-**Some values are only available in BeardLib 2.9+**
+**This page is missing some information and will be updated**
 
 All items including menus inherit the **Item** class, this means that all values and functions that this class has they have too.
 
@@ -17,7 +16,11 @@ All items including menus inherit the **Item** class, this means that all values
   * Function: function(item) item:Panel():set_position(0, 10) end
   * String: Left, Right, Top, Bottom, Center(can be combined)
   * Table: {0, 10}
+* `index` [Number] Lets you insert the item in a specific place, setting this to 1 will put it as first item.
 * `on_right_click` [Function] A function that should be called when pressing right click on an item(will not work if you have a context menu and did not change its key from right click)
+* `inherit_value` [Table] A table where you can define values to **only** inherit to the items, this means that if you put a value inside of it and have a different value outside of it the outer one will not be inherited. Values that can inherit from other values like `help_localized` can from `localized` will not inherit as you'd expect them to.
+* `private` [Table] A table that sets private values, any value inside of it will **not** inherit to the children at all.
+* `highlight` [Boolean] Should the item be highlighted as soon as it's created?
 
 ### Context menu
 * `items` [Table] Tells the item you need a context menu, the items can be defined like this: 
@@ -27,16 +30,15 @@ All items including menus inherit the **Item** class, this means that all values
 
 ### Inherit values
 *Values that if are defined from a menu, are inherited by their items.*
-To make the values private, put them inside a table named "private" when instantiating the item*
 * `localized` [Boolean] Is the item localized? defaults to false.
-* `localized_items` [Boolean] Are context menu or combobox items localized? Defaults to `localized` value.
-* `localized_help` [Boolean] Is the help text localized? Defaults to `localized` value.
+* `items_localized` [Boolean] Are context menu or combobox items localized? Defaults to `localized` value.
+* `help_localized` [Boolean] Is the help text localized? Defaults to `localized` value.
 * `size` [Number] The size of the item, defaults to 18.
 * `offset`[Number/Table] How much is the item pushed in its x and y position(will shrink the item horizontally).
 Typing a number will use that number for x,y offset.
 * `text_offset`[Number/Table] Like offset but inside the item itself(will grow the item vertically).
 * `font` [String] Font of the item. Defaults to "fonts/font_large_mf"
-* `font_size` [Number] The size of the font(currently it might not be recommended to use it, use "size" instead.
+* `font_size` [Number] The size of the font(currently it might not be recommended to use it, use "size" instead).
 * `kerning` [Number] The kerning of the text, like spacing between characters.
 * `text_align`[String left/center/right] The horizontal placement of the text inside its own body, defaults to left.
 * `text_vertical` [String top/center/bottom] Same as text_vertical but vertically, defaults to top.
@@ -45,7 +47,9 @@ Typing a number will use that number for x,y offset.
 
 ### Customization
 *Who doesn't like that ;)*
+
 \* - *Does not inherit*
+
 * `foreground` The foreground color, this includes text, anything beyond the background.
 * `foreground_highlight` The foreground but when highlighted.
 * `auto_foreground` MenuUI will try to guess which foreground color(white or black) will fit to the background color.
@@ -85,6 +89,57 @@ Typing a number will use that number for x,y offset.
 * `override_panel` [MenuUI Item] Can be used to override the panel of the item. For example, if you want to put the item inside a button.
 
 ### Functions
+* `Name()` Returns the name of the item.
+* `Text()` Returns the text of the item.
+* `Label()` Returns the label of the item if is set.
+* `SetEnabled(boolean enabled)` Sets whether the item is enabled or not.
+* `SetVisible(boolean visible, boolean no_align)` Sets whether the item is visible or not. Normally if you set something visible or not the menu has to update itself so it can re-align items properly `no_align` can disable that if is set to true(mostly used for optimization)
+* `SetCallback(function callback)` Sets a callback for the item.
+* `SetLabel(anything label)` Sets a label for the item.
+* `Configure(params)` Sets new parameters for the item and recreats the item.
+* `Enabled()` Returns if the item is enabled.
+* `Visible()` Returns if the item is visible.
+* `Destroy()` Destroys the item(Don't worry it's safe to call).
+* `Index()` Returns the place of the item. You should use this instead of item.index as this will find the exact place of it.
+* `SetIndex(number index, boolean no_align)` Sets an index for the item, no_align will disable auto aligning if is set to true(important for the item's position to update).
+* `SetLayer(number layer)` Sets a layer for the item. In other words, the higher the layer the higher it will be among other panels.
+* `RunCallback(function clbk, params...)` Runs clbk or `on_callback` if is set, the callback will be called with the item as first parameter and then `params...` which can be anything.
+* `Panel()` Returns the GUI panel of the item.
+* `Parent()` Returns the parent menu of the item.
+* `ParentPanel()` Returns the parent GUI panel of the item's panel.
+* `TextHeight()` Returns the height of the title if is alive or 0 if not.
+* `Inside(number x, number y)` Returns whether `x` and `y` is inside the item.
+* `MouseFocused(number x, number y)` A better version of `Inside` that checks if the item is alive and visible and will use the mouse position if x and y are not defined.
+* `alive()` Returns if the item's GUI panel is alive. Lets you do stuff like this: alive(item).
+* `title_alive()` Returns whether the item has an alive title GUI text, mostly used internally.
+
+#### Position and Size Functions
+* `SetPosition(number x, number y)` Sets an exact position using X and Y.
+* `SetPosition(table position)` Sets an exact position using X and Y inside a table(like {0, 10}).
+* `SetPosition(function position)` Sets a position function, might look like this: function(item) item:Panel():set_x(0) end.
+* `SetPosition(string position)` Sets a string position for the item, like: Left, Right, Top, Bottom, Center(can be combined).
+* `X` Returns the X position.
+* `Y` Returns the Y position.
+* `W()/Width()` Returns the width.
+* `H()/Height()` Returns the height.
+* `Right` Returns the right position.
+* `AdoptedItems()` Returns items taht were "adopted" by the item(aka injected).
+* `Position()` Returns the last set position(not exact position).
+* `Location()/LeftTop()` Returns the exact position of the item(X,Y).
+* `RightTop()` Returns right and top(Y) position.
+* `LeftBottom()` Returns left(X) and bottom position.
+* `RightBottom()` Returns right and bottom position.
+* `Center()` Returns the center X,Y position.
+* `CenterX()` Returns the center X position.
+* `CenterY()` Returns the center Y position.
+* `OuterWidth()` Returns the X position added with X offset.
+* `OuterHeight()` Returns the Y position added with Y offset.
+* `Offset()` Returns the offset.
+* `OffsetX()` Returns the X offset.
+* `OffsetY()` Returns the Y offset.
+* `TextOffset()` Returns the text offset.
+* `TextOffsetX()` Returns the X text offset.
+* `TextOffsetY()` Returns the Y text offset.
 
 # ComboBox
 
