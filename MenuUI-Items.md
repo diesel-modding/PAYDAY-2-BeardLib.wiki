@@ -1,5 +1,5 @@
-
 **This page is missing some information and will be updated**
+**Some values are only available in BeardLib 2.9+**
 
 All items including menus inherit the **Item** class, this means that all values and functions that this class has they have too.
 
@@ -16,8 +16,13 @@ All items including menus inherit the **Item** class, this means that all values
   * Function: function(item) item:Panel():set_position(0, 10) end
   * String: Left, Right, Top, Bottom, Center(can be combined)
   * Table: {0, 10}
+* `on_right_click` [Function] A function that should be called when pressing right click on an item(will not work if you have a context menu and did not change its key from right click)
+
+### Context menu
 * `items` [Table] Tells the item you need a context menu, the items can be defined like this: 
    * {{text = "Item" on_callback = ClassClbk(self, "clbk")}, "An item without callback"} *Currently you can't use a context menu on a ComboBox*.
+* `open_list_key` [String/Idstring] Changes the key that opens the list(only mouse keys, left = "0" right = "1"(default))
+* `searchbox` [Boolean] Adds a searchbox to the context menu.
 
 ### Inherit values
 *Values that if are defined from a menu, are inherited by their items.*
@@ -36,9 +41,9 @@ Typing a number will use that number for x,y offset.
 * `text_vertical` [String top/center/bottom] Same as text_vertical but vertically, defaults to top.
 * `size_by_text` [Boolean] Sets the item's size based of its text(used mostly by buttons and dividers)
 * `ignore_align` [Boolean] Should align items ignore the item when aligning?
+
 ### Customization
 *Who doesn't like that ;)*
-
 \* - *Does not inherit*
 * `foreground` The foreground color, this includes text, anything beyond the background.
 * `foreground_highlight` The foreground but when highlighted.
@@ -57,9 +62,11 @@ Typing a number will use that number for x,y offset.
 *`min_height`[Number] This sets a minimum value for the height.
 * `last_y_offset` [Number] Normally when the align items function reaches the end, it takes the last item's offset(or the one with largest bottom position) and adds it to the menu's height, this overrides it.
 * `background_alpha` [Number] Opacity for the background.
+
 ### Animations
 *Hopefully expanded in the future*
 * `animate_colors` Should colors in the item be animated(on highlighting/un-highlighting)
+
 ### Border
 * `border_color` Color for the border if used.
 * `border_visible` [Boolean] Sets the whole border visible.
@@ -135,6 +142,19 @@ Typing a number will use that number for x,y offset.
 * `SetValue(String/Number value, Boolean run_callback)` Sets the value of the item. `value` is the string value if it's a textbox or number value if it's a numberbox, `run_callback` decides whether to run the callback after the value is set.
 * `SetStep(number step)` Sets the step value, use only if it's a numberbox.
 
+# ColorTextBox
+Very similar to textbox but for colors.
+Read about TextBox before reading about this.
+
+### Values
+* `value` [String/Color] A hex value(string/argb) of the color or a color value.
+* `color_dialog` [Boolean] Should a color dialog show up(It has a cool ARGB slider :c)
+
+### Functions
+* `Value()` Returns the color of the item.
+* `HexValue()` Returns the color of the item in hex format.
+* `SetValue(string value, ...)` Sets the color of the item, can be both hex color and color, the rest of the parameters are explained in TextBox.
+
 # Toggle
 
 ## Values
@@ -158,11 +178,14 @@ Typing a number will use that number for x,y offset.
 # ImageButton
 
 ### Values
+* `texture` Texture of the image.
+* `texture_rect` Texture rectangle of the image, if used. Pivot points have to be left and top of what you need.
+* `icon_w` Specific width for the image(unlike 'w' which gets subtracted with the x image offset)
+* `icon_h` Specific height for the image(unlike 'h' which gets subtracted with the y image offset)
+* `img_offset` [Table/Number] Offset for the image, useful if you want to have the image smaller while button itself bigger, defaults to {0,0}
+* `img_offset_x` [Number] Specific x offset for the image.
+* `img_offset_y` [Number] Specific y offset for the image.
+* `highlight_image` [Boolean] Should the image change color when highlighting(uses forground color)
 
 ### Functions
-
-# ColorTextBox
-
-### Values
-
-### Functions
+* `SetImage(texture, texture_rect)` Sets a texture and texture rectangle for the item.
