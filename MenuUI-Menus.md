@@ -6,9 +6,9 @@ https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-Item
 ### Creation
 Can be created through MenuUI and any menu type item like this:
 ```lua
-    MyRandomMenu:Menu({
-        name = "2ndMenu",
-    })
+MyRandomMenu:Menu({
+    name = "2ndMenu",
+})
 ```
 
 ### Values
