@@ -5,7 +5,7 @@
 Can be created inside menu type items:
 ```lua
     MyRandomMenu:Keybind({
-        name = "MyButton",
+        name = "MyKeybind",
         text = "Keybind item",
         value = "f1",
         on_callback = function(item)
