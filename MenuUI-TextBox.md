@@ -13,6 +13,17 @@ MyRandomMenu:TextBox({
     end
 })
 ```
+Or if a NumberBox:
+```lua
+MyRandomMenu:NumberBox({
+    name = "MyNumberBox",
+    text = "Number box",
+    value = "0",
+    on_callback = function(item)
+        log("Value changed!", tostring(item:Value()))
+    end
+})
+```
 
 ### Why would you use NumberBox instead of Slider?
 * You don't have to set a minimum and a maximum.
@@ -37,6 +48,18 @@ MyRandomMenu:TextBox({
 
 # ColorTextBox
 Pretty much TextBox but modified for colors
+### Creation
+Can be created inside menu type items:
+```lua
+MyRandomMenu:ColorTextBox({
+    name = "ColorItem",
+    text = "My cool color",
+    value = Color(1,1,1),
+    on_callback = function(item)
+        log("New color!", tostring(item:Value()))
+    end
+})
+```
 
 ### Values
 * `value` [String/Color] A hex value(string/argb) of the color or a color value.
