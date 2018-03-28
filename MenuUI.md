@@ -1,23 +1,20 @@
-
-**This page is missing some information and will be updated**
-
-MenuUI is a built-in menu system in BeardLib that allows you to make menus that are simpler, faster and better looking than the current menu system pd2 has to offer.
+MenuUI is a built-in menu system in BeardLib that allows you to make menus that are simpler, faster and better looking than the current menu system PD2 has to offer.
 
 # Why was it created?
 
 When I started working on the editor I was in a dilemma on whether to use the in game menu system or make my own thing. and well, the normal menu system(aka MenuNodeGUI) is really limited and old, and it's far too complex for what it's trying to achieve plus not talking about how unfriendly it is when you want to do something more complex.
 
 # What does it offer
-* Simple yet extensive menu system
+* Simple yet extensive menu system.
 * Textboxes that support copy pasting and have a history table for undo and redo and in general much more responsive than any input box overkill made.
-* Combo Boxes instead of multi choice
-* 4 ways to position items, normal(rows), grid(fit items), position string(left, right, center, bottom, top, etc) and position function(function is called when the items need to get re-positioned)
+* Combo Boxes instead of multi choice.
+* Multiple ways of positioning an item: menu aligning, absolute positions, position strings and position functions.
 * More
 
 # MenuUI Object
 The root of your menu, this will take care of events to supply to the items such as mouse movement and keyboard input and to toggle your menu.
 
-You can create the menu anytime. However, if you're creating it before managers.gui_data gets initialized you'll have to use the "create_items" value callback so MenuUI can create the items when it's ready.
+You can create the menu almost anytime. However, if you're creating it before managers.gui_data gets initialized you'll have to use the "create_items" value callback so MenuUI can create the items when it's ready.
 
 ```lua
 self._menu = MenuUI:new({
@@ -25,16 +22,17 @@ self._menu = MenuUI:new({
     create_items = callback(self, self, "CreateItems"),
 })
 ```
-Values:
-each value in MenuUI classes gets automatically merged into the class, you can add your own values and even can replace core functions if you want!
-some values however, get some special treatment, like the offset value and some get replaced automatically like the height and width value.
 
-General 
+Values:
+each value in MenuUI classes gets automatically merged into the class, you can add your own values and even replace core functions if you want!
+Some values however, get some special treatment, like the offset value and some get replaced automatically like the height and width value.
+
+### General 
 * `name` [String] The name of your MenuUI, can be used to identify it.
 * `create_item` [Function] The function will always get called when MenuUI finishes building, you don't have to use it if you're building your menu after managers.gui_data gets created but it's recommended to use it either way.
 * `layer` [Number] The layer is simply the drawing priority for the engine's GUI, if your menu is hidden by the default menus or any other menus you can increase this.
 
-Colors/Customization
+### Colors/Customization
 * `background_color` [Color] Color of the background for the MenuUI object. 
 * `background_blur` [Boolean] **Replaces background_color** Should the background of the menu be blurred?
 * `help_background_color` [Color] Background color of the help popup.
@@ -45,7 +43,7 @@ Colors/Customization
 Logic
 * `show_help_time` [Number] How much seconds after the user highlights the item should the help popup show
 
-Functions:
+### Functions:
 * `Enabled`[Returns a Boolean] whether the menu is enabled or not.
 * `Enable` Enables the menu.
 * `Disable` Disables the menu.
@@ -64,8 +62,18 @@ Functions:
 Item functions:
 Each item function has parameters value which is a table that you feed the values into.
 
-* `Menu` a simple menu.
-* `Group` like menu but can have a title and is toggleable, currently its background is not a full background like the one in the Menu item.
-* `DivGroup` like a group but has no toggle.
+*Currently Group and DivGroup cannot work from MenuiUI itself, it's recommended to create one first menu and put groups there.*
 
-All items page: https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-Items
+
+# Items
+MenuUI has a few items, menus are considered items as they inherit the Item class as well.
+
+It's recommended to first read about item before reading on any other items(including menus)
+
+* [Item/Button/Divider](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-Item)
+* [Menus](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-Menus)
+* [Toggle](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-Toggle)
+* [ComboBox](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-ComboBox)
+* [Slider](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-Slider)
+* [TextBox/NumberBox/ColorTextBox](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-TextBox)
+* [Keybind](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-Keybind)
