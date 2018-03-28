@@ -9,6 +9,7 @@ NOTE: The wiki is currently incomplete and will be continued to be updated ASAP
 * [ModuleBase](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/ModuleBase)
 * [MenuHelperPlus](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/MenuHelperPlus/)
 * [MapFramework](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/MapFramework)
+* [MenuUI](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/MenuUI)
 
 # Miscellaneous
 * [Main Utils](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/Main-Utils)
