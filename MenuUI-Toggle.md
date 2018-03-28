@@ -4,14 +4,14 @@
 ### Creation
 Can be created inside menu type items:
 ```lua
-    MyRandomMenu:Toggle({
-        name = "MyToggle",
-        text = "This is a toggle",
-        value = true,
-        on_callback = function(item)
-            log("I was toggled to", tostring(item:Value()))
-        end
-    })
+MyRandomMenu:Toggle({
+    name = "MyToggle",
+    text = "This is a toggle",
+    value = true,
+    on_callback = function(item)
+        log("I was toggled to", tostring(item:Value()))
+    end
+})
 ```
 
 ## Values
