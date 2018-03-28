@@ -42,15 +42,17 @@ MyRandomMenu:Menu({
 ### Creation
 Can be created through MenuUI and any menu type item like this:
 ```lua
-    MyRandomMenu:Group({
-        name = "2ndMenu",
-    })
+MyRandomMenu:Group({
+    name = "2ndMenu",
+    text = "A group!"
+})
 ```
 or if a DivGroup:
 ```lua
-    MyRandomMenu:DivGroup({
-        name = "3rdMenu",
-    })
+MyRandomMenu:DivGroup({
+    name = "3rdMenu",
+    text = "Div group!"
+})
 ```
 ### DivGroup
 The difference between Group and DivGroup is that div group sets `divider_type` to true which makes the item like a divider but it has items, this also disables toggling for the group.
