@@ -44,20 +44,20 @@ Logic
 * `show_help_time` [Number] How much seconds after the user highlights the item should the help popup show
 
 ### Functions:
-* `Enabled`[Returns a Boolean] whether the menu is enabled or not.
-* `Enable` Enables the menu.
-* `Disable` Disables the menu.
-* `Toggle` Toggles the menu, if its enabled then it will disable the menu if not it will enable it.
-* `MouseInside` [Returns a Boolean] If any menu has the mouse inside, useful if your menu has more functions to it.
-* `ShouldClose` [Returns a Boolean] Should the menu close, returns false if the menu is focused on something.
+* `Enabled()`[Returns a Boolean] whether the menu is enabled or not.
+* `Enable()` Enables the menu.
+* `Disable()` Disables the menu.
+* `Toggle()` Toggles the menu, if its enabled then it will disable the menu if not it will enable it.
+* `MouseInside()` [Returns a Boolean] If any menu has the mouse inside, useful if your menu has more functions to it.
+* `ShouldClose()` [Returns a Boolean] Should the menu close, returns false if the menu is focused on something.
 * `GetMenu(name, shallow)` [Returns Menu/Group]
    * `name` Name of the menu.
    * `shallow` Search in the children of the menu?
  * `GetItem(name, shallow)` [Returns any item including menus]
    * `name` Name of the item.
    * `shallow` Search inside the children of the menu?
-* `Focused` [Returns a Boolean] Returns true if any menu has a highlighted item or user is currently typing in an inputbox.
-* `Typing` [Returns a Boolean] Returns true if the user is typing in an inputbox.
+* `Focused()` [Returns a Boolean] Returns true if any menu has a highlighted item or user is currently typing in an inputbox.
+* `Typing()` [Returns a Boolean] Returns true if the user is typing in an inputbox.
 
 Item functions:
 Each item function has parameters value which is a table that you feed the values into.
