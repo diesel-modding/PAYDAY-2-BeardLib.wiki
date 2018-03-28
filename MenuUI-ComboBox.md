@@ -7,10 +7,11 @@ Can be created inside menu type items:
 MyRandomMenu:ComboBox({
     name = "MyComboBox",
     text = "MANY ITEMS",
-    items = {"OOO", "Another item", {text = "Boop", on_callback = function() log("Booped") end}},
+    items = {"OOO", {text = "Boop", on_callback = function() log("Booped") end}},
     value = 1,
     on_callback = function(item)
-        log("Selected item", tostring(item:SelectedItem()), "Index", tostring(item:Value()))
+        log("Selected item", tostring(item:SelectedItem()))
+        log("Index", tostring(item:Value()))
     end
 })
 ```
