@@ -13,6 +13,7 @@ MyRandomMenu:ComboBox({
         log("Selected item", tostring(item:SelectedItem()), "Index", tostring(item:Value()))
     end
 })
+```
 
 ### Values
 * `items` [Table] The items of the ComboBox, can be like:
