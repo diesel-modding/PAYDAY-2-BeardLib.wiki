@@ -4,24 +4,24 @@ All items including menus inherit the **Item** class, this means that all values
 ### Creation
 Can be created inside menu type items:
 ```lua
-    MyRandomMenu:Button({
-        name = "MyButton",
-        text = "Press me!",
-        on_callback = function(item)
-            log("I was pressed!")
-        end
-    })
+MyRandomMenu:Button({
+    name = "MyButton",
+    text = "Press me!",
+    on_callback = function(item)
+        log("I was pressed!")
+    end
+})
 ```
 Or if a Divider:
 ```lua
-    MyRandomMenu:Button({
-        name = "Divider",
-        text = "I cannot be pressed :("
-    })
+MyRandomMenu:Divider({
+    name = "Divider",
+    text = "I cannot be pressed :("
+})
 ```
 You can also create a quick divider like this
 ```lua
-    MyRandomMenu:Text("another_div")
+MyRandomMenu:Text("another_div")
 ```
 
 ### Basic values
