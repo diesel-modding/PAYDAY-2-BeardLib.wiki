@@ -5,3 +5,4 @@
 * [Implementing into your mod](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/Implementing-into-your-mod)
 * [Modules](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/Module-Config)
 * [MenuHelperPlus](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/MenuHelperPlus/)
+* [MenuUI](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/MenuUI/)
