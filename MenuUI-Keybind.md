@@ -4,14 +4,14 @@
 ### Creation
 Can be created inside menu type items:
 ```lua
-    MyRandomMenu:Keybind({
-        name = "MyKeybind",
-        text = "Keybind item",
-        value = "f1",
-        on_callback = function(item)
-            log("New keybind key!", tostring(item:Value()))
-        end
-    })
+MyRandomMenu:Keybind({
+    name = "MyKeybind",
+    text = "Keybind item",
+    value = "f1",
+    on_callback = function(item)
+        log("New keybind key!", tostring(item:Value()))
+    end
+})
 ```
 
 ### Values
