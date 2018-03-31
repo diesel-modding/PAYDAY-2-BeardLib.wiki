@@ -43,7 +43,7 @@ This example is what you would put inside your main node within your [mod config
 		<sound id="m4_fire_single" path="fire.ogg"/>
 		<sound id="m4_tighten" path="enter_sight.ogg"/>
 		<sound id="m4_fire_single" path="fire.ogg" prefix="suppressed_a"/>
-	<sounds>
+	</sounds>
 </Sounds>
 ```
 
