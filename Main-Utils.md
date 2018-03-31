@@ -1,3 +1,5 @@
+*This page is outdated and will be eventually updated to match BeardLib's latest version.*
+
 # JSON Functions
 
 ## json.custom_encode(tbl)
