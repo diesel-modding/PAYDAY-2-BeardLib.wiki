@@ -50,9 +50,5 @@ This example is what you would put inside your main node within your [mod config
 This replaces the m4 sounds. Due to how SuperBLT loops the sounds, you should either define use_fix in the sounds section of your custom weapon or use the autofire sound fix mod: https://modworkshop.net/mydownloads.php?action=view_down&did=20403
 
 # Functions
-
-## SoundsModule:RegisterHook()
-
-Called when the tweak data is available, this will call ReadSounds()
 ## SoundsModule:ReadSounds(data, prev_dir)
-Called by RegisterHook to load the sounds into the CustomSoundManager and is called if it finds the "sounds" meta inside the config.
+Called by the init function to load the sounds into the CustomSoundManager and is called if it finds the "sounds" meta inside the config.
