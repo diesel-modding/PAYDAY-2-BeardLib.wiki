@@ -62,3 +62,5 @@ The difference between Group and DivGroup is that div group sets `divider_type` 
 
 ### Functions
 `ToggleGroup()` Toggles the group, if it's closed then it will open it and if not it will close it.
+`CloseGroup()` Closes the group.
+`OpenGroup()` Opens the group.
