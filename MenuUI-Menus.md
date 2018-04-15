@@ -58,9 +58,9 @@ MyRandomMenu:DivGroup({
 The difference between Group and DivGroup is that div group sets `divider_type` to true which makes the item like a divider but it has items, this also disables toggling for the group.
 
 ### Values
-`closed` is the group closed?
+* `closed` is the group closed?
 
 ### Functions
-`ToggleGroup()` Toggles the group, if it's closed then it will open it and if not it will close it.
-`CloseGroup()` Closes the group.
-`OpenGroup()` Opens the group.
+* `ToggleGroup()` Toggles the group, if it's closed then it will open it and if not it will close it.
+* `CloseGroup()` Closes the group.
+* `OpenGroup()` Opens the group.
