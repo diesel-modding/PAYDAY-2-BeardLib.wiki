@@ -64,8 +64,10 @@ MyRandomMenu:ColorTextBox({
 ### Values
 * `value` [String/Color] A hex value(string/argb) of the color or a color value.
 * `no_color_dialog` [Boolean] Should the color dialog not show up when pressing item(It has a cool ARGB slider :c)
+* `use_alpha` [Boolean] Should the color dialog include option for transparency slider? Defaults to true.
 
 ### Functions
 * `Value()` Returns the color of the item.
 * `HexValue()` Returns the color of the item in hex format.
+* `VectorValue()` Returns the vector color of the item (Vector3(value.r, value.g, value.b)), does not support alpha value.
 * `SetValue(string value, ...)` Sets the color of the item, can be both hex color and color, the rest of the parameters are explained in TextBox.
