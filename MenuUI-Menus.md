@@ -23,8 +23,9 @@ MyRandomMenu:Menu({
 
 * `SetScrollSpeed(number speed)` Sets the scrolling speed.
 * `RecreateItems()` Recreats all items.
-* `SetSize(number w, number h, boolean no_recreate)` Sets the size for the menu. `w` is the width, `h` is the height and `no_recreate` makes it so it doesn't recreate the items after the size is set. `w` and `h` can be null and will default to the current size if not defined.
+* `SetSize(number w, number h)` Sets the size for the menu. `w` is the width and `h` is the height `w` and `h` can be null and will default to the current size if not defined.
 * `SetVisible(boolean visible, boolean animate, boolean no_align)` Same as `Item:SetVisible(boolean visible, boolean no_align)` Only adds another parameter called `animate` to animate visibiity set.
+* `AlignItems(boolean menus, boolean no_parent)` Aligns items using the set `align_method`, `menus` sets whether to align first the children menus before aligning for the menu, `no_parent` will disable aligning of parent menu after the menu is aligned(note that when `menus` is on it sets `no_parent` to true for the children so it won't cause a stack overflow).
 * `GetMenu(string name, boolean shallow)` Searches for an item of type menu. `name` name of the menu, `shallow` limit search to the current menu? Or search the items of the items?
 * `GetItem(string name, boolean shallow)` Searches for an item. `name` name of the item, `shallow` limits search to current menu.
 * `ClearItems(anything label)` Clear all items. `label` if a label is defined, this will only remove items that have the label.
