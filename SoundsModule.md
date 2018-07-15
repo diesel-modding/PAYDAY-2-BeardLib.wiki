@@ -1,4 +1,5 @@
 
+
 # Module Definition
 
 The module is inherited from [ModuleBase](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/ModuleBase). So base parameters can be found there.
@@ -19,13 +20,16 @@ The name of the module you use as the meta of the module definition is 'Sounds' 
 	</sounds>
 </Sounds>
 ```
-### Only sound
+### Only `sound` node
 * `id` The id of the sound, can be found in tweak datas and in here https://docs.google.com/spreadsheets/d/1m0LBg2PKpB-bnWfOFj40AglCI1dLmAHLH3ydi3Y7uz8/edit?pli=1#gid=821157629 don't forget the prefix if there is.
+* `path` The path to the sound file (Has to be OGG format). The final directory will be *Mod Path + Directory + Path*
+Mod path is your mod path, `directory` is the directory value of `Sounds` node that holds the sound and `path` is the path to the sound file itself, usually used as a file name.
 * `stop_id` An id that should stop the sound like g18c_stop. if not defined, the stop id will be the id + "_stop"
-### Sound and Sounds
+### Only `Sounds` node
+* `directory` Directory of the sounds (Full explanation in the `path` value)
+### Both`Sound` and `Sounds` node
 *those values are mostly optional*
-*if defined from sounds meta, all sounds inside it will inherit the value(except directory)**
-* `directory` Directory of the sounds
+*if defined from the sounds node, all sounds inside it will inherit the value*
 * `prefix` The prefix of the sound. Some sounds in Payday 2 are separated by a "prefix" this lets you have multiple voices for heisters and many more things.
 * `load_on_play` By default the module will load the sounds as soon as the module itself loads(or if inside level module, when the level itself loads) you can change that so the sound is loaded only when it's played first, don't use that for heavy in file size sounds.
 * `unload` By default when the game loads to main menu or into a game it will unload all previously loaded sounds, you can set this to false to disable it.
