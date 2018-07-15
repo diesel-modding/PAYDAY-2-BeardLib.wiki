@@ -23,7 +23,7 @@ The name of the module you use as the meta of the module definition is 'Sounds' 
 ### Only `sound` node
 * `id` The id of the sound, can be found in tweak datas and in here https://docs.google.com/spreadsheets/d/1m0LBg2PKpB-bnWfOFj40AglCI1dLmAHLH3ydi3Y7uz8/edit?pli=1#gid=821157629 don't forget the prefix if there is.
 * `path` The path to the sound file (Has to be OGG format). The final directory will be *Mod Path + Directory + Path*
-Mod path is your mod path, `directory` is the directory value of `Sounds` node that holds the sound and `path` is the path to the sound file itself, usually used as a file name.
+Mod Path is your mod path, `directory` is the directory value of `Sounds` node that holds the sound and `path` is the path to the sound file itself, usually used as a file name.
 * `stop_id` An id that should stop the sound like g18c_stop. if not defined, the stop id will be the id + "_stop"
 ### Only `Sounds` node
 * `directory` Directory of the sounds (Full explanation in the `path` value)
