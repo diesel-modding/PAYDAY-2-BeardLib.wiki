@@ -63,20 +63,22 @@ Typing a number will use that number for x,y offset.
 * `text_align`[String left/center/right] The horizontal placement of the text inside its own body, defaults to left.
 * `text_vertical` [String top/center/bottom] Same as text_vertical but vertically, defaults to top.
 * `size_by_text` [Boolean] Sets the item's size based of its text(used mostly by buttons and dividers)
-* `ignore_align` [Boolean] Should align items ignore the item when aligning?
-
+* *`ignore_align` [Boolean] Should align items ignore the item when aligning?
+* `bg_callbacks` [Boolean] Background callbacks call through menu ui's update function instead of calling the callback right away. This is done sometimes to avoid erroring in some place or not having to wait for callbacks to finish in the main thread. Usually this should be turned off.
 ### Customization
 *Who doesn't like that ;)*
 
 \* - *Does not inherit*
 
-* `foreground` The foreground color, this includes text, anything beyond the background.
-* `foreground_highlight` The foreground but when highlighted.
-* `auto_foreground` MenuUI will try to guess which foreground color(white or black) will fit to the background color.
-* `background_color` Color of the background for the item.
-* `highlight_color` The color of the background for the item but when highlighted.
-* `accent_color` Accent color of the item, is set automatically for things like border color, scroll color and more.
-* `line_color` Some items like the texbox and combobox have a line below their control, this controls their color, defaults to accent_color.
+* `foreground` [Color] The foreground color, this includes text, anything beyond the background.
+* `foreground_highlight` [Color] The foreground but when highlighted.
+* `auto_foreground` [Boolean] MenuUI will try to guess which foreground color(white or black) will fit to the background color.
+* `background_color` [Color] Color of the background for the item.
+* `full_bg_color` [Color] Background that menu type items use in order to differentiate from background_color. You should use this value for menu type items.
+* `unhighlight_color` [Color] Color of the item when un-highlighted (uses background_color otherwise).
+* `highlight_color` [Color] The color of the background for the item but when highlighted.
+* `accent_color` [Color] Accent color of the item, is set automatically for things like border color, scroll color and more.
+* `line_color` [Color] Some items like the textbox and combobox have a line below their control, this controls their color, defaults to accent_color.
 * `enabled_alpha`[Number 0-1] The opacity of the item while enabled, defaults to 1.
 * `disabled_alpha` [Number 0-1] The opacity of the item when disabled, defaults to 0.5.
 * `control_slice` [Number 0-1] The "slice" of the control, for example, the slider's slide, defaults to 0.5(50%).
@@ -85,8 +87,12 @@ Typing a number will use that number for x,y offset.
 * *`min_width`[Number] This sets a minimum value for the width.
 * *`max_height`[Number] This sets a maximum value for the height.
 *`min_height`[Number] This sets a minimum value for the height.
-* `last_y_offset` [Number] Normally when the align items function reaches the end, it takes the last item's offset(or the one with largest bottom position) and adds it to the menu's height, this overrides it.
+* *`last_y_offset` [Number] Normally when the align items function reaches the end, it takes the last item's offset(or the one with largest bottom position) and adds it to the menu's height, this overrides it.
 * `background_alpha` [Number] Opacity for the background.
+* `context_background_color` [Color] Color of the context menu if present. Defaults to background_color (if set) or black color.
+* `scroll_color` [Color] Color of any scroll (menu's scroll, context menu scroll etc)
+* `click_btn` [Idstring] Sets the mouse button that runs the callback of the item.
+* `delay_align_items` [Boolean] Delay align items is for any item that is a menu to essentially delay the align of items (which meant to reduce the amount of aligns are called) this is a good optimization method for complicated menus that you want MenuUI to automatically align.
 
 ### Animations
 *Hopefully expanded in the future*
