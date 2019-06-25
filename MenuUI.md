@@ -2,17 +2,17 @@ MenuUI is a built-in menu system in BeardLib that allows you to make menus that 
 
 # Why was it created?
 
-When I started working on the editor I was in a dilemma on whether to use the in game menu system or make my own thing. and well, the normal menu system(aka MenuNodeGUI) is really limited and old, and it's far too complex for what it's trying to achieve plus not talking about how unfriendly it is when you want to do something more complex.
+When I started working on the editor I was in a dilemma on whether to use the in game menu system or make my own thing. The normal menu system(aka MenuNodeGUI) is really limited and old. And, it's far too complex for what it's trying to achieve. Plus, not talking about how unfriendly it is when you want to do something more complex.
 
 # What does it offer
 * Simple yet extensive menu system.
-* Textboxes that support copy pasting and have a history table for undo and redo and in general much more responsive than any input box overkill made.
+* Text boxes that support copy pasting and have a history table for undo and redo and in general are much more responsive than any input box overkill made.
 * Combo Boxes instead of multi choice.
 * Multiple ways of positioning an item: menu aligning, absolute positions, position strings and position functions.
-* More
+* Every item can host items.
 
 # MenuUI Object
-The root of your menu, this will take care of events to supply to the items such as mouse movement and keyboard input and to toggle your menu.
+The root of your menu. This will take care of events to supply to the items such as mouse movement and keyboard input and to toggle your menu.
 
 You can create the menu almost anytime. However, if you're creating it before managers.gui_data gets initialized you'll have to use the "create_items" value callback so MenuUI can create the items when it's ready.
 
@@ -25,7 +25,7 @@ self._menu = MenuUI:new({
 
 Values:
 each value in MenuUI classes gets automatically merged into the class, you can add your own values and even replace core functions if you want!
-Some values however, get some special treatment, like the offset value and some get replaced automatically like the height and width value.
+However, be careful, as some values are handled by MenuUI and will change from what you initially gave it when initializing the item.
 
 ### General 
 * `name` [String] The name of your MenuUI, can be used to identify it.
@@ -66,7 +66,10 @@ Each item function has parameters value which is a table that you feed the value
 
 
 # Items
-MenuUI has a few items, menus are considered items as they inherit the Item class as well.
+MenuUI has a few items. 
+Each item can be a menu but menus are always menus.
+Meaning that items by default are not menus; they don't run any menu events. But, if you add an item to the item it will act like a menu. This is done to have a button inside a button for example.
+**All items inherit the Item class!**
 
 It's recommended to first read about item before reading on any other items(including menus)
 
@@ -76,4 +79,7 @@ It's recommended to first read about item before reading on any other items(incl
 * [ComboBox](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-ComboBox)
 * [Slider](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-Slider)
 * [TextBox/NumberBox/ColorTextBox](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-TextBox)
-* [Keybind](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-Keybind)
+* [KeyBind](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-Keybind)
+* [Image/ImageButton](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-ImageButton)
+* [NoteBook](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/NoteBook)
+* [PopupMenu](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/PopupMenu)
