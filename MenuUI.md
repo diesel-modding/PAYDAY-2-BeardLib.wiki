@@ -47,23 +47,36 @@ Logic
 * `Enabled()`[Returns a Boolean] whether the menu is enabled or not.
 * `Enable()` Enables the menu.
 * `Disable()` Disables the menu.
+* `SetEnabled(enabled)` Toggles the menu based on `enabled` value.
 * `Toggle()` Toggles the menu, if its enabled then it will disable the menu if not it will enable it.
 * `MouseInside()` [Returns a Boolean] If any menu has the mouse inside, useful if your menu has more functions to it.
+* `IsMouseActive()` [Return a Boolean] Returns true if the menu has a currently active mouse (It might not be active because of another menu that opened after it)
 * `ShouldClose()` [Returns a Boolean] Should the menu close, returns false if the menu is focused on something.
-* `GetMenu(name, shallow)` [Returns Menu/Group]
-   * `name` Name of the menu.
-   * `shallow` Search in the children of the menu?
- * `GetItem(name, shallow)` [Returns any item including menus]
-   * `name` Name of the item.
-   * `shallow` Search inside the children of the menu?
+* `GetMenu(name, shallow)` [Returns any menu] Returns a menu that has the its name equal to `name`. `shallow` searches inside the children too.
+* `GetItem(name, shallow)` [Returns all] Returns an item that has the its name equal to `name`. `shallow` searches inside the children too.
+* `GetBackground()` [Returns color/null] Returns the background color.
+* `GetItemByLabel(label, shallow)` [Returns all] Returns an item that has the its label equal to `label`. `shallow` searches inside the children too.
 * `Focused()` [Returns a Boolean] Returns true if any menu has a highlighted item or user is currently typing in an inputbox.
 * `Typing()` [Returns a Boolean] Returns true if the user is typing in an inputbox.
+* `ReloadInterface(params, shallow)` A function that reloads MenuUI's interface. Currently only works properly for MenuUI only.
+   * `params` Parameters to update.
+   * `shallow` Reload only MenuUI?
+* `HideHelp()` Hides any visible help popup.
+* `CloseLastList()` Closes the last opened list (not popup menus).
+* `Param(param)` Returns the value of a parameter with the name of `param`.
+* `SetParam(param, value)` Sets the value of parameter with the name of `param` to `value`
+* `Destroy()` Destroys the menu entirely.
+* `RemoveItem(item)` Destroys `item` (You can also use item:Destroy() which does the same thing)
 
 Item functions:
-Each item function has parameters value which is a table that you feed the values into.
-
-*Currently Group and DivGroup cannot work from MenuiUI itself, it's recommended to create one first menu and put groups there.*
-
+MenuUI can only build menus (although items can be menus they are still considered "items")
+Each item creation function takes the `params` as its first parameter. `params` is essentially the parameters of the menu.
+* `Holder(params)` Makes a holder menu. https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-Menus#Holder
+* `Menu(params)` Makes a menu. https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-Menus#Menu
+* `Group(params)` Makes a group. https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-Menus#Group
+* `DivGroup(params)` Makes a div group. https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-Menus#DivGroup
+* `NoteBook(params)` Makes a note book menu. https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-Menus#NoteBook
+* `PopupMenu(params)` Makes a popup menu. https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-Menus#PopupMenu
 
 # Items
 MenuUI has a few items. 
@@ -81,5 +94,3 @@ It's recommended to first read about item before reading on any other items(incl
 * [TextBox/NumberBox/ColorTextBox](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-TextBox)
 * [KeyBind](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-Keybind)
 * [Image/ImageButton](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-ImageButton)
-* [NoteBook](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/NoteBook)
-* [PopupMenu](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/PopupMenu)
