@@ -2,7 +2,18 @@ All values and functions are inherited from here:
 https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-Item
 # Holder
 The most simple type of menu. Only holds items.
+If you don't need a scroll-able panel you should use this menu type instead of `Menu`.
 
+### Creation
+Can be created through MenuUI and any menu type item like this:
+```lua
+MyRandomMenu:Holder({
+    name = "Holdon"
+})
+```
+
+## Values
+* `auto_height` Should the menu automatically set the height based on items it has? Defaults to true.
 
 # Menu
 A Menu is a menu type with a scroll-able panel for the items.
@@ -15,9 +26,9 @@ MyRandomMenu:Menu({
 ```
 
 ## Values
-* `scrollbar` Should there by a scrollbar for the menu? You should set this to false if you are sure the menu will never have too many items to require a scrollbar. Defaults to true if the menu has `auto_height` set to false or `min_height` not set to null or `max_height` not set to null.
+* `scrollbar` Should there by a scrollbar for the menu? You should set this to false if you are sure the menu will never have too many items to require a scrollbar. Defaults to true if the menu has `auto_height` set to false or `min_height` not set to null or `max_height` not set to null (Recommended to use Holder instead in that case).
 * `scroll_width` Set a custom size for the scrollbar. Defaults to 8.
-
+* `auto_height` Should the menu automatically set the height based on items it has? Defaults to true if menu is a group.
 
 ## Functions
 
@@ -25,7 +36,6 @@ MyRandomMenu:Menu({
 * `SetSize(number w, number h)` Sets the size for the menu. `w` is the width and `h` is the height `w` and `h` can be null and will default to the current size if not defined.
 * `ScrollY()` [Number] Returns the current scroll Y position. Useful if you want to retain the position of the scroll.
 * `SetScrollY(number y)` Sets the Y position of the scroll.
-
 
 # Group/DivGroup
 *Inherits `Menu`*
