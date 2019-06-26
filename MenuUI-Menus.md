@@ -4,7 +4,7 @@ https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-Item
 The most simple type of menu. Only holds items.
 If you don't need a scroll-able panel you should use this menu type instead of `Menu`.
 
-### Creation
+## Creation
 Can be created through MenuUI and any menu type item like this:
 ```lua
 MyRandomMenu:Holder({
@@ -17,7 +17,7 @@ MyRandomMenu:Holder({
 
 # Menu
 A Menu is a menu type with a scroll-able panel for the items.
-### Creation
+## Creation
 Can be created through MenuUI and any menu type item like this:
 ```lua
 MyRandomMenu:Menu({
@@ -60,10 +60,10 @@ MyRandomMenu:DivGroup({
 ## DivGroup
 The difference between Group and DivGroup is that div group sets `divider_type` to true which makes the item like a divider but it has items, this also disables toggling for the group.
 
-### Values
+## Values
 * `closed` is the group closed?
 
-### Functions
+## Functions
 * `ToggleGroup()` Toggles the group, if it's closed then it will open it and if not it will close it.
 * `CloseGroup()` Closes the group.
 * `OpenGroup()` Opens the group.
