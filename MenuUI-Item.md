@@ -1,7 +1,7 @@
 All items including menus inherit the **Item** class, this means that all values and functions that this class has they have too.
 
 # Item / Button / Divider
-### Creation
+## Creation
 Can be created inside menu type items:
 ```lua
 MyRandomMenu:Button({
@@ -24,6 +24,7 @@ You can also create a quick divider like this
 MyRandomMenu:Text("another_div")
 ```
 
+## Values
 ### Basic values
 * `name` [String] The name of the item, used to identify the item.
 * `text` [String] The text or string_id(if localized) of the item's title.
@@ -41,6 +42,7 @@ MyRandomMenu:Text("another_div")
 * `inherit_value` [Table] A table where you can define values to **only** inherit to the items, this means that if you put a value inside of it and have a different value outside of it the outer one will not be inherited. Values that can inherit from other values like `help_localized` can from `localized` will not inherit as you'd expect them to.
 * `private` [Table] A table that sets private values, any value inside of it will **not** inherit to the children at all.
 * `highlight` [Boolean] Should the item be highlighted as soon as it's created?
+* `divider_type` [Boolean] This makes the item a "divider". Essentially disabling some mouse events. This usually means that no callbacks will be called and the item doesn't highlight at all. For groups this disables closing/opening of the group making them static.
 
 ### Context menu
 * `items` [Table] Tells the item you need a context menu, the items can be defined like this: 
@@ -65,7 +67,7 @@ Typing a number will use that number for x,y offset.
 * `size_by_text` [Boolean] Sets the item's size based of its text(used mostly by buttons and dividers)
 * *`ignore_align` [Boolean] Should align items ignore the item when aligning?
 * `bg_callbacks` [Boolean] Background callbacks call through menu ui's update function instead of calling the callback right away. This is done sometimes to avoid erroring in some place or not having to wait for callbacks to finish in the main thread. Usually this should be turned off.
-### Customization
+### Customization values
 *Who doesn't like that ;)*
 
 \* - *Does not inherit*
@@ -92,13 +94,12 @@ Typing a number will use that number for x,y offset.
 * `context_background_color` [Color] Color of the context menu if present. Defaults to background_color (if set) or black color.
 * `scroll_color` [Color] Color of any scroll (menu's scroll, context menu scroll etc)
 * `click_btn` [Idstring] Sets the mouse button that runs the callback of the item.
-* `delay_align_items` [Boolean] Delay align items is for any item that is a menu to essentially delay the align of items (which meant to reduce the amount of aligns are called) this is a good optimization method for complicated menus that you want MenuUI to automatically align.
 
-### Animations
+## Animation values
 *Hopefully expanded in the future*
 * `animate_colors` Should colors in the item be animated(on highlighting/un-highlighting)
 
-### Border
+### Border values
 * `border_color` Color for the border if used.
 * `border_visible` [Boolean] Sets the whole border visible.
 * `border_left` [Boolean] Sets the left border visible.
@@ -108,53 +109,73 @@ Typing a number will use that number for x,y offset.
 * `border_lock_height` [Boolean] Locks the height of the border to the title's height instead of the whole item.
 * `border_center_as_title` [Boolean] Positions the border around the title.
 * `border_position_below_title` [Boolean] Sets the bottom border below the title.
-*Will probably change in the future to make it less confusing.*
 * `border_size` [Number] The size of the border, probably can be used to set a size for the all border sides.
 * `border_width` [Number] Width of the border.
 * `border_height` [Number] Height of the border.
-* `override_panel` [MenuUI Item] Can be used to override the panel of the item. For example, if you want to put the item inside a button.
 
-### Functions
+### Context menu values
+* `context_screen_offset_y` [Number] defaults to 32. Offset from top and bottom of the screen for context menus so they float a little.
+* `context_font_size` [Number] defaults to 20. The text font size for context menus. 
+* `context_text_offset` [Number/Table] The text offset for context menus. Offsets are either a number for both X,Y offsets or a table.
+
+### Menu specific values
+* `delay_align_items` [Boolean] Delay align items is for any item that is a menu to essentially delay the align of items (which meant to reduce the amount of aligns are called) this is a good optimization method for complicated menus that you want MenuUI to automatically align.
+* `background_visible` Should background be visible? Defaults to true if the menu is not Group.
+* `background_blur` Should the background be a blurred background? (`background_color` wil not work with this)
+* `auto_height` Should the menu automatically set the height based on items it has? Defaults to true if menu is a group.
+* `auto_align` Should the menu automatically align items when for example, an item gets added or removed, an item gets its visibilty toggled? If you have many items it would be more recommended to set this to false and use manual align by calling menu:AlignItems(true) when you do things such as adding/removing items.
+
+
+## Functions
 * `Name()` Returns the name of the item.
 * `Text()` Returns the text of the item.
 * `Label()` Returns the label of the item if is set.
-* `SetEnabled(boolean enabled)` Sets whether the item is enabled or not.
-* `SetVisible(boolean visible, boolean no_align)` Sets whether the item is visible or not. Normally if you set something visible or not the menu has to update itself so it can re-align items properly `no_align` can disable that if is set to true(mostly used for optimization)
-* `SetCallback(function callback)` Sets a callback for the item.
-* `SetLabel(anything label)` Sets a label for the item.
+* `SetEnabled(Boolean enabled)` Sets whether the item is enabled or not.
+* `SetVisible(Boolean visible, boolean no_align)` Sets whether the item is visible or not. Normally if you set something visible or not the menu has to update itself so it can re-align items properly `no_align` can disable that if is set to true(mostly used for optimization)
+* `SetText(text)` Sets the title of the item.
+* `SetTextLight(text)` Like `SetText` but lighter. Don't use ths blindly.
+* `SetCallback(Function callback)` Sets a callback for the item.
+* `SetLabel(Anything label)` Sets a label for the item.
 * `Configure(params)` Sets new parameters for the item and recreats the item.
 * `Enabled()` Returns if the item is enabled.
 * `Visible()` Returns if the item is visible.
-* `Destroy()` Destroys the item(Don't worry it's safe to call).
+* `Value()` Returns the value of the item. Only relevant for items that use a value.
+* `Destroy()` Destroys the item (Don't worry it's safe to call).
 * `Index()` Returns the place of the item. You should use this instead of item.index as this will find the exact place of it.
 * `SetIndex(number index, boolean no_align)` Sets an index for the item, no_align will disable auto aligning if is set to true(important for the item's position to update).
 * `SetLayer(number layer)` Sets a layer for the item. In other words, the higher the layer the higher it will be among other panels.
 * `SetEnabledAlpha(alpha)` Sets enabled alpha.
 * `SetDisabledAlpha(alpha)` Sets disabled alpha.
-* `RunCallback(function clbk, params...)` Runs clbk or `on_callback` if is set, the callback will be called with the item as first parameter and then `params...` which can be anything.
+* `RunCallback(function clbk, ...)` Runs clbk or `on_callback` if is set, the callback will be called with the item as first parameter and then `...` which can be anything.
 * `Panel()` Returns the GUI panel of the item.
 * `Parent()` Returns the parent menu of the item.
 * `ParentPanel()` Returns the parent GUI panel of the item's panel.
-* `TextHeight()` Returns the height of the title if is alive or 0 if not.
-* `Inside(number x, number y)` Returns whether `x` and `y` is inside the item.
+* `TextHeight()` Returns the height of the title. Will return 0 if no title is present.
+* `Key()` [String] Returns a unique key for the item based on diesel panel (Changes when item is recreated)
+* `Inside(number x, number y)` Returns whether `x` and `y` is inside the diesel panel of the item.
 * `MouseFocused(number x, number y)` A better version of `Inside` that checks if the item is alive and visible and will use the mouse position if x and y are not defined.
 * `alive()` Returns if the item's GUI panel is alive. Lets you do stuff like this: alive(item).
 * `title_alive()` Returns whether the item has an alive title GUI text, mostly used internally.
+* `SetBorder(config)` Updates the border based on `config` parameter.
+* `SetPointer(pointer)` Basically the same as `MenuUI:SetPointer`
+* `SetParam(String k, Anything v)` Sets the parameter with the name `k` to the value of `v`.
+* `TryRendering()` A function mostly used internally to check if the item should render. It will not render if it's outside of the visible area. This is done for optimization.
 
-#### Position and Size Functions
+
+### Position and Size functions
 * `SetPosition(number x, number y)` Sets an exact position using X and Y.
 * `SetPosition(table position)` Sets an exact position using X and Y inside a table(like {0, 10}).
 * `SetPosition(function position)` Sets a position function, might look like this: function(item) item:Panel():set_x(0) end.
 * `SetPosition(string position)` Sets a string position for the item, like: Left, Right, Top, Bottom, Center(can be combined).
-* `X` Returns the X position.
-* `Y` Returns the Y position.
+* `X()` Returns the X position.
+* `Y()` Returns the Y position.
 * `W()/Width()` Returns the width.
 * `H()/Height()` Returns the height.
 * `Right` Returns the right position.
-* `AdoptedItems()` Returns items taht were "adopted" by the item(aka injected).
 * `Position()` Returns the last set position(not exact position).
 * `Location()/LeftTop()` Returns the exact position of the item(X,Y).
 * `RightTop()` Returns right and top(Y) position.
+* `Bottom()` Returns bottom position.
 * `LeftBottom()` Returns left(X) and bottom position.
 * `RightBottom()` Returns right and bottom position.
 * `Center()` Returns the center X,Y position.
@@ -168,3 +189,72 @@ Typing a number will use that number for x,y offset.
 * `TextOffset()` Returns the text offset.
 * `TextOffsetX()` Returns the X text offset.
 * `TextOffsetY()` Returns the Y text offset.
+
+### Menu functions
+This is more relevant for menu type items but items can use these too.
+
+Almost all item creation functions use `params` parameter as the settings of the item. How it should be called, how it looks.
+
+**Item creation**
+* `Button(params)/Divider(params)` Creates a [button](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-Item) item. (Divider is Button with divider_type set to true)
+* `Toggle(params)` Creates a [toggle](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-Toggle) item.
+* `ComboBox(params)` Creates a [combobox](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-ComboBox) item.
+* `TextBox(params)/NumberBox(params)` Creates a [text box](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-TextBox) item. (NumberBox is TextBox with filter set to "number".)
+* `ColorTextBox(params)` Creates a [color text box](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-TextBox#colortextbox) item.
+* `Slider(params)` Creates a [slider](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-Slider) item.
+* `KeyBind(params)` Creates a [keybind](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-KeyBind) item.
+* `Image/ImageButton(params)` Creates a [image button](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-ImageButton) item (Image is ImageButton with divider_type set to true).
+* `Menu(params)` Creates a [menu](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-Menu).
+* `Group(params)/DivGroup(params)` Creates a [group](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-Menus#groupdivgroup) (DivGroup is Group with divider_type set to true).
+* `NoteBook(params)` Creates a [holder](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-Holder).
+* `ToolBox(params)` Creates a [holder](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-Holder) that has align set to "grid" which means items stack from left, perfect for toolbars.
+* `PopupMenu(params)` Creates a [popup menu](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-PopupMenu).
+* `Text(text, params)` Quick function to create a divider without needing to use a table. 
+* `Create(type, ...)` Allows creating any type of item from one function. For example `Item:Create("Button", {text = "something"})`. There are specific cases you'd want to use it.
+
+**Other**
+* `GetItem(string name, boolean shallow)` Searches for an item. `name` name of the item, `shallow` limits search to current menu.
+* `SetItemValue(string name, ...)` Uses `GetItem` function to get the item and set its value. Use it as you would use a normal `SetValue` function (Safe function).
+* `GetItemValue(string name, boolean shallow)` [Any value] Uses `GetItem` function to get the item and its value. (Safe function)
+* `RecreateItems()` Recreats all items.
+* `AlignItems(boolean menus, boolean no_parent)` Aligns items using the set `align_method`, `menus` sets whether to align first the children menus before aligning for the menu, `no_parent` will disable aligning of parent menu after the menu is aligned(note that when `menus` is on it sets `no_parent` to true for the children so it won't cause a stack overflow).
+* `GetMenu(string name, boolean shallow)` [Any item that is a menu] Searches for an item of type menu. `name` name of the menu, `shallow` limit search to the current menu? Or search the items of the items?
+* `GetMenus(match, deep, menus) [Any item that is a menu] Returns a table of menus that have a matching name  to `match`. `deep` searches inside children too.
+* `GetItemWithType(name, type, shallow)` [Any item] Basically like `GetItem` but with type specifity.
+* `GetItemByLabel(label, shallow)` [Any item] Like `GetItem` but uses label value instead of name.
+* `ClearItems(anything label)` Clear all items. `label` if a label is defined, this will only remove items that have the label.
+* `GetItemByLabel(anything label, boolean shallow)` [Any item] Basically `GetItem` but uses a label instead of a name.
+* `RecreateItem(Item item, boolean align_items)` Recreats an item. `item` the item that should be recreated, `align_items` should items be re-aligned after the recreation?
+* `RemoveItem(Item item)` Removes an item. Same as Item:Destroy().
+* `Items()` [Table] Returns the list of the items (Be careful it's not a cloned list and any changes to it can affect the items)
+* `ItemsWidth()` [Number] Returns the width of the items panel, very useful when you're trying to fit items in the menu.
+* `ItemsHeight()` [Number] Returns the height of the items panel.
+* `ItemsPanel()` [Diesel Panel] Returns the items panel.
+* `ShouldClose()` [Booolean] Used mostly by MenuUI root class to know whether the menu is focused.
+* `ChildrenMouseFocused(x, y, excluded_label)` [Boolean] Like `MouseFocused` but checks the children. `excluded_label` will not check items with their label set to it.
+* `GetIndex(Item item)` [Number] Returns the index of `item`.
+* `SetChecked(name, checked, run_callback)` A quick function to find a `Toggle` item and set its value to `checked`. `run_callback` will run the callback when changed.
+
+## Making items into menus
+You can also make items into "menus" by creating an item inside of that item like this:
+We use "size_by_text" to make the item small enough so it won't clog the whole item.
+
+By default items have align_method set to "grid_from_right" which positions the items from the right side.
+
+This method replaces override_panel which was really hacky and weird to use.
+
+**Warning! Even though you can make items into menus they're not a replacement for menu type items!**
+```lua
+local button = MyRandomMenu:Button({
+    name = "MyButton",
+    text = "Press me!",
+    on_callback = function(item)
+        log("I was pressed!")
+    end
+})
+button:Button({
+    name = "SmallButton",
+    text = "Press!",
+    size_by_text = true
+})
+```
