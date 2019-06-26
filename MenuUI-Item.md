@@ -39,7 +39,7 @@ MyRandomMenu:Text("another_div")
   * Table: {0, 10}
 * `index` [Number] Lets you insert the item in a specific place, setting this to 1 will put it as first item.
 * `on_right_click` [Function] A function that should be called when pressing right click on an item(will not work if you have a context menu and did not change its key from right click)
-* `inherit_value` [Table] A table where you can define values to **only** inherit to the items, this means that if you put a value inside of it and have a different value outside of it the outer one will not be inherited. Values that can inherit from other values like `help_localized` can from `localized` will not inherit as you'd expect them to.
+* `inherit_value` [Table] A table where you can define values to **only** inherit to the items. If you put a value inside of it and have a different value outside of it the outer one will not be inherited. Values that can inherit from other values like `help_localized` can from `localized`, will not inherit as you'd expect them to.
 * `private` [Table] A table that sets private values, any value inside of it will **not** inherit to the children at all.
 * `highlight` [Boolean] Should the item be highlighted as soon as it's created?
 * `divider_type` [Boolean] This makes the item a "divider". Essentially disabling some mouse events. This usually means that no callbacks will be called and the item doesn't highlight at all. For groups this disables closing/opening of the group making them static.
@@ -97,7 +97,7 @@ Typing a Number will use that Number for x,y offset.
 
 ## Animation values
 *Hopefully expanded in the future*
-* `animate_colors` Should colors in the item be animated(on highlighting/un-highlighting)
+* `animate_colors` [Boolean] Should colors in the item be animated(on highlighting/un-highlighting)
 
 ### Border values
 * `border_color` [Color] Color for the border if used.
