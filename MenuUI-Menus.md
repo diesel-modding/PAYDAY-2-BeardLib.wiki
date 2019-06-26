@@ -81,11 +81,11 @@ MyRandomMenu:PopupMenu({
 ```
 
 ## Values
-`keep_menu_open` [Boolean] Decides whether the popup menu should stay open after pressing outside of it. Defaults to false.
+* `keep_menu_open` [Boolean] Decides whether the popup menu should stay open after pressing outside of it. Defaults to false.
 
 ## Functions
-`Open()` Opens the menu.
-`Close()` Closes the menu.
+* `Open()` Opens the menu.
+* `Close()` Closes the menu.
 
 # NoteBook
 *Inherits `Menu`*
@@ -107,18 +107,18 @@ nb:AddItemPage(item)
 This is a little weird type of item, it has items; but only renders them based on pages. So be careful with it.
 
 ## Values
-`page` [Number] The current page. Defaults to 1.
+* `page` [Number] The current page. Defaults to 1.
 
 ## Functions
-`AddToPage(Item item, Number page)` Adds an item to a page.
-`RemoveFromPage(Item item, Number page)` Removes an item from a page.
-`SetPage(Number page)` Sets the current page.
-`GetCurrentPage()` [Number] Returns the current page.
-`GetPageCount()` [Number] Returns the page count.
-`AddPage(String name, Number indx)` Adds a page. `name` is the name of the page. It will also be displayed near the arrow page controls. `indx` is used to insert it to a specific index. By default it inserts it to the last position.
-`AddItemPage(String name, Item item, Number indx)` Adds a page by the name of `name` and adds `item` to it. `indx` is same as in `AddPage`.
-`SetPageName(Number indx, String name)` Sets a page name/title. `indx` is the page number and `name` is the title.
-`GetItemPage(Item item)` [Table] Returns the page of an item; if it's inside any.
-`RemovePage(Number indx)` Removes a page that has the index `indx`.
-`RemoveAllPages()` Removes all pages.
-`RemovePageWithItem(Item item)` Removes a page that has a certain item.
+* `AddToPage(Item item, Number page)` Adds an item to a page.
+* `RemoveFromPage(Item item, Number page)` Removes an item from a page.
+* `SetPage(Number page)` Sets the current page.
+* `GetCurrentPage()` [Number] Returns the current page.
+* `GetPageCount()` [Number] Returns the page count.
+* `AddPage(String name, Number indx)` Adds a page. `name` is the name of the page. It will also be displayed near the arrow page controls. `indx` is used to insert it to a specific index. By default it inserts it to the last position.
+* `AddItemPage(String name, Item item, Number indx)` Adds a page by the name of `name` and adds `item` to it. `indx` is same as in `AddPage`.
+* `SetPageName(Number indx, String name)` Sets a page name/title. `indx` is the page number and `name` is the title.
+* `GetItemPage(Item item)` [Table] Returns the page of an item; if it's inside any.
+* `RemovePage(Number indx)` Removes a page that has the index `indx`.
+* `RemoveAllPages()` Removes all pages.
+* `RemovePageWithItem(Item item)` Removes a page that has a certain item.
