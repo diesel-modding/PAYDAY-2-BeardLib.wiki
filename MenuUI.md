@@ -25,11 +25,11 @@ self._menu = MenuUI:new({
 })
 ```
 
-Values:
+## Values
 each value in MenuUI classes gets automatically merged into the class, you can add your own values and even replace core functions if you want!
 However, be careful, as some values are handled by MenuUI and will change from what you initially gave it when initializing the item.
 
-### General 
+### Basic values 
 * `name` [String] The name of your MenuUI, can be used to identify it.
 * `create_item` [Function] The function will always get called when MenuUI finishes building, you don't have to use it if you're building your menu after managers.gui_data gets created but it's recommended to use it either way.
 * `layer` [Number] The layer is simply the drawing priority for the engine's GUI, if your menu is hidden by the default menus or any other menus you can increase this.
@@ -45,48 +45,51 @@ However, be careful, as some values are handled by MenuUI and will change from w
 Logic
 * `show_help_time` [Number] How much seconds after the user highlights the item should the help popup show
 
-### Functions:
-* `Enabled()`[Returns a Boolean] whether the menu is enabled or not.
+## Functions:
+### Get
+* `Enabled()`[Boolean] whether the menu is enabled or not.
+* `MouseInside()` [Boolean] If any menu has the mouse inside, useful if your menu has more functions to it.
+* `IsMouseActive()` [Boolean] Returns true if the menu has a currently active mouse (It might not be active because of another menu that opened after it)
+* `ShouldClose()` [Boolean] Should the menu close, returns false if the menu is focused on something.
+* `GetItem(String name, Boolean shallow)` [Any] Returns an item that has the its name equal to `name`. `shallow` searches inside the children too.
+* `GetMenu(String name, Boolean shallow)` [Any menu] Returns a menu that has the its name equal to `name`. `shallow` searches inside the children too.
+* `GetBackground()` [Color] Returns the background color.
+* `GetItemByLabel(String label, Boolean shallow)` [Any] Returns an item that has the its label equal to `label`. `shallow` searches inside the children too.
+* `Focused()` [Boolean] Returns true if any menu has a highlighted item or user is currently typing in an inputbox.
+* `Typing()` [Boolean] Returns true if the user is typing in an inputbox.
+* `Param(Stringh param)` [Any] Returns the value of a parameter with the name of `param`.
+
+### Set
+* `SetEnabled(Boolean enabled)` Toggles the menu based on `enabled` value.
+* `SetParam(String param, Any value)` Sets the value of parameter with the name of `param` to `value`
+* `ReloadInterface(Table params, Boolean shallow)` A function that reloads MenuUI's interface. Currently only works properly for MenuUI. `params` Parameters to update, `shallow` Reload only MenuUI?
+
+### Other
 * `Enable()` Enables the menu.
 * `Disable()` Disables the menu.
-* `SetEnabled(enabled)` Toggles the menu based on `enabled` value.
 * `Toggle()` Toggles the menu, if its enabled then it will disable the menu if not it will enable it.
-* `MouseInside()` [Returns a Boolean] If any menu has the mouse inside, useful if your menu has more functions to it.
-* `IsMouseActive()` [Return a Boolean] Returns true if the menu has a currently active mouse (It might not be active because of another menu that opened after it)
-* `ShouldClose()` [Returns a Boolean] Should the menu close, returns false if the menu is focused on something.
-* `GetMenu(name, shallow)` [Returns any menu] Returns a menu that has the its name equal to `name`. `shallow` searches inside the children too.
-* `GetItem(name, shallow)` [Returns all] Returns an item that has the its name equal to `name`. `shallow` searches inside the children too.
-* `GetBackground()` [Returns color/null] Returns the background color.
-* `GetItemByLabel(label, shallow)` [Returns all] Returns an item that has the its label equal to `label`. `shallow` searches inside the children too.
-* `Focused()` [Returns a Boolean] Returns true if any menu has a highlighted item or user is currently typing in an inputbox.
-* `Typing()` [Returns a Boolean] Returns true if the user is typing in an inputbox.
-* `ReloadInterface(params, shallow)` A function that reloads MenuUI's interface. Currently only works properly for MenuUI only.
-   * `params` Parameters to update.
-   * `shallow` Reload only MenuUI?
 * `HideHelp()` Hides any visible help popup.
 * `CloseLastList()` Closes the last opened list (not popup menus).
-* `Param(param)` Returns the value of a parameter with the name of `param`.
-* `SetParam(param, value)` Sets the value of parameter with the name of `param` to `value`
 * `Destroy()` Destroys the menu entirely.
-* `RemoveItem(item)` Destroys `item` (You can also use item:Destroy() which does the same thing)
+* `RemoveItem(Item item)` Destroys `item` (You can also use item:Destroy() which does the same thing)
 
-Item functions:
+### Item creation functions
 MenuUI can only build menus (although items can be menus they are still considered "items")
 Each item creation function takes the `params` as its first parameter. `params` is essentially the parameters of the menu.
-* `Holder(params)` Makes a holder menu. https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-Menus#Holder
-* `Menu(params)` Makes a menu. https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-Menus#Menu
-* `Group(params)` Makes a group. https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-Menus#Group
-* `DivGroup(params)` Makes a div group. https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-Menus#DivGroup
-* `NoteBook(params)` Makes a note book menu. https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-Menus#NoteBook
-* `PopupMenu(params)` Makes a popup menu. https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-Menus#PopupMenu
+* `Holder(Table params)` Creates a [holder](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-Menus#Holder).
+* `Menu(Table params)` Creates a [menu](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-Menus#Menu).
+* `Group(Table params)/DivGroup(Table params)` Creates a [group](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-Menus#groupdivgroup) (DivGroup is Group with divider_type set to true).
+* `NoteBook(Table params)` Creates a [notebook](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-Menus#NoteBook).
+* `ToolBox(Table params)` Creates a [holder](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-Menus#Holder) that has align set to "grid" which means items stack from left, perfect for toolbars.
+* `PopupMenu(Table params)` Creates a [popup menu](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-Menus#PopupMenu).
 
-# Items
+# All items
 MenuUI has a few items. 
 Each item can be a menu but menus are always menus.
 Meaning that items by default are not menus; they don't run any menu events. But, if you add an item to the item it will act like a menu. This is done to have a button inside a button for example.
 **All items inherit the Item class!**
 
-It's recommended to first read about item before reading on any other items(including menus)
+Read about [Item](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-Item) before reading about any other item. As all items, including menus, inherit it. Most of the menu functions are documented there too.
 
 * [Item/Button/Divider](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-Item)
 * [Menus](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-Menus)
