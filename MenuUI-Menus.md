@@ -13,7 +13,7 @@ MyRandomMenu:Holder({
 ```
 
 ## Values
-* `auto_height` Should the menu automatically set the height based on items it has? Defaults to true.
+* `auto_height` [Boolean] Should the menu automatically set the height based on items it has? Defaults to true.
 
 # Menu
 A Menu is a menu type with a scroll-able panel for the items.
@@ -21,21 +21,21 @@ A Menu is a menu type with a scroll-able panel for the items.
 Can be created through MenuUI and any menu type item like this:
 ```lua
 MyRandomMenu:Menu({
-    name = "2ndMenu"
+    name = "Menu"
 })
 ```
 
 ## Values
-* `scrollbar` Should there by a scrollbar for the menu? You should set this to false if you are sure the menu will never have too many items to require a scrollbar. Defaults to true if the menu has `auto_height` set to false or `min_height` not set to null or `max_height` not set to null (Recommended to use Holder instead in that case).
-* `scroll_width` Set a custom size for the scrollbar. Defaults to 8.
-* `auto_height` Should the menu automatically set the height based on items it has? Defaults to true if menu is a group.
+* `scrollbar` [Boolean] Should there by a scrollbar for the menu? You should set this to false if you are sure the menu will never have too many items to require a scrollbar. Defaults to true if the menu has `auto_height` set to false or `min_height` not set to null or `max_height` not set to null (Recommended to use Holder instead in that case).
+* `scroll_width` [Number] Set a custom size for the scrollbar. Defaults to 8.
+* `auto_height` [Boolean] Should the menu automatically set the height based on items it has? Defaults to true if menu is a group.
 
 ## Functions
 
-* `SetScrollSpeed(number speed)` Sets the scrolling speed.
-* `SetSize(number w, number h)` Sets the size for the menu. `w` is the width and `h` is the height `w` and `h` can be null and will default to the current size if not defined.
+* `SetScrollSpeed(Number speed)` Sets the scrolling speed.
+* `SetSize(Number w, Number h)` Sets the size for the menu. `w` is the width and `h` is the height `w` and `h` can be null and will default to the current size if not defined.
 * `ScrollY()` [Number] Returns the current scroll Y position. Useful if you want to retain the position of the scroll.
-* `SetScrollY(number y)` Sets the Y position of the scroll.
+* `SetScrollY(Number y)` Sets the Y position of the scroll.
 
 # Group/DivGroup
 *Inherits `Menu`*
@@ -61,7 +61,7 @@ MyRandomMenu:DivGroup({
 The difference between Group and DivGroup is that div group sets `divider_type` to true which makes the item like a divider but it has items, this also disables toggling for the group.
 
 ## Values
-* `closed` is the group closed?
+* `closed` [Boolean] is the group closed?
 
 ## Functions
 * `ToggleGroup()` Toggles the group, if it's closed then it will open it and if not it will close it.
