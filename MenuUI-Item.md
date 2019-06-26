@@ -1,4 +1,4 @@
-All items including menus inherit the **Item** class, this means that all values and functions that this class has they have too.
+All items including menus inherit the **Item** class. This means that all values and functions that this class has they have too.
 
 # Item / Button / Divider
 ## Creation
