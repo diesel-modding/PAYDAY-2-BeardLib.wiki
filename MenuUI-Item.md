@@ -45,6 +45,8 @@ MyRandomMenu:Text("another_div")
 |private|Table|A table that sets private values, any value inside of it, will **not** inherit to the children at all|
 |highlight|Boolean|Should the item be highlighted as soon as it's created?|
 |divider_type|Boolean|This makes the item a "divider". Essentially disabling some mouse events. This usually means that no callbacks will be called and the item doesn't highlight at all. For groups this disables closing/opening of the group making them static|
+|ignore_align|Boolean|Should align items ignore the item when aligning?|
+|count_as_aligned|Boolean|Normally, if you set a custom position to the item or use ignore_align, MenuUI will ignore the item when aligning the item (no item will use its position) This bypasses this behavior.|
 
 ### Inherit values
 *Values that if are defined from a menu, are inherited by their items.*
@@ -63,8 +65,6 @@ MyRandomMenu:Text("another_div")
 |text_align|String|The horizontal placement of the text inside its own body, defaults to left. Can be left, right, center or justified|
 |text_vertical|String|Same as text_vertical but vertically, defaults to top. Can be top, bottom or center|
 |size_by_text|Boolean|Sets the item's size based of its text(used mostly by buttons and dividers)|
-|ignore_align|Boolean|Should align items ignore the item when aligning?|
-|count_as_aligned|Boolean|Normally, if you set a custom position to the item or use ignore_align, MenuUI will ignore the item when aligning the item (no item will use its position) This bypasses this behavior. ***As of writing, it's not inheritable but will be from version 3.37.***|
 |bg_callbacks|Boolean|Background callbacks call through menu ui's update function instead of calling the callback right away. This is done sometimes to avoid erroring in some place or not having to wait for callbacks to finish in the main thread. Usually this should be turned off|
 
 ### Context menu
@@ -94,11 +94,11 @@ MyRandomMenu:Text("another_div")
 |disabled_alpha|Float 0-1|The opacity of the item when disabled, defaults to 0.5|
 |control_slice|Float 0-1|The "slice" of the control, for example, the slider's slide, defaults to 0.5(50%)|
 |w|Number|A constant width for the item|
-|max_width|Number|This sets a maximum value for the width|
-|min_width|Number|This sets a minimum value for the width|
-|max_height|Number|This sets a maximum value for the height|
-|min_height|Number|This sets a minimum value for the height|
-|last_y_offset|Number|Normally when the align items function reaches the end, it takes the last item's offset(or the one with largest bottom position) and adds it to the menu's height, this overrides it.
+|*max_width|Number|This sets a maximum value for the width|
+|*min_width|Number|This sets a minimum value for the width|
+|*max_height|Number|This sets a maximum value for the height|
+|*min_height|Number|This sets a minimum value for the height|
+|*last_y_offset|Number|Normally when the align items function reaches the end, it takes the last item's offset(or the one with largest bottom position) and adds it to the menu's height, this overrides it.
 |background_alpha|Number|Opacity for the background|
 |context_background_color|Color|Color of the context menu if present. Defaults to background_color (if set) or black color|
 |scroll_color|Color|Color of any scroll (menu's scroll, context menu scroll etc)|
