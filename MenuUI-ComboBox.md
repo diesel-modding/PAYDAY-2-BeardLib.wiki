@@ -4,7 +4,6 @@ Updated for version 3.37.
 
 # ComboBox
 ## Creation
-Can be created inside menu type items:
 ```lua
 MyRandomMenu:ComboBox({
     name = "MyComboBox",
