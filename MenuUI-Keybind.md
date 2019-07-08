@@ -1,7 +1,9 @@
+Updated for version 3.36.
+
 **It's recommended to first read about the base item before reading about other items https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-Item**
 # Keybind
 
-### Creation
+## Creation
 Can be created inside menu type items:
 ```lua
 MyRandomMenu:Keybind({
@@ -14,14 +16,14 @@ MyRandomMenu:Keybind({
 })
 ```
 
-### Parameters
+## Parameters
 | Parameter | Return Type | Description |
 |---|---|---|
-|value|String|The keybind key. Defaults to none.
+|value|String|The keybind key. Defaults to none|
 |supports_keyboard|Boolean|Should the item listen to the keyboard? Defaults to true and the value can be inherited|
 |supports_mouse|Boolean|Should the item listen to the mouse? Defaults to false and the value can be inherited|
 
-### Functions
+## Functions
 ### Get
 | Function | Return Type | Description |
 |---|---|---|
@@ -31,4 +33,4 @@ MyRandomMenu:Keybind({
 ### Set
 | Function | Description |
 |---|---|
-|SetValue(String value, Boolean run_callback)|Sets the value of the item. `value` is the keybind key and `run_callback` decides whether to run the callback after the value is set.
+|SetValue(String value, Boolean run_callback)|Sets the value of the item. `value` is the keybind key and `run_callback` decides whether to run the callback after the value is set|
