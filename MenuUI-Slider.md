@@ -4,7 +4,6 @@ Updated for 3.36.
 
 # Slider
 ## Creation
-Can be created inside menu type items:
 ```lua
 MyRandomMenu:Slider({
     name = "MySlider",
