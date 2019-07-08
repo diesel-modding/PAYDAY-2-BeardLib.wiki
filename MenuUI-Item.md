@@ -1,6 +1,8 @@
 Updated for version 3.36.
 
-All items including menus inherit the **Item** class. This means that all values and functions that this class has they have too. **This includes Menus too**
+Back to [MenuUI](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI)
+
+All items including menus inherit the **Item** class. This means that all values and functions that this class has they have too. **This includes Menus too**.
 
 # Item / Button / Divider
 ## Creation
