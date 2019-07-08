@@ -59,7 +59,6 @@ MyRandomMenu:NumberBox({
 # ColorTextBox
 Pretty much TextBox but modified for colors
 ## Creation
-Can be created inside menu type items:
 ```lua
 MyRandomMenu:ColorTextBox({
     name = "ColorItem",
