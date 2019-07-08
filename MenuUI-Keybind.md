@@ -4,15 +4,12 @@ Updated for version 3.36.
 # Keybind
 
 ## Creation
-Can be created inside menu type items:
 ```lua
 MyRandomMenu:Keybind({
     name = "MyKeybind",
     text = "Keybind item",
     value = "f1",
-    on_callback = function(item)
-        log("New keybind key!", tostring(item:Value()))
-    end
+    on_callback = ClassClbk(self, "MyClbk")
 })
 ```
 
