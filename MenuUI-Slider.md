@@ -19,22 +19,22 @@ MyRandomMenu:Slider({
 ## Parameters
 | Parameter | Type | Description |
 |---|---|---|
-|value|Number|Value of the slider, has to be in range of the set min/max. Defaults to 0.|
-|min|Number|The minimum value that can be set in the slider. Defaults to `value`'s number..|
-|max|Number|The maximum value that can be set in the slider. Defaults to `value`'s number..|
-|step|Number|How much should be added/subtracted to the value every time you increase/decresae the number using wheel control. Defaults to 1.|
-|floats|Number|How much decimal points does the number allowed to have? Defaults to 3 and can be inherited.|
-|wheel_control|Boolean|Should the slider be controlled by the mouse wheel as well? Defaults to false and can be inherited.|
+|value|Number|Value of the slider, has to be in range of the set min/max. Defaults to 0|
+|min|Number|The minimum value that can be set in the slider. Defaults to `value`'s number.|
+|max|Number|The maximum value that can be set in the slider. Defaults to `value`'s number.|
+|step|Number|How much should be added/subtracted to the value every time you increase/decresae the number using wheel control. Defaults to 1|
+|floats|Number|How much decimal points does the number allowed to have? Defaults to 3 and can be inherited|
+|wheel_control|Boolean|Should the slider be controlled by the mouse wheel as well? Defaults to false and can be inherited|
 
 ## Functions
 ### Get
 | Function | Return Type | Description |
 |---|---|---|
-* `Value()` Returns the number value of the slider.
+|Value()|Number|Returns the number value of the slider|
 
 ### Set
 | Function | Description |
 |---|---|
-* `SetValue(Number value, Boolean run_callback)` Sets the value of the item. `value` is the number value and `run_callback` decides whether to run the callback after the value is set.
-* `SetValueByPercentage(Number percent, Boolean run_callback)` like `SetValue` but sets using a percentage value.
-* `SetStep(Number step)` Sets the step value.
+|SetValue(Number value, Boolean run_callback)|Sets the value of the item. `value` is the number value and `run_callback` decides whether to run the callback after the value is set|
+|SetValueByPercentage(Number percent, Boolean run_callback)|like `SetValue` but sets using a percentage value|
+|SetStep(Number step)|Sets the step value|
