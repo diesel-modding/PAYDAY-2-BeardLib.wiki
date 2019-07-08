@@ -34,16 +34,16 @@ MyRandomMenu:NumberBox({
 ## Parameters
 | Parameter | Type | Description |
 |---|---|---|
-|value|String|Value of the textbox.
-|filter|String|Currently only used to make the textbox numbers only by setting this value to "number"(NumberBox pretty much)
-|lines|Number|How many lines the item can have (Not really maximum lines at the moment..)
-|forbidden_chars|Table|Characters that the textbox shouldn't allow to type(does not affect SetValue).
-|focus_mode|Boolean|Normally if the mouse exits the textbox this closes the textbox, if you turn this on, only when you press enter or click with the mouse somewhere it will close the textbox.
-|auto_focus|Boolean|If `focus_mode` is on, this will auto focus the textbox without you actually press the mouse, this is used in the InputDialog so you can type as soon as the dialog opens.
-|step|Number|How much should be added/subtracted to the value every time you slide the number by holding right mouse button and move the mouse.
-|floats|Number|Same as slider the one in slider but only active with NumberBox(filter="number").
-|no_slide|Boolean|Turns off sliding of the number if the textbox is a numberbox.
-|fit_text|Boolean|Fit text shrinks the text if the text is too large to fit the whole textbox.
+|value|String|Value of the textbox|
+|filter|String|Currently only used to make the textbox numbers only by setting this value to "number"(NumberBox pretty much)|
+|lines|Number|How many lines the item can have (Not really maximum lines at the moment..)|
+|forbidden_chars|Table|Characters that the textbox shouldn't allow to type(does not affect SetValue)|
+|focus_mode|Boolean|Normally if the mouse exits the textbox this closes the textbox, if you turn this on, only when you press enter or click with the mouse somewhere it will close the textbox|
+|auto_focus|Boolean|If `focus_mode` is on, this will auto focus the textbox without you actually press the mouse, this is used in the InputDialog so you can type as soon as the dialog opens|
+|step|Number|How much should be added/subtracted to the value every time you slide the number by holding right mouse button and move the mouse|
+|floats|Number|Same as slider the one in slider but only active with NumberBox(filter="number")|
+|no_slide|Boolean|Turns off sliding of the number if the textbox is a numberbox|
+|fit_text|Boolean|Fit text shrinks the text if the text is too large to fit the whole textbox|
 ## Functions
 ### Get
 | Function | Return Type | Description |
@@ -73,7 +73,7 @@ MyRandomMenu:ColorTextBox({
 ## Parameters
 | Parameter | Type | Description |
 |---|---|---|
-|value|String/Color| A hex value(string/argb) of the color or a color value.
+|value|String/Color| A hex value(string/argb) of the color or a color value|
 |no_color_dialog|Boolean| Should the color dialog not show up when pressing item (It has a cool ARGB slider :c)|
 |use_alpha|Boolean| Should the color dialog include option for transparency slider? Defaults to true|
 
