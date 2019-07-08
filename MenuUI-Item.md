@@ -78,6 +78,7 @@ MyRandomMenu:Text("another_div")
 *Who doesn't like that ;)*
 
 \* - *Does not inherit*
+
 | Parameter | Type | Description |
 |---|---|---|
 |foreground|Color|The foreground color, this includes text, anything beyond the background|
@@ -231,6 +232,7 @@ Almost all item creation functions use `params` parameter as the settings of the
 
 ### Item creation
 *All functions return the item that is created*
+
 | Function | Description |
 |---|---|
 |Button(Table params)/Divider(Table params)|Creates a [button](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-Item) item. (Divider is Button with divider_type set to true)|
