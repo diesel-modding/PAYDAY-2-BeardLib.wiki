@@ -54,8 +54,8 @@ MyRandomMenu:NumberBox({
 ### Set
 | Function | Description |
 |---|---|
-|SetValue(String/Number value, Boolean run_callback)|Sets the value of the item. `value` is the string value if it's a textbox or number value if it's a numberbox, `run_callback` decides whether to run the callback after the value is set.|
-|SetStep(Number step)|Sets the step value, use only if it's a numberbox.|
+|SetValue(String/Number value, Boolean run_callback)|Sets the value of the item. `value` is the string value if it's a textbox or number value if it's a numberbox, `run_callback` decides whether to run the callback after the value is set|
+|SetStep(Number step)|Sets the step value, use only if it's a numberbox|
 
 # ColorTextBox
 Pretty much TextBox but modified for colors
@@ -85,10 +85,10 @@ MyRandomMenu:ColorTextBox({
 | Function | Return Type | Description |
 |---|---|---|
 |`Value()|Color|Returns the color of the item|
-|`HexValue()|String|Returns the color of the item in hex format.|
+|`HexValue()|String|Returns the color of the item in hex format|
 |`VectorValue()|Vector3|Returns the vector color of the item (Vector3(value.r, value.g, value.b))| 
 
 ### Set
 | Function  | Description |
 |---|---|
-|`SetValue(String value, ...)|Sets the color of the item, can be both hex color and color the rest of the parameters are explained in TextBox.|
+|`SetValue(String value, ...)|Sets the color of the item, can be both hex color and color the rest of the parameters are explained in TextBox|
