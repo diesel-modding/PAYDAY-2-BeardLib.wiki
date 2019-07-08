@@ -16,6 +16,16 @@ MyRandomMenu:ComboBox({
         log("Index", tostring(item:Value()))
     end
 })
+MyRandomMenu:ComboBox({
+    name = "MyComboBox2",
+    text = "ITEMS",
+    items = {"OOO", "Simple", "Yes"},
+    value = 1,
+    on_callback = function(item)
+        log("Selected item", tostring(item:SelectedItem()))
+        log("Index", tostring(item:Value()))
+    end
+})
 ```
 
 ### Parameters
