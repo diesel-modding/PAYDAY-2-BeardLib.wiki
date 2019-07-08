@@ -5,7 +5,6 @@ Updated for version 3.36.
 # ImageButton/Image
 
 ## Creation
-Can be created inside menu type items:
 ```lua
     MyRandomMenu:ImageButton({
         name = "MyImageButton",
