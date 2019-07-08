@@ -25,11 +25,11 @@ self._menu = MenuUI:new({
 })
 ```
 
-## Values
+## Parameters
 each value in MenuUI classes gets automatically merged into the class, you can add your own values and even replace core functions if you want!
 However, be careful, as some values are handled by MenuUI and will change from what you initially gave it when initializing the item.
 
-### Basic values 
+### Basic parameters
 | Parameter | Type | Description |
 |---|---|---|
 |name|String| The name of your MenuUI, can be used to identify it|
