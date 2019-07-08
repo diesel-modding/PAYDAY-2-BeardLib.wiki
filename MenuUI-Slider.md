@@ -1,3 +1,5 @@
+Updated for 3.36.
+
 **It's recommended to first read about the base item before reading about other items https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-Item**
 
 # Slider
@@ -20,8 +22,8 @@ MyRandomMenu:Slider({
 | Parameter | Type | Description |
 |---|---|---|
 |value|Number|Value of the slider, has to be in range of the set min/max. Defaults to 0|
-|min|Number|The minimum value that can be set in the slider. Defaults to `value`'s number.|
-|max|Number|The maximum value that can be set in the slider. Defaults to `value`'s number.|
+|min|Number|The minimum value that can be set in the slider. Defaults to `value`'s number|
+|max|Number|The maximum value that can be set in the slider. Defaults to `value`'s number|
 |step|Number|How much should be added/subtracted to the value every time you increase/decresae the number using wheel control. Defaults to 1|
 |floats|Number|How much decimal points does the number allowed to have? Defaults to 3 and can be inherited|
 |wheel_control|Boolean|Should the slider be controlled by the mouse wheel as well? Defaults to false and can be inherited|
