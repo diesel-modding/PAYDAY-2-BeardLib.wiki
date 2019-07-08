@@ -7,7 +7,6 @@ The most simple type of menu. Only holds items.
 If you don't need a scroll-able panel you should use this menu type instead of `Menu`.
 
 ## Creation
-Can be created through MenuUI and any menu type item like this:
 ```lua
 MyRandomMenu:Holder({
     name = "Holdon"
@@ -22,7 +21,6 @@ MyRandomMenu:Holder({
 # Menu
 A Menu is a menu type with a scroll-able panel for the items.
 ## Creation
-Can be created through MenuUI and any menu type item like this:
 ```lua
 MyRandomMenu:Menu({
     name = "Menu"
@@ -56,7 +54,6 @@ Features a title and a scroll-able panel for items.
 Additionally allows you to close and open the menu.
 
 ## Creation
-Can be created through MenuUI and any menu type item like this:
 ```lua
 MyRandomMenu:Group({
     name = "2ndMenu",
@@ -89,7 +86,6 @@ The difference between Group and DivGroup is that div group sets `divider_type` 
 A menu that is like a simple button. But, opens up a popup menu when pressed.
 Kind of like those context menus in every Windows app.
 ## Creation
-Can be created through MenuUI and any menu type item like this:
 ```lua
 MyRandomMenu:PopupMenu({
     name = "ooo",
@@ -113,7 +109,6 @@ MyRandomMenu:PopupMenu({
 A menu that is like a notebook; it has pages. You can control the page using the arrow keys at the top right corner of the menu.
 
 ## Creation
-Can be created through MenuUI and any menu type item like this:
 ```lua
 local nb = MyRandomMenu:NoteBook({
     name = "NoteBook",
