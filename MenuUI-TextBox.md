@@ -4,7 +4,6 @@ Updated for version 3.37.
 
 # TextBox / NumberBox
 ## Creation
-Can be created inside menu type items:
 ```lua
 MyRandomMenu:TextBox({
     name = "MyTextBox",
