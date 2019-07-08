@@ -106,6 +106,7 @@ MyRandomMenu:Text("another_div")
 
 ## Animation values
 *Hopefully expanded in the future*
+
 | Parameter | Type | Description |
 |---|---|---|
 |animate_colors|Boolean|Should colors in the item be animated(on highlighting/un-highlighting)|
