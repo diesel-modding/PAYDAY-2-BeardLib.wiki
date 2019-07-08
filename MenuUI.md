@@ -1,3 +1,5 @@
+Updated for BeardLib version 3.35.
+
 MenuUI is a built-in menu system in BeardLib that allows you to make menus that are simpler, faster and better looking than the current menu system PD2 has to offer.
 
 # Why was it created?
