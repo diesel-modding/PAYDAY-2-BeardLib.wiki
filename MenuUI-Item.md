@@ -46,7 +46,7 @@ MyRandomMenu:Text("another_div")
 |highlight|Boolean|Should the item be highlighted as soon as it's created?|
 |divider_type|Boolean|This makes the item a "divider". Essentially disabling some mouse events. This usually means that no callbacks will be called and the item doesn't highlight at all. For groups this disables closing/opening of the group making them static|
 |ignore_align|Boolean|Should align items ignore the item when aligning?|
-|count_as_aligned|Boolean|Normally, if you set a custom position to the item or use ignore_align, MenuUI will ignore the item when aligning the item (no item will use its position) This bypasses this behavior.|
+|count_as_aligned|Boolean|Normally, if you set a custom position to the item or use ignore_align, MenuUI will ignore the item when aligning the item (no item will use its position) This bypasses this behavior|
 
 ### Inherit values
 *Values that if are defined from a menu, are inherited by their items.*
