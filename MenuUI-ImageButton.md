@@ -39,4 +39,4 @@ img_color|Color|Color of the image, defaults to `foreground` color|
 ## Functions
 | Function | Description |
 |---|---|
-SetImage(texture, texture_rect)|Sets a texture and texture rectangle for the item|
+SetImage(String/Idstring texture, Table texture_rect)|Sets a texture and texture rectangle for the item|
