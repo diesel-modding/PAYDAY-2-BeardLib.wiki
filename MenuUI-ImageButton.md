@@ -1,8 +1,10 @@
+Updated for version 3.36.
+
 **It's recommended to first read about the base item before reading about other items https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-Item**
 
 # ImageButton/Image
 
-### Creation
+## Creation
 Can be created inside menu type items:
 ```lua
     MyRandomMenu:ImageButton({
@@ -21,7 +23,7 @@ Or if you need a divider type image:
     })
 ```
 
-### Parameters
+## Parameters
 | Parameter | Type | Description |
 |---|---|---|
 texture|String/Idstring|Texture of the image|
@@ -31,9 +33,10 @@ icon_h|Number|Specific height for the image(unlike 'h' which gets subtracted wit
 img_offset|Table/Number|Offset for the image, useful if you want to have the image smaller while button itself bigger, defaults to {0,0}|
 img_offset_x|Number|Specific x offset for the image|
 img_offset_y|Number|Specific y offset for the image|
-highlight_image|Boolean|Should the image change color when highlighting(uses forground color)|
+highlight_image|Boolean|Should the image change color when highlighting(uses `forground` color)|
+img_color|Color|Color of the image, defaults to `foreground` color|
 
-### Functions
+## Functions
 | Function | Description |
 |---|---|
 SetImage(texture, texture_rect)|Sets a texture and texture rectangle for the item|
