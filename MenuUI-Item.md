@@ -244,12 +244,12 @@ Almost all item creation functions use `params` parameter as the settings of the
 |Slider(Table params)|Creates a [slider](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-Slider) item|
 |KeyBind(Table params)|Creates a [keybind](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-KeyBind) item|
 |Image/ImageButton(Table params)|Creates an [image button](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-ImageButton) item (Image is ImageButton with divider_type set to true)|
-|Holder(Table params)|Creates a [holder](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-Holder)|
-|Menu(Table params)|Creates a [menu](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-Menu)|
+|Holder(Table params)|Creates a [holder](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-Menus#holder)|
+|Menu(Table params)|Creates a [menu](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-Menus#menu)|
 |Group(Table params)/DivGroup(Table params)|Creates a [group](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-Menus#groupdivgroup) (DivGroup is Group with divider_type set to true)|
-|NoteBook(Table params)|Creates a [notebook](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-NoteBook)|
-|ToolBox(Table params)|Creates a [holder](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-Holder) that has align set to "grid" which means items stack from left, perfect for toolbars|
-|PopupMenu(Table params)|Creates a [popup menu](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-PopupMenu)|
+|NoteBook(Table params)|Creates a [notebook](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-Menus#notebook)|
+|ToolBox(Table params)|Creates a [holder](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-Menus#holder) that has align set to "grid" which means items stack from left, perfect for toolbars|
+|PopupMenu(Table params)|Creates a [popup menu](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-Menus#popupmenu)|
 |Text(String text, Table params)|Quick function to create a divider without needing to use a table|
 |Create(String type, ...)|Allows creating any type of item from one function. For example `Item:Create("Button", {text = "something"})`. There are specific cases you'd want to use it|
 
