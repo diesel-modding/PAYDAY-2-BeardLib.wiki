@@ -3,7 +3,7 @@ Updated for version 3.37.
 **It's recommended to first read about the base item before reading about other items https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-Item**
 
 # ComboBox
-### Creation
+## Creation
 Can be created inside menu type items:
 ```lua
 MyRandomMenu:ComboBox({
@@ -28,7 +28,7 @@ MyRandomMenu:ComboBox({
 })
 ```
 
-### Parameters
+## Parameters
 | Parameter | Type | Description |
 |---|---|---|
 |items|Table|The items of the ComboBox, can be like: `{"First", "Second", "Third"}` `{{name = "First" whatever="yes"}, "Second", {name = "Third" whatever="lol"}}` They can even have their own callback: `{{name = "Item with a callback", on_callback = ClassClbk(self, "clbk")}}` Note: The original callback still runs|
@@ -38,7 +38,7 @@ MyRandomMenu:ComboBox({
 |items_lowercase|Boolean|Makes all items' text non-capitalized|
 
 
-### Functions
+## Functions
 ### Get
 | Function | Return Type | Description |
 |---|---|---|
