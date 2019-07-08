@@ -4,7 +4,6 @@ Updated for version 3.36.
 
 # Toggle
 ### Creation
-Can be created inside menu type items:
 ```lua
 MyRandomMenu:Toggle({
     name = "MyToggle",
