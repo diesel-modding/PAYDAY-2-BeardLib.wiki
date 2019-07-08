@@ -14,8 +14,18 @@ MyRandomMenu:Toggle({
 })
 ```
 
-## Values
-* `value` [Boolean] Value of the toggle true for on false for off.
+## Parameters
+| Parameter | Type | Description |
+|---|---|---|
+|value|Boolean|Value of the toggle true for on false for off.
 ### Functions
-* `Value()` Returns the boolean value of the toggle.
-* `SetValue(boolean value, boolean run_callback)` Sets the value of the item. `value` is the boolean value and `run_callback` decides whether to run the callback after the value is set.
+
+### Get
+| Function | Return Type | Description |
+|---|---|---|
+|Value()|Boolean|Returns the boolean value of the toggle|
+
+### Set
+| Function | Description |
+|---|---|
+SetValue(Boolean value, Boolean run_callback)|Sets the value of the item. `value` is the boolean value and `run_callback` decides whether to run the callback after the value is set.
