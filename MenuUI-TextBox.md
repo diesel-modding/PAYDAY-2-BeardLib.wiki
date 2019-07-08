@@ -1,4 +1,4 @@
-Updated for BeardLib version 3.36.
+Updated for BeardLib version 3.37.
 
 **It's recommended to first read about the base item before reading about other items https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI-Item**
 
@@ -35,16 +35,16 @@ MyRandomMenu:NumberBox({
 ## Parameters
 | Parameter | Type | Description |
 |---|---|---|
-|value|String| Value of the textbox.
-|filter|String| Currently only used to make the textbox numbers only by setting this value to "number"(NumberBox pretty much)
-|lines|Number| How many lines the item can have (Not really maximum lines at the moment..)
-|forbidden_chars|Table| Characters that the textbox shouldn't allow to type(does not affect SetValue).
-|focus_mode|Boolean| Normally if the mouse exits the textbox this closes the textbox, if you turn this on, only when you press enter or click with the mouse somewhere it will close the textbox.
-|auto_focus|Boolean| If `focus_mode` is on, this will auto focus the textbox without you actually press the mouse, this is used in the InputDialog so you can type as soon as the dialog opens.
-|step|Number| How much should be added/subtracted to the value every time you slide the number by holding right mouse button and move the mouse.
-|floats|Number| Same as slider the one in slider but only active with NumberBox(filter="number").
-|no_slide|Boolean| Turns off sliding of the number if the textbox is a numberbox.
-
+|value|String|Value of the textbox.
+|filter|String|Currently only used to make the textbox numbers only by setting this value to "number"(NumberBox pretty much)
+|lines|Number|How many lines the item can have (Not really maximum lines at the moment..)
+|forbidden_chars|Table|Characters that the textbox shouldn't allow to type(does not affect SetValue).
+|focus_mode|Boolean|Normally if the mouse exits the textbox this closes the textbox, if you turn this on, only when you press enter or click with the mouse somewhere it will close the textbox.
+|auto_focus|Boolean|If `focus_mode` is on, this will auto focus the textbox without you actually press the mouse, this is used in the InputDialog so you can type as soon as the dialog opens.
+|step|Number|How much should be added/subtracted to the value every time you slide the number by holding right mouse button and move the mouse.
+|floats|Number|Same as slider the one in slider but only active with NumberBox(filter="number").
+|no_slide|Boolean|Turns off sliding of the number if the textbox is a numberbox.
+|fit_text|Boolean|Fit text shrinks the text if the text is too large to fit the whole textbox.
 ## Functions
 ### Get
 | Function | Return Type | Description |
