@@ -99,9 +99,8 @@ If you are using this module in a BLT mod.
 </AddFiles>
 ```
 
-
 ## Functions
 |Function|Description|
-|--|--|--|
+|--|--|
 |Load()|This is called normally by the module's init function, this is what adds all the files to the game that have been defined in the module definition|
 |Unload()|This will remove all the added files from the game's database. This is only called by default if the AddFilesModule has been added through the [LevelModule](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/LevelModule)|
