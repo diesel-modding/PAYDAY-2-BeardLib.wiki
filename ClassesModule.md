@@ -2,7 +2,8 @@ Updated for version 3.37.
 
 # Module Definition
 
-The module is inherited from [BasicModuleBase](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/BasicModuleBase). So base parameters can be found there.
+The module inherits [BasicModuleBase](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/BasicModuleBase). 
+All parameters and functions of this class are inherited by the module.
 
 ## Module name
 
