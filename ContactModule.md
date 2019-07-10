@@ -1,3 +1,5 @@
+Updated for version 3.37.
+
 # Module Definition
 
 The module inherits [ItemModuleBase](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/ItemModuleBase). 
