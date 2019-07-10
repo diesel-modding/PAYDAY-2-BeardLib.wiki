@@ -59,7 +59,7 @@ For this example your hook will be here:
 If you are using this module in a BLT mod.
 
 
-### hooks example
+### `<hooks>` example
 ```xml
 <Hooks directory="Hooks">
     <hooks directory="Other">
