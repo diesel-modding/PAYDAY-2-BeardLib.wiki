@@ -25,6 +25,7 @@ The name of the module you use as the meta of the module definition is 'contact'
 |desc_id|String|The localization id for the description of the contact|
 |package|String|The package/bundle to be loaded which contains the assets used for the contact|
 |assets_gui|String|The path of the gui file which is to be used by the contact|
+
 And any data which is not present here, but you wish to be included in the tweak data definition
 
 ## Example
