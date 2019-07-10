@@ -45,7 +45,7 @@ This example is what you would put inside your main node within your [mod config
 For this example your class will be in:
 `mods/MyMod/Classes/my_class.lua`. If you are using this module in a BLT mod.
 
-### Classes example
+### `<classes>` example
 ```xml
 <Classes directory="Classes">
     <classes directory="SubClasses">
@@ -55,7 +55,6 @@ For this example your class will be in:
 ```
 
 Now it will be in: `mods/MyMod/Classes/SubClasses/my_class.lua`.
-
 
 ## Functions
 |Function|Description|
