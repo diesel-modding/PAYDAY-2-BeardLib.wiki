@@ -74,7 +74,7 @@ Since this is a more complicated topic, we'll start with an XML example:
 |download_url|String|The URL that will download the file. If you have something more special you'll need to handle it yourself in `download_file_func`|
 |version_is_number|Boolean|[Defaults to false] Determines whether the versions are a number. This will force all versions to be a number so no string versions! 
 |check_func|String or Function (in classes)|String path to a function (self.Func for example) or a function if defined inside a provider class. The function must deal with the version check all by itself. Use the BLT function `dohttpreq` to do communication with the web. See the providers inside BeardLib to understand more how it works|
-|download_file_func|String or Functions (in classes)|Exactly like `check_func` rules but this will donwload the update|
+|download_file_func|String or Function (in classes)|Exactly like `check_func` rules but this will donwload the update|
 |page_url|String|The page of the mod for users to get more information. Used in the mods manager| 
 ### Creating a provider class
 At the moment, it's possible to create a class for custom providers. The class acts like "custom_provider" only the functions have to be actual functions and not a path to the function. And you can use them like normal providers in the modules themselves.
