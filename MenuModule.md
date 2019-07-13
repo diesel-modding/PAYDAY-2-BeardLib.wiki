@@ -1,6 +1,13 @@
+Updated for version 3.38.
+
 # Module Definition
 
 The module is inherited from [ModuleBase](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/ModuleBase). So base parameters can be found there.
+
+**Note**: The module is one of the original modules of BeardLib and was never really touched since version 3.38.
+It's still missing some features and is really only used to build menus and nodes and not the items themselves. It's used in PDTH HUD to build the options menu inside a sub menu.
+
+I might update it or I might create a whole new module for building MenuUI menus instead which are superior than these menus.
 
 ## Module name
 
@@ -9,44 +16,52 @@ The name of the module you use as the meta of the module definition is 'Menu' or
 ## XML Structure
 
 ```xml
-<Menu>
-    <menu parent_node name node_name title_id desc_id>
+<Menu parent_node name node_name title_id desc_id>
+    <merge_data ...>
+        ...
+    </merge_data>
+    <sub_menu key ...>
+        ...
+    </sub_menu>
+    <item_group key/>
+    <divider name size>
         <merge_data ...>
             ...
         </merge_data>
-        <sub_menu key ...>
-            ...
-        </sub_menu>
-        <item_group key/>
-        <divider name size>
-            <merge_data ...>
-                ...
-            </merge_data>
-        </divider>
-    </menu>
+    </divider>
 </Menu>
 ```
 
-#### `<menu parent_node name node_name title_id desc_id>`
-* `parent_node` string key/name of the node which the menu should be parented to
-* `name` The foundation of the base name of the node. Defaults to the name of the mod plus the defined name of the module (name parameter or "Menu")
-* `node_name` The name of the node, defaults to the resulting `name` plus 'Node'
-* `title_id` Localization id of the title of the node's button, defaults to the resulting `name` plus 'ButtonTitleID'
-* `desc_id` Localization id of the desc of the node's button, defaults to the resulting `name` plus 'ButtonDescID'
+### `<menu parent_node name node_name title_id desc_id>`
+|Parameter|Type|Description|
+|--|--|--|
+|parent_node|string|The key/name of the node which the menu should be parented to|
+|name|String|The foundation of the base name of the node. Defaults to the name of the mod plus the defined name of the module (name parameter or "Menu")|
+|node_name|String|The name of the node, defaults to the resulting `name` + Node|
+|title_id|String|Localization id of the title of the node's button, defaults to the resulting `name` + ButtonTitleID
+|desc_id|String|Localization id of the desc of the node's button, defaults to the resulting `name` + ButtonDescID|
 
-#### `<sub_menu key ...> ...`
-* `key` The key/name of the module you may or may not be referencing for the creation of the items for this menu. [OPTIONAL]. If this is specified, the 'BuildMenu' function will be called on the module with the key, to create the items for this menu.
-* `...` This can be any of the parameters you see in the main `menu` node. Only has an affect if `key` is not specified.
+### `<sub_menu key ...> ...`
+This can be any of the parameters you see in the main `menu` node. Only has an affect if `key` is not specified.
 
-#### `<item_group key/>`
-* `key` The key/name of the module you are referencing for creating the items inside the current node. [REQ], with this the 'InitializeNode' function will be called on the module to create the items from the Module inside of the current node
+|Parameter|Type|Description|
+|--|--|--|
+|key|String|The key/name of the module you may or may not be referencing for the creation of the items for this menu. [OPTIONAL]. If this is specified, the 'BuildMenu' function will be called on the module with the key, to create the items for this menu.|
 
-#### `<divider name size>`
-* `name` The name of the divider
-* `size` The height of the divider
 
-#### `<merge_data ...> ...`
-* `...` Any additional parameters you wish to be included in the table
+### `<item_group key/>`
+|Parameter|Type|Description|
+|--|--|--|
+|key|String|The key/name of the module you are referencing for creating the items inside the current node. [REQ], with this the 'InitializeNode' function will be called on the module to create the items from the Module inside of the current node|
+
+### `<divider name size>`
+|Parameter|Type|Description|
+|--|--|--|
+|name|String|The name of the divider|
+|size|Number|The height of the divider|
+
+### `<merge_data ...> ...`
+Any additional parameters you wish to be included in the table
 
 ## Example
 
@@ -62,10 +77,11 @@ This example is what you would put inside your main node within your [mod config
 </Menu>
 ```
 
-This will produce an options menu in the Mod Options node, with the Options sub_menu, a divider and the items from the menu for the AssetUpdates.
+This will produce an options menu in the Mod Options node. With the Options sub_menu. A divider and the items from the menu for the AssetUpdates.
 
-# Functions
-
-## MenuModule:create_hooks()
-
-This is called normally by the module's init function, this is what will register the hooks for the creation of the menus.
+## Functions
+|Function|Description|
+|--|--|
+|BuildNode(Table node_data, Table parent_node)|Builds the node. `node_data` is the node data; what the head of the module will contain. `parent_node` is the parent node for the node to reside in. Defaults to the mod options menu (If node_data has a parent_node it will use that instead). Called by the `Load()` function from the `MenuManagerSetupCustomMenus` hook|
+|BuildNodeItems(Table node, Table data)|Builds the node items. `node` is the node the items will be created in. `data` is the data of the items. Called by `BuildNode`.|
+|CreateDivider(Table node, Table tbl)|Creates a divider. `parent_node` is the parent node the item should be in. `tbl` is the data of the divider|
