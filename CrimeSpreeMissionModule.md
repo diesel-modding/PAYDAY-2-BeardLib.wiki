@@ -13,11 +13,14 @@ The name of the module you use as the meta of the module definition is 'CrimeSpr
 <CrimeSpreeMission id icon level type add>
 </CrimeSpreeMission>
 ```
-* `id` Id for the crimespree mission
-* `icon` A preview texture for the level
-* `level` The id of the level that is going to be in this crimespree mission
-* `type` The type of the level, short, medium or long(if I'm not wrong short is stealth).
-* `icon_rect` A table for the rectangle shape of the image(x,y,w,h), this can be used if your picture is inside a sprite texture, usage example:
+|Parameter|Type|Description|
+|--|--|--|
+|id|String|Id for the crimespree mission|
+|icon|String|A preview texture for the level|
+|level|String|The id of the level that is going to be in this crimespree mission|
+|type|String|The type of the level, short, medium or long(if I'm not wrong short is stealth)|
+|add|Number|How much points to add to the crimespree score [Default: 7]|
+|icon_rect|Table|A table for the rectangle shape of the image(x,y,w,h). This can be used if your picture is inside a sprite texture, usage example:|
 ```xml
 <CrimeSpreeMission id="crimespree_custom" icon="guis/path/to/loaded/texture" level="some_custom_level" type="medium">
 	<icon_rect>
@@ -28,7 +31,6 @@ The name of the module you use as the meta of the module definition is 'CrimeSpr
 	</icon_rect>
 </CrimeSpreeMission>
 ```
-* `add`
 
 ## Example
 This example is what you would put inside your main node within your [mod config](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/Module-Config)
@@ -37,7 +39,7 @@ This example is what you would put inside your main node within your [mod config
 ```xml
 <CrimeSpreeMission id="crimespree_custom" icon="guis/path/to/loaded/texture" level="some_custom_level" type="medium">
 ```
-# Functions
-
-## CrimeSpreeMissionModule:AddMissionDataToTweak(crimespree_tweak_data, tweak_data)
-The function that injects the crimespree mission to the crimespree tweak data.
+## Functions
+|Function|Description|
+|--|--|
+|AddMissionDataToTweak(crimespree_tweak_data, tweak_data)|The function that injects the crimespree mission to the crimespree tweak data. Called by the hook created in RegisterHook or from the function RegisterHook itself|
