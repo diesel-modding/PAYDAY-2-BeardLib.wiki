@@ -51,7 +51,7 @@ The name of the module you use as the meta of the module definition is 'Sounds' 
 |volume|Float|The volume of the sounds. Ranges from 0 to 1|
 |wait|Number|Wait x seconds before playing the sound?|
 |prefixes_strict|Boolean|Normally the sound will play if at least **one** of the prefixes matches the sound. This makes the sound play only when **all** prefixes match|
-|loop|
+|loop|Boolean|Should the sound loop?|
 
 ## Example
 This example is what you would put inside your main node within your [mod config](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/Module-Config)
