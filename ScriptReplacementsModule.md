@@ -1,3 +1,5 @@
+Updated for version 3.38.
+
 # Module Definition
 
 The module is inherited from [ModuleBase](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/ModuleBase). So base parameters can be found there.
@@ -8,14 +10,14 @@ The name of the module you use as the meta of the module definition is 'ScriptMo
 
 ## XML Structure
 There are two ways of modding scriptdata:
-#### File
+### File
 ```xml
 <ScriptMods directory>
     <mod file type target_path target_type .../>
 </ScriptMods>
 ```
 
-#### Direct
+### Direct
 ```xml
 <ScriptMods directory>
     <mod target_path target_type ...>
@@ -25,23 +27,29 @@ There are two ways of modding scriptdata:
 </ScriptMods>
 ```
 
-#### `<ScriptMods directory>`
-* `directory` string directory/path relative to the mods directory which contains all the script data mods being referenced. [OPTIONAL]
+### `<ScriptMods directory>`
+|Parameter|Type|Description|
+|--|--|--|
+|directory|String|string directory/path relative to the mods directory which contains all the script data mods being referenced. [OPTIONAL]|
 
-#### `<mod file type target_path target_type, ...>`
-* `file` string which is the filename of the script data file relative to the Mod directory and the directory defined in the main node if it was specified.
-* `type` The script data type of the file you are using for replacement/mod. E.g. custom_xml, generic_xml, binary etc
-* `tbl` Instead of `file` and `type`, allows you to write scriptdata mod directly.
-* `target_path` The path of the script data file you are modifying
-* `target_type` The extension/type of the script data file you are modifying
+### `<mod file type target_path target_type, ...>`
+|Parameter|Type|Description|
+|--|--|--|
+|file|String|string which is the filename of the script data file relative to the Mod directory and the directory defined in the main node if it was specified.|
+|type|String|The script data type of the file you are using for replacement/mod. E.g. custom_xml, generic_xml, binary etc|
+|tbl|Table|Instead of `file` and `type`, write scriptdata mod directly.|
+|target_path|String|The path of the script data file you are modifying|
+|target_type|String|The extension/type of the script data file you are modifying|
 
-#### Options / Additional parameters
-* `use_clbk` A callback that would be called before scriptdata mod gets applied, if the callback returns true, the scriptdata mod will be applied. Can be "self.UseFunc" or "callback(class, class, 'UseFunc')"
-* `merge_mode` How should the scriptdata mode be applied, the modes are:
-    * `replace` Replaces the scriptdata entirely, default.
-    * `merge` Merges with the scriptdata.
-    * `script_merge` A dynamic merge with the script, allows you to remove specific parts of the scriptdata, merge with specific parts or replace specifc parts. You should read about script merge if you want to know how to use it: https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/Main-Utils#tablescript_mergebase_tbl-new_tbl You can see removal of a part in the example below.
-
+### Options / Additional parameters
+|Parameter|Type|Description|
+|--|--|--|
+|use_clbk|String|Path/name to callback that would be called before scriptdata mod gets applied, if the callback returns true, the scriptdata mod will be applied. Can be "self.UseFunc" or "ClassClbk(class, 'UseFunc')"|
+|merge_mode|String|How should the scriptdata mode be applied, the modes are:
+* `replace` Replaces the scriptdata entirely, default.
+* `merge` Merges with the scriptdata.
+* `script_merge` A dynamic merge with the script, allows you to remove specific parts of the scriptdata, merge with specific parts or replace specifc parts. You should read about script merge if you want to know how to use it: https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/Main-Utils#tablescript_mergebase_tbl-new_tbl You can see removal of a part in the example below|
+    
 ## Examples
 
 In both examples is what you would put inside your main node within your [mod config](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/Module-Config)
