@@ -53,3 +53,4 @@ WIP Pages:
 * [WeaponModModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/WeaponModModule)
 * [WeaponModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/WeaponModule)
 * [XMLModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/XMLModule)
+* [PrePlanningModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/PrePlanningModule)
