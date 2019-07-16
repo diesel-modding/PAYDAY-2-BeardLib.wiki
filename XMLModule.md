@@ -17,7 +17,7 @@ The name of the module you use as the meta of the module definition is 'XML' or 
 </XML>
 ```
 
-### `<Package id directory>`
+### `<XML path file_type>`
 |Parameter|Type|Description|
 |--|--|--|
 |path|String|The path to the XML file that should be loaded|
