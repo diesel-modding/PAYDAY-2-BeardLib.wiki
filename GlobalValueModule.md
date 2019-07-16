@@ -24,6 +24,7 @@ The name of the module you use as the meta of the module definition is 'GlobalVa
 |name_id|String|String ID of the title [Default: bm_global_value_`id`]
 |desc_id|String|String ID of the description [Default: menu_l_global_value_`id`]
 |is_category|Boolean|Makes the global value a category|
+
 And any value that is used in the LootDropTweakData.global_values
 
 ## Example
