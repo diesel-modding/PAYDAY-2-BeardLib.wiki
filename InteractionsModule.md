@@ -35,9 +35,9 @@ If you're writing them in level modules the name of the module is 'interactions'
 |equipment_consume|Boolean|Should the equipment be "consumed" after interaction? Like imagine some key that can only be used once|
 |equipment_text_id|String|Optional text localization id of the equipment that is needed. This will need to be localized if it isn't already|
 |sound_start|String|Optional sound ID of the sound that should play when starting interaction|
-|sound_interupt|String|Optional sound ID of the sound that should play when the interaction is interuped|
+|sound_interupt|String|Optional sound ID of the sound that should play when the interaction is interrupted|
 |sound_done|String|Optional sound ID of the sound that should play when the interaction is done|
-|required_deployable|String|Like `special_equipment` but requires a deployable instea|
+|required_deployable|String|Like `special_equipment` but requires a deployable instead|
 |deployable_consume|Boolean|Like `equipment_consume` but for deployables|
 |requires_upgrade|Table|Table that looks like this <requires_upgrade upgrade="can_open_sec_doors" category = "ecm_jammer"/>. Checks for required perks/skills|
 |force_update_position|Boolean|Determines if the interaction should constantly check for position to update. Useful if the interaction moves around|
