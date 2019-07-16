@@ -35,14 +35,15 @@ If you would like to see a full example see: [mod template](https://github.com/G
 * [KeybindModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/KeybindModule)
 * [SoundsModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/SoundsModule)
 * [WeaponSkinModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/WeaponSkinModule)
-
-WIP Pages:
-* [AchievementsModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/AchievementsModule)
 * [GlobalValueModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/GlobalValueModule)
 * [HeistMusicModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/HeistMusicModule)
 * [MenuMusicModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/HeistMusicModule)
 * [InteractionsModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/InteractionsModule)
 * [InstanceModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/InstanceModule)
+* [XMLModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/XMLModule)
+
+WIP Pages:
+* [AchievementsModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/AchievementsModule)
 * [MaskMaterialModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MaskMaterialModule)
 * [MaskModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MaskModule)
 * [MaskPatternModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MaskPatternModule)
@@ -51,5 +52,4 @@ WIP Pages:
 * [TweakModifyModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/TweakModifyModule)
 * [WeaponModModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/WeaponModModule)
 * [WeaponModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/WeaponModule)
-* [XMLModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/XMLModule)
 * [PrePlanningModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/PrePlanningModule)
