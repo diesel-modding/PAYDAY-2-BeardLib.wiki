@@ -49,7 +49,7 @@ This example is what you would put inside your main node within your [mod config
 </table>
 ```
 
-This will add the track. You will still need to localize the name of the track. In this case menu_jukebox_my_menu_music_name and menu_jukebox_screen_my_menu_music_name will need to be localized.
+This will add the track. You will still need to localize the name of the track. In this case menu_jukebox_my_heist_music_name and menu_jukebox_screen_my_heist_music_name will need to be localized.
 
 ### Template
 Download template here: https://modworkshop.net/mydownloads.php?action=view_down&did=21651
