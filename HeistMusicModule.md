@@ -38,15 +38,13 @@ The name of the module you use as the meta of the module definition is 'HeistMus
 This example is what you would put inside your main node within your [mod config](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/Module-Config)
 
 ```xml
-<table name="my_heist_music_name">
-    <Localization directory="loc" default="en.txt"/>
-    <HeistMusic id="my_heist_music_name" directory="sounds">
-        <event name="setup" source="stealth.ogg"/>
-        <event name="anticipation" source="buildup.ogg"/>
-        <event name="assault" source="assault.ogg"/>
-        <event name="control" source="control.ogg"/>
-    </HeistMusic>
-</table>
+<HeistMusic id="my_heist_music_name" directory="sounds">
+    <event name="setup" source="stealth.ogg"/>
+    <event name="anticipation" source="buildup.ogg"/>
+    <event name="assault" source="assault.ogg"/>
+    <event name="control" source="control.ogg"/>
+</HeistMusic>
+
 ```
 
 This will add the track. You will still need to localize the name of the track. In this case menu_jukebox_my_heist_music_name and menu_jukebox_screen_my_heist_music_name will need to be localized.
