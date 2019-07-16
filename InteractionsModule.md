@@ -60,7 +60,6 @@ This will add the interaction `my_interaction`. You will still need to localize 
 Download template here: https://modworkshop.net/mydownloads.php?action=view_down&did=21651
 
 ## Functions
-### Get
 |Function|Description|
-|--|--|--|
+|--|--|
 |AddInteractionsDataToTweak(Table i_self)|Inserts the interaction data to the tweak_data. Called by the PostHook inside RegisterHook or by RegisterHook itself if interaction tweakdata is available|
