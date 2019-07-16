@@ -56,9 +56,6 @@ This example is what you would put inside your main node within your [mod config
 
 This will add the interaction `my_interaction`. You will still need to localize the name of the track. In this case `hud_my_interaction` will need to be localized ([LocalizationModule](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/LocalizationModule)).
 
-### Template
-Download template here: https://modworkshop.net/mydownloads.php?action=view_down&did=21651
-
 ## Functions
 |Function|Description|
 |--|--|
