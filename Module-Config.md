@@ -48,7 +48,6 @@ WIP Pages:
 * [MaskPatternModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MaskPatternModule)
 * [MeleeModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MeleeModule)
 * [ModulesModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/ModulesModule)
-* [MusicModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MusicModule)
 * [TweakModifyModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/TweakModifyModule)
 * [WeaponModModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/WeaponModModule)
 * [WeaponModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/WeaponModule)
