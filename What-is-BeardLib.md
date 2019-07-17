@@ -33,4 +33,4 @@ Using either [ModulesModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/
 You should create a fork of this repository, once you have made your changes/additions you should create a pull request to the main repository. If you have some else in mind, contact me through Discord (Luffy#1946).
 
 ## How can I use BeardLib's awesome features?
-Read [Implementing into your mod](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/Implementing-into-your-mod)
+It depends. If you just use BeardLib's functions then adding a simple check to BeardLib before the mod starts/using the functions will suffice. But, if you want to fully utilize BeardLib's features, you can make a main.xml in your mod that will load modules. See the documentation for [Module Config](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/Module-Config), [ModCore](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/ModCore) and see the [BLT mod template](https://github.com/Luffyyy/BeardLib-Templates/tree/master/BLT%20Mod%20template) to understand how it works and how you can use it on your existing mod.
