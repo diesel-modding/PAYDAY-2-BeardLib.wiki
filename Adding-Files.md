@@ -15,4 +15,4 @@ NOTE: If you're adding a model you must have a cooked_physics file with the same
 </table>
 ```
 
-This follows almost the same syntax as [AddFilesModule](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/AddFilesModule)).
+This follows almost the same syntax as [AddFilesModule](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/AddFilesModule).
