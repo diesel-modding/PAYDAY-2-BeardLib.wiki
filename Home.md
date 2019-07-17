@@ -2,6 +2,8 @@ Welcome to the PAYDAY-2 BeardLib wiki!
 
 **This Wiki may include old information. If a page has a BeardLib version on top of it, then it's probably updated.**
 
+**Although the language is lua (So no types!) We write expected "types" for parameters.**
+
 [BeardLib Summary & FAQ](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/What-is-BeardLib%3F)
 
 NOTE: The wiki is currently incomplete and will be continued to be updated ASAP
