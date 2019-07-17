@@ -1,7 +1,6 @@
 * [Home](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/Home)
 * [What is BeardLib?](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/What-is-BeardLib)
 * [Utils](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/Main-Utils)
-* [Implementing into your mod](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/Implementing-into-your-mod)
 * [Frameworks](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/Frameworks)
 * [Modules](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/Module-Config)
 * [MenuHelperPlus](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/MenuHelperPlus/)
