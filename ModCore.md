@@ -13,6 +13,8 @@ Updated for version 3.38.
 |notify_about_version|Boolean|Determines if BeardLib should notify the user if they are running an older version of BeardLib that does not work with the mod. Defaults to true|
 |post_init|String|Path/name of the function that should be called after ModCore's `PostInit` function. If you're using core_class read about the `Init` function instead!
 |ignored_modules|Table|A table of modules that should be ignored. Highly specific use cases where you want to postpone the initialization of some modules|
+|post_hook|String|Optional value that lets you initialize your BeardLib mod through a post hook script|
+|pre_hook|String|Like `post_hook` but a pre hook script instead|
 
 All of these values are available through self._config after the mod gets initialized. Feel free to include your own values in the XML.
 
