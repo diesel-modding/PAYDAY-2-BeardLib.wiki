@@ -21,7 +21,7 @@ The name of the module you use as the meta of the module definition is 'XML' or 
 |Parameter|Type|Description|
 |--|--|--|
 |path|String|The path to the XML file that should be loaded|
-|load_first|Table|A list of modules that should load first|
+|load_first|Table|An optional list of modules that should load first|
 |file_type|String|The type of file that should load [Default: custom_xml] can be custom_xml, generic_xml an json.
 
 ## Example
