@@ -37,7 +37,7 @@ The icon will be stored in guis/textures/pd2/blackmarket/icons/materials and wil
 This example is what you would put inside your main node within your [mod config](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/Module-Config)
 
 ```xml
-<MaskMaterial id="bubblewrap" texture="units/pd2_nervmod/matcaps/bubblewrap_df" material_amount="0"/>
+<MaskMaterial id="bubblewrap" texture="units/mods/matcaps/matcap_bubblewrap_df" material_amount="0"/>
 ```
 
 This will add the mask material `bubblewrap`. You will still need to localize the name of the material. In this case `material_bubblewrap_title` will need to be localized using [LocalizationModule](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/LocalizationModule). And add the texture and icon through [AddFiles](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/AddFiles)
