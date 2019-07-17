@@ -25,9 +25,9 @@ InitModules()|Initializes all the modules that have been defined by the mod. Cal
 |LoadConfigFile(String path)|Loads the config file and sets a few variables based on it. `module_tbl` is the config of the module|
 |AddModule(Table module_tbl)|Initializes a module and adds it to self._modules. This was separated from `InitModules()` so we could make the XMLModule work. Potentially this can be used to load any module in runtime|
 |log(String str, ...)|A log function. The parameters act like string.format|
-
 |RegisterHook(String source_file, String file, Boolean pre)|Registers a script hook. <ul><li>`source_file` The file you wish to hook to.<li>`file` the file that should hook to it.<li>`pre` is the hook a pre hook?</ul>|
-|ForceDisable()|Disables the mod. Make sure to call this before the mod gets fully initialized. **This only disables the mod for the current lua state**
+|ForceDisable()|Disables the mod. Make sure to call this before the mod gets fully initialized. **This only disables the mod for the current lua state**|
+
 ## Get functions
 |Function|Return type|Description|
 |--|--|--|
