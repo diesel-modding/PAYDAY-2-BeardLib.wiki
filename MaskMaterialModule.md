@@ -1,0 +1,46 @@
+Updated for version 3.38.
+
+# Module Definition
+
+The module is inherited from [ItemModuleBase](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/ModuleBase#ItemModuleBase). So base parameters can be found there.
+
+This modules let's you add mask materials.
+
+## Module name
+
+The name of the module you use as the meta of the module definition is 'MaskMaterial' or 'MaskMaterialModule' if `_force_search` is set to true in the module definition.
+
+## XML Structure
+```xml
+<MaskMaterial id texture global_value material_amount/>
+```
+
+### `<MaskMaterial ...>`
+|Parameter|Type|Description|
+|--|--|--|
+|id|String|The ID of the material|
+|texture|String|The path of the material's texture. You'll need to load it through [AddFiles](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/AddFiles)|
+|global_value|String|For packs of mods, a global id assigned to all. A nice way to label your mods. You'll still have to create the global value through [GlobalValueModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/GlobalValueModule)
+|material_amount|Integer|How the material is applied to the mask. Set to 0 to have it tile across the mask. Remove it to have it strech over the mask.
+|name_id|String|A localization ID for the pattern (Defaults to material_ + `id` + _title)
+|texture_bundle_folder|String|Optional folder to contain the icon. The path will be guis/dlcs/`texture_bundle_folder`/textures/pd2/blackmarket/icons/materials/`id`. Since the path is already pretty long it's not recommended to set this at all|
+
+And any other tweakdata value. There are more that are not listed here yet.
+
+### The icon
+The icon will be stored in guis/textures/pd2/blackmarket/icons/materials and will be named `id`.texture then add it using [AddFiles](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/AddFiles).
+<br>Yep, pretty long path. Thanks Overkill.
+
+
+## Example
+
+This example is what you would put inside your main node within your [mod config](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/Module-Config)
+
+```xml
+<MaskMaterial id="bubblewrap" texture="units/pd2_nervmod/matcaps/bubblewrap_df" material_amount="0"/>
+```
+
+This will add the mask material `bubblewrap`. You will still need to localize the name of the material. In this case `material_bubblewrap_title` will need to be localized using [LocalizationModule](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/LocalizationModule). And add the texture and icon through [AddFiles](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/AddFiles)
+
+### Template
+Download template here: https://github.com/Luffyyy/BeardLib-Templates/Material%20template
