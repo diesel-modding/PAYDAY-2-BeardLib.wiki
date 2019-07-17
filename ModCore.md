@@ -1,7 +1,5 @@
 Updated for version 3.38.
 
-This page is incomplete.
-
 # Config/XML parameters
 |Parameter|Type|Description|
 |--|--|--|
