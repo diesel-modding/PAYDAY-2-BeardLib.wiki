@@ -22,17 +22,18 @@ All of these values are available through self._config after the mod gets initia
 |init(String config_path, Boolean load_modules)|The init function of the class. If the mod isn't disabled it will load the config file <ul><li>`config_path` The path to the xml config for the mod<li>`load_modules` Determines if modules should be automatically loaded on instantiation of ModCore <ul>|
 PostInit()|Post init of the mod. In this stage many modules get fully loaded.
 InitModules()|Initializes all the modules that have been defined by the mod. Calling this is only necessary when `load_modules` passed to init/new is false|
-GetRealFilePath(String path, Table lookup_tbl)|Returns a version of the passed string `path` with patterns such as '$variable$' being corrected to the value of the variable with that key in the `lookup_tbl` `lookup_tbl` The table to use as a lookup for found variables, defaults to the ModCore table|
 |LoadConfigFile(String path)|Loads the config file and sets a few variables based on it. `module_tbl` is the config of the module|
 |AddModule(Table module_tbl)|Initializes a module and adds it to self._modules. This was separated from `InitModules()` so we could make the XMLModule work. Potentially this can be used to load any module in runtime|
 |log(String str, ...)|A log function. The parameters act like string.format|
-|StringToValue(String str)|Converts `str` to a value. Example: self.AFunctionMyClassHas (previously named StringToTable but was renamed because it can get anything)|
-|StringToCallback(String str)|Converts `str` to a callback. For example: self.MyCallback self is ModCore but can be any class you want|
+
 |RegisterHook(String source_file, String file, Boolean pre)|Registers a script hook. <ul><li>`source_file` The file you wish to hook to.<li>`file` the file that should hook to it.<li>`pre` is the hook a pre hook?</ul>|
 |ForceDisable()|Disables the mod. Make sure to call this before the mod gets fully initialized. **This only disables the mod for the current lua state**
 ## Get functions
 |Function|Return type|Description|
 |--|--|--|
+GetRealFilePath(String path, Table lookup_tbl)|String|Returns a version of the passed string `path` with patterns such as '$variable$' being corrected to the value of the variable with that key in the `lookup_tbl` `lookup_tbl` The table to use as a lookup for found variables, defaults to the ModCore table|
+|StringToValue(String str)|Any|Converts `str` to a value. Example: self.AFunctionMyClassHas (previously named StringToTable but was renamed because it can get anything)|
+|StringToCallback(String str)|Function|Converts `str` to a callback. For example: self.MyCallback self is ModCore but can be any class you want|
 |GetPath()|String|Returns self.ModPath, the path of your mod (where main.xml resides)|
 |Enabled()|Boolean|Returns a boolean determining if the mod is enabled|
 |Disabled()|Boolean|Returns a boolean determining if the mod is disabled|
