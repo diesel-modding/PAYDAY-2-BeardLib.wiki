@@ -45,16 +45,16 @@ This example is what you would put inside your main node within your [mod config
 
 The module will inherit either ModuleBase or ItemModuleBase (for tweakdata stuff)
 ```lua
-    FoodModule = FoodModule or class(ModuleBase)
+FoodModule = FoodModule or class(ModuleBase)
 
-    function FoodModule:Load()
-        self:OrderFood()
-    end
+function FoodModule:Load()
+    self:OrderFood()
+end
 
-    function FoodModule:OrderFood()
-        local order = self._config.order
-        -- TODO
-    end
+function FoodModule:OrderFood()
+    local order = self._config.order
+    -- TODO
+end
 ```
 
 And a mod that would want to use this module:
