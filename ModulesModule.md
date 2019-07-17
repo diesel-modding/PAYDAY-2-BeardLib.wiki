@@ -44,6 +44,8 @@ This example is what you would put inside your main node within your [mod config
 ```
 
 The module will inherit either ModuleBase or ItemModuleBase (for tweakdata stuff)
+
+Modules/FoodModule.lua:
 ```lua
 FoodModule = FoodModule or class(ModuleBase)
 
