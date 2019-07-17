@@ -6,8 +6,6 @@ Welcome to the PAYDAY-2 BeardLib wiki!
 
 [BeardLib Summary & FAQ](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/What-is-BeardLib%3F)
 
-NOTE: The wiki is currently incomplete and will be continued to be updated ASAP
-
 # Lua Classes
 * [ModCore](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/ModCore)
 * [ModuleBase](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/ModuleBase)
