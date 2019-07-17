@@ -4,7 +4,7 @@ Welcome to the PAYDAY-2 BeardLib wiki!
 
 **Although the language is lua (So no types!) We write expected "types" for parameters.**
 
-[BeardLib Summary & FAQ](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/What-is-BeardLib%3F)
+[BeardLib Summary & FAQ](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/What-is-BeardLib)
 
 # Lua Classes
 * [ModCore](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/ModCore)
