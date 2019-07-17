@@ -39,17 +39,17 @@ If you would like to see a full example see: [mod template](https://github.com/G
 * [HeistMusicModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/HeistMusicModule)
 * [MenuMusicModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/HeistMusicModule)
 * [InteractionsModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/InteractionsModule)
-* [InstanceModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/InstanceModule)
 * [XMLModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/XMLModule)
-
-WIP Pages:
 * [AchievementsModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/AchievementsModule)
 * [MaskMaterialModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MaskMaterialModule)
 * [MaskModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MaskModule)
 * [MaskPatternModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MaskPatternModule)
-* [MeleeModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MeleeModule)
 * [ModulesModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/ModulesModule)
 * [TweakModifyModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/TweakModifyModule)
+
+WIP Pages:
+* [InstanceModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/InstanceModule)
+* [MeleeModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MeleeModule)
 * [WeaponModModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/WeaponModModule)
 * [WeaponModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/WeaponModule)
 * [PrePlanningModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/PrePlanningModule)
