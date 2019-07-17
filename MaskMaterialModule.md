@@ -28,7 +28,7 @@ The name of the module you use as the meta of the module definition is 'MaskMate
 And any other tweakdata value. There are more that are not listed here yet.
 
 ### The icon
-The icon will be stored in guis/textures/pd2/blackmarket/icons/materials and will be named `id`.texture then add it using [AddFiles](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/AddFiles).
+The icon will be stored in guis/textures/pd2/blackmarket/icons/materials and will be named `id`.texture. You will then need to add it using [AddFiles](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/AddFiles).
 <br>Yep, pretty long path. Thanks Overkill.
 
 
