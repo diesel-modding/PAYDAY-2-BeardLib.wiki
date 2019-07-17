@@ -5,6 +5,7 @@ Updated for version 3.38.
 The module is inherited from [ItemModuleBase](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/ModuleBase#ItemModuleBase). So base parameters can be found there.
 
 This modules let's you change tweakdata through XML.
+The module uses [TweakDataHelper](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/TweakDataHelper) to inject to the tweakdata.
 
 ## Module name
 
