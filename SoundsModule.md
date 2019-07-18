@@ -67,6 +67,8 @@ This example is what you would put inside your main node within your [mod config
 </Sounds>
 ```
 
+This replaces the m4 sounds. Due to how SuperBLT loops the sounds, you should either define use_fix in the sounds section of your custom weapon or use the autofire sound fix mod: https://modworkshop.net/mydownloads.php?action=view_down&did=20403
+
 ## Extra nodes
 ### `<scan>` node
 *Scans a directory to quickly add sounds. Useful when you have a lot of sound ids. The parameters are pretty much the same as `<Sounds>`.*
@@ -131,8 +133,6 @@ Example:
     <redirect id="whistling_attention" to="one"/>
 </Sounds>
 ```
-
-This replaces the m4 sounds. Due to how SuperBLT loops the sounds, you should either define use_fix in the sounds section of your custom weapon or use the autofire sound fix mod: https://modworkshop.net/mydownloads.php?action=view_down&did=20403
 
 ## Functions
 |Function|Description|
