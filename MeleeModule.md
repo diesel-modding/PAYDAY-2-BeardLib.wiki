@@ -1,0 +1,54 @@
+Updated for version 3.38.
+
+# Module Definition
+
+The module is inherited from [ItemModuleBase](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/ModuleBase#ItemModuleBase). So base parameters can be found there.
+
+This modules let's you add melee weapons.
+
+## Module name
+
+The name of the module you use as the meta of the module definition is 'Melee' or 'MeleeModule' if `_force_search` is set to true in the module definition.
+
+## XML Structure
+```xml
+<Melee id global_value unit third_unit .../>
+```
+
+### `<Melee ...>`
+|Parameter|Type|Description|
+|--|--|--|
+|id|String|The ID of the melee weapon|
+|based_on|String|An ID of an existing melee you want to base your melee on. Defaults to `kebar`. Full list here https://modworkshop.net/wiki.php?action=view&id=7#Melee
+|global_value|String|For packs of mods, a global id assigned to all. A nice way to label your mods. You'll still have to create the global value through [GlobalValueModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/GlobalValueModule)
+|third_unit|String|Optional path to the first person unit. Defaults to units/mods/weapons/wpn_mel_`id`/wpn_mel_`id` You still need to add it through [AddFiles](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/AddFiles) and all its dependencies such as object and material config.|
+|unit|String|Optional path to the third person unit Defaults to units/mods/weapons/wpn_mel_`id`/wpn_third_mel_`id`|
+|name_id|String|Localization ID for the title (Defaults to bm_melee_ + `id`)
+|unlock_level|Integer|Have a level in which the melee will become available (1 to 100)|
+
+### `<vr locked><offsets>...</offsets></vr>`
+*Optional settings for VR*
+|Parameter|Type|Description|
+|--|--|--|
+|locked|Boolean|Lock the melee from being used in VR. This may be because it doesn't support it well|
+|offsets|Table|A table of offsets for the melee in VR. Should look like this: `<offsets position="0 0 0" rotation="Rotation(0,0,0)"/>` or `<offsets><left position="0 0 0" rotation="Rotation(0,0,0)"/> <right position="0 0 0" rotation="Rotation(0,0,0)"/></offsets>` To have specific offsets for hands|
+|offsets_npc|Table|Same thing as `offsets` just for npc variants of the melee|
+
+And any other tweakdata value. There are more that are not listed here yet.
+
+### The icon
+The icon will be stored in guis/textures/pd2/blackmarket/icons/melee_weapons (unless you use texture_bundle_folder) and will be named `id`.texture then add it using [AddFiles](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/AddFiles).
+<br>Yep, pretty long path. Thanks Overkill.
+
+## Example
+
+This example is what you would put inside your main node within your [mod config](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/Module-Config)
+
+```xml
+<Melee id="captains_shield" based_on="briefcase" global_value="captains_shield"/>
+```
+
+This will add the melee `captains_shield`, which is based on the briefcase. You will still need to localize the title and description of the material. In this case `bm_melee_captains_shield` and `bm_msk_troll_dallas_desc`  will need to be localized using [LocalizationModule](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/LocalizationModule). And add unit, object, material_config, textures and icon through [AddFiles](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/AddFiles)
+
+### Template
+Download template here: https://github.com/Luffyyy/BeardLib-Templates/Melee%20template
