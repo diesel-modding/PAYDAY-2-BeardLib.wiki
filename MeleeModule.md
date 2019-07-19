@@ -28,6 +28,7 @@ The name of the module you use as the meta of the module definition is 'Melee' o
 
 ### `<vr locked><offsets>...</offsets></vr>`
 *Optional settings for VR*
+
 |Parameter|Type|Description|
 |--|--|--|
 |locked|Boolean|Lock the melee from being used in VR. This may be because it doesn't support it well|
