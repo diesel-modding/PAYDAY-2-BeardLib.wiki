@@ -54,4 +54,4 @@ WIP Pages:
 * [WeaponModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/WeaponModule)
 
 Planned:
-PrePlanningModule
+* PrePlanningModule
