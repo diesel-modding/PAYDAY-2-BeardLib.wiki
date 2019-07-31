@@ -43,35 +43,6 @@ The name of the module you use as the meta of the module definition is 'AddFiles
 **Note:** custom levels' add.xml use `path` and `type` parameter in their `<add>`. This is only used by the editor.
 You can categorize them with comments.
 
-### Shortcuts
-Shortcuts are mainly for units and are used to add units using special metas that "guess" your files based on a path you provide. There are also some for textures. This let's you reduce the amount of copypasting you have to do in AddFiles.
-
-Units here don't need `force` to be turned on.
-
-All paths are supposed to be the same (except of course the extension). But, textures are path + _df and path + _nm.
-
-#### Current shortcuts:
-
-|Parameter|Description|
-|--|--|
-|unit_obj|Adds unit, model, and object (object and model **always** have the same path)|
-|unit_tex|Adds unit, model, object, material_config, and textures|
-|unit_seq|Adds unit, model, object, material_config, textures, and sequence_manager|
-|unit_mat|Adds unit, model, object, and material_config|
-|unit_mat_seq|Adds unit, model, object, material_config and sequence_manager|
-|unit_obj_seq|Adds unit, model, object, and sequence_manager|
-|unit_thq|Adds unit, model, object, material_config, textures, and _thq material_config (path + _thq)|
-|unit_mat_thq|Adds unit, model, object, material_config, and _thq material_config|
-|unit_npc|Adds unit, model, object, and npc unit (path + _npc)|
-|unit_cc|Adds unit, model, object, material_config, textures, _thq material_config, _cc material_config, and cc textures|
-|unit_mat_cc|Adds unit, model, object, material_config, _thq material_config, _cc material_config|
-|df_nm|Adds textures (path + _df and path + _nm)|
-|df_nm_cc|Adds textures and cc texture (path + _cc)|
-|df_nm_cc_gsma|Adds textures, cc texture, and gsma texture (path + _gsma)|
-|df_nm_gsma|Adds textures, textures, and gsma texture|
-
-Possibly in the future this list may expand. It's also possible that a feature will be added to add shortcuts.
-
 ## Types
 *Any file that exists in the game can be added through AddFiles. It doesn't mean all will load but most do.*
 ### Does not need `load=true`:
@@ -122,6 +93,51 @@ If you are using this module in a BLT mod.
     </add>
 </AddFiles>
 ```
+
+## Shortcuts
+Introduced in 3.38.
+
+Shortcuts are mainly for units and are used to add units using special metas that "guess" your files based on a path you provide. There are also some for textures. This let's you reduce the amount of copypasting you have to do in AddFiles.
+
+Units here don't need `force` to be turned on.
+
+All paths are supposed to be the same (except of course the extension). But, textures are path + _df and path + _nm.
+
+df stands for diffuse and nm stands for normal.
+
+#### Current shortcuts:
+
+|Parameter|Description|
+|--|--|
+|unit_obj|Adds unit, model, and object (object and model **always** have the same path)|
+|unit_tex|Adds unit, model, object, material_config, and textures|
+|unit_seq|Adds unit, model, object, material_config, textures, and sequence_manager|
+|unit_mat|Adds unit, model, object, and material_config|
+|unit_mat_seq|Adds unit, model, object, material_config and sequence_manager|
+|unit_obj_seq|Adds unit, model, object, and sequence_manager|
+|unit_thq|Adds unit, model, object, material_config, textures, and _thq material_config (path + _thq)|
+|unit_mat_thq|Adds unit, model, object, material_config, and _thq material_config|
+|unit_npc|Adds unit, model, object, and npc unit (path + _npc)|
+|unit_cc|Adds unit, model, object, material_config, textures, _thq material_config, _cc material_config, and cc textures|
+|unit_mat_cc|Adds unit, model, object, material_config, _thq material_config, _cc material_config|
+|df_nm|Adds textures (path + _df and path + _nm)|
+|df_nm_cc|Adds textures and cc texture (path + _cc)|
+|df_nm_cc_gsma|Adds textures, cc texture, and gsma texture (path + _gsma)|
+|df_nm_gsma|Adds textures, textures, and gsma texture|
+
+Remember that these replace the meta name. So you'll write it like
+```xml
+<unit_obj path="path"/>
+```
+
+This will add a unit, model, and an object that are all located in `path` (path is a file path)
+If we were to use unit_tex it would add material_config too and textures which would be in path + _df, path + _nm
+
+
+There's only one variable that this
+
+Possibly in the future this list may expand. It's also possible that a feature will be added to add shortcuts.
+
 
 ## Functions
 |Function|Description|
