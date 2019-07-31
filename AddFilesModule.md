@@ -34,6 +34,7 @@ The name of the module you use as the meta of the module definition is 'AddFiles
 |unload|Boolean|Determines if the file should be unloaded when the AddFilesModule is unloaded. [DEFAULT: true]|
 |reload|Boolean|Determines if the file should be called with PackageManager:reload after it has been added|
 |full_path|String|Allows you to define a full path instead of automatic path that is constructed from the `directory` value|
+|custom_cp|Boolean|Determines if addfiles shouldn't check if there's a cooked physics in the database for the unit you're loading and add one from BeardLib itself. Used only by units|
 
 ## `<add ...>`
 *Allows you to categorize your added files. Useful when you add a few units and want to keep track of the dependencies of the unit. Used in custom levels' add.xml.*
@@ -133,8 +134,7 @@ Remember that these replace the meta name. So you'll write it like
 This will add a unit, model, and an object that are all located in `path` (path is a file path)
 If we were to use unit_tex it would add material_config too and textures which would be in path + _df, path + _nm
 
-
-There's only one variable that this
+The parameters these nodes accept are: `path`, `full_path`, `file_path`, and `custom_cp` (custom cp only working in unit_x of course)
 
 Possibly in the future this list may expand. It's also possible that a feature will be added to add shortcuts.
 
