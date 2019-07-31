@@ -134,7 +134,7 @@ Remember that these replace the meta name. So you'll write it like
 This will add a unit, model, and an object that are all located in `path` (path is a file path)
 If we were to use unit_tex it would add material_config too and textures which would be in path + _df, path + _nm
 
-The parameters these nodes accept are: `path`, `full_path`, `file_path`, and `custom_cp` (custom cp only working in unit_x of course)
+The parameters these nodes accept are: `path`, `full_path`, `file_path`, and `custom_cp` (custom_cp only working in unit_x of course)
 
 Possibly in the future this list may expand. It's also possible that a feature will be added to add shortcuts.
 
