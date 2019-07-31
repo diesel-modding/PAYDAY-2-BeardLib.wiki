@@ -15,12 +15,13 @@ The name of the module you use as the meta of the module definition is 'AddFiles
 </AddFiles>
 ```
 
-### `<AddFiles directory use_clbk ...>`
+### `<AddFiles directory force use_clbk ...>`
 |Parameter|Type|Description|
 |--|--|--|
 |directory|String|directory/path relative to the mods directory which contains all files to be added|
 |use_clbk|String|Pointer to a function which may return a value that determines if the AddFiles should be loaded|
 |unload_on_restart|Boolean|Determines whether to unload files when the game is restarted|
+|force|Boolean|Forces all files to be added regardless if they are inside the database already (skips the check entirely)|
 
 ### `<extension path force load reload unload .../>`
 |Parameter|Type|Description|
@@ -32,12 +33,6 @@ The name of the module you use as the meta of the module definition is 'AddFiles
 |load|Boolean|Determines if the file should be loaded through dyn_resource as soon as it is available|
 |unload|Boolean|Determines if the file should be unloaded when the AddFilesModule is unloaded. [DEFAULT: true]|
 |reload|Boolean|Determines if the file should be called with PackageManager:reload after it has been added|
-|include_all|Boolean|Handy value that that is used when loading units. It will automatically add the model, object, material_config, textures (path+_df and path+_nm) and sequence_manager. Remember that this is used when loading files of type unit. Additionally, it will add for you the cooked_physics file without even needing to add it to your assets|
-|include_most|Boolean|Like `include_all` but doesn't include the sequence_manager. Not every unit uses sequence_managers.
-|include_default|Boolean|Like `include_all` but includes model, object and material_config. And adds the cooked physics for you without needing to add it to your assets.
-|include_textures|Boolean|Like `include_all` but includes the textures only.
-|include_sequence|Boolean|Like `include_all` but includes the sequence_manager only.
-|include_cooked_physics|Boolean|Like `include_all` but includes only **your** cooked_physics (while `include_all` or `include_default` will load a dummy cooked_physics)
 |full_path|String|Allows you to define a full path instead of automatic path that is constructed from the `directory` value|
 
 ## `<add ...>`
@@ -47,6 +42,35 @@ The name of the module you use as the meta of the module definition is 'AddFiles
 
 **Note:** custom levels' add.xml use `path` and `type` parameter in their `<add>`. This is only used by the editor.
 You can categorize them with comments.
+
+### Shortcuts
+Shortcuts are mainly for units and are used to add units using special metas that "guess" your files based on a path you provide. There are also some for textures. This let's you reduce the amount of copypasting you have to do in AddFiles.
+
+Units here don't need `force` to be turned on.
+
+All paths are supposed to be the same (except of course the extension). But, textures are path + _df and path + _nm.
+
+#### Current shortcuts:
+
+|Parameter|Description|
+|--|--|
+|unit_obj|Adds unit, model, and object (object and model **always** have the same path)|
+|unit_tex|Adds unit, model, object, material_config, and textures|
+|unit_seq|Adds unit, model, object, material_config, textures, and sequence_manager|
+|unit_mat|Adds unit, model, object, and material_config|
+|unit_mat_seq|Adds unit, model, object, material_config and sequence_manager|
+|unit_obj_seq|Adds unit, model, object, and sequence_manager|
+|unit_thq|Adds unit, model, object, material_config, textures, and _thq material_config (path + _thq)|
+|unit_mat_thq|Adds unit, model, object, material_config, and _thq material_config|
+|unit_npc|Adds unit, model, object, and npc unit (path + _npc)|
+|unit_cc|Adds unit, model, object, material_config, textures, _thq material_config, _cc material_config, and cc textures|
+|unit_mat_cc|Adds unit, model, object, material_config, _thq material_config, _cc material_config|
+|df_nm|Adds textures (path + _df and path + _nm)|
+|df_nm_cc|Adds textures and cc texture (path + _cc)|
+|df_nm_cc_gsma|Adds textures, cc texture, and gsma texture (path + _gsma)|
+|df_nm_gsma|Adds textures, textures, and gsma texture|
+
+Possibly in the future this list may expand. It's also possible that a feature will be added to add shortcuts.
 
 ## Types
 *Any file that exists in the game can be added through AddFiles. It doesn't mean all will load but most do.*
@@ -58,7 +82,7 @@ You can categorize them with comments.
 * object
 * material_config
 * sequence_manager
-* cooked_physics
+* cooked_physics (Added automatically for new units)
 * effect (supposed to load by itself, if it doesn't work you can still try load=true)
 * environment
 * mission
