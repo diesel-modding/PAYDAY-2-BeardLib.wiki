@@ -1,5 +1,8 @@
 *This page is outdated and will be eventually updated to match BeardLib's latest version.*
 
+Updated: 
+[FileIO](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/FileIO)
+
 # JSON Functions
 
 ## json.custom_encode(tbl)
