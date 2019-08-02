@@ -2,7 +2,7 @@ Updated for version 3.38
 
 # FileIO
 
-FileIO is an utility class that is meant to bring all file functions into one known class instead of io, SystemFS, file. It also brings some more useful functions.
+FileIO is an utility class that is meant to bring all file functions into one known class instead of io, SystemFS, and file. It also brings some more useful functions.
 
 Remember that this class is called using a colon not a period.
 
