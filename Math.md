@@ -11,7 +11,6 @@ This class uses periods not colons. So you'd call it like math.func
 |rot_to_quat(Rotation rot)|Table|Converts a diesel rotation to a diesel quaternion. Returns a table of the 4 values of the quaternion. x,y,z,w|
 |quat_to_rot(Number x, Number y, Number z, Number w)|Rotation|Converts a quaternion to a rotation|
 
-
 ## Color class
 ### Functions
 |Function|Return Type|Description
@@ -25,7 +24,7 @@ This class uses periods not colons. So you'd call it like math.func
 ## Vector3 class
 
 ### Functions
-|Function|Description
+|Function|Return Type|Description|
 |--|--|--|
 |vector()|Vector3|Returns itself (used when you're not sure if the color is a Vector3 or a color)|
 |color()|Color|Returns Color() version of the Vector3|
