@@ -1,7 +1,8 @@
 *This page is outdated and will be eventually updated to match BeardLib's latest version.*
 
 Updated: 
-[FileIO](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/FileIO)
+* [FileIO](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/FileIO)
+* [Hooks](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/Hooks)
 
 # JSON Functions
 
