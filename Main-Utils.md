@@ -3,6 +3,7 @@
 Updated: 
 * [FileIO](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/FileIO)
 * [Hooks](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/Hooks)
+* [Math](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/Math)
 
 # JSON Functions
 
