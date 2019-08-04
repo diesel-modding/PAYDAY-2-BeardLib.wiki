@@ -3,7 +3,7 @@
 Updated: 
 * [FileIO](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/FileIO)
 * [Hooks](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/Hook)
-* [math](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/math)
+* [Math](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/math)
 * [table](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/table)
 * [XML](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/BeardLib.Utils.XML)
 
