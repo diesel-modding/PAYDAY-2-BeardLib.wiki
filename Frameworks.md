@@ -2,9 +2,13 @@ Updated for version 3.38.
 
 Frameworks in BeardLib are a major part in BeardLib's mod loading, this is what loads the mods and gives them a place to stay in.
 
-There are 3 frameworks in BeardLib: FrameworkBase, AddFramework and MapFramework
+There are 3 frameworks in BeardLib: FrameworkBase, AddFramework and MapFramework.
+
+Each framework gets added to this table: BeardLib.Frameworks. Each framework key is the type_name of the framework so:
+BeardLib.Frameworks.base, BeardLib.Frameworks.add, and BeardLib.Frameworks.map. These are the classes you'd want to call to use functions such as `GetModByName`.
 
 # FrameworkBase
+The framework for mod overrides mods and add.xml.
 The base framework, all other frameworks inherit this framework.
 By itself, the framework loads any main.xml it finds inside **BLT** mods.
 
@@ -47,6 +51,7 @@ Inherits BaseFramework and does the following things:
 * Sets `_directory` to assets/mod_overrides
 
 # MapFramework
+The framework for custom maps basically your "Maps" folder.
 Inherits BaseFramework and does the following things:
 Sets `_directory` to "Maps"
 Sets `_ignored_folders` to {"backups", "prefabs"} to ignore the default editor folders|
