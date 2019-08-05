@@ -8,6 +8,13 @@ Utilities are useful functions for bunch of purposes.
 * [table](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/table)
 * [XML](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/BeardLib.Utils.XML)
 
+# Worked on:
+* [String](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/String)
+* [TweakDataHelper](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/TweakDataHelper)
+* [MenuHelperPlus](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuHelperPlus)
+* [Path](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/Path)
+* [BeardLib.Utils.Input](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/BeardLib.Utils.Input)
+
 # BeardLib.Utils class
 The main utilities class
 
@@ -34,6 +41,13 @@ The main utilities class
 |RefreshCurrentNode()|Refreshes the current menu node|
 |DownloadMap(level_name, job_id, udata, done_callback)|Opens a dialog to download a map, level_name is a string that should show in the dialog, update_key is the download id from modworkshop and done_callback is used in BeardLib to let the game know that the user has installed the map and it's safe to proceed|
 |SetupXAudio()|A quick function to automatically setup BLT's XAudio stuff. Automatically called by BeardLib when adding sounds|
+# json class
+Existing class added by BLT. BeardLib adds a special encoding and decoding function that add support for these values: Vector3, Color, Rotation, and callback.
+## Functions
+|Function|Description
+|--|--|
+|custom_encode|This is a variation of the default json encoder that comes bundled with BLT. This version of the encoder will output with proper formatting and can write data such as `Vector3`, `Color`, etc. It also doesn't have the issue where it saves an empty table as '[]', which would error when decode was attempted|
+|custom_decode|Similar to the custom_encode function, it is a variation of the default json decoder that comes bundled with BLT. This decoder will parse `Vector3`, `Color` etc and will attempt to do conversions for the json ScriptData output created from the DieselScriptTool|
 
 # Anonymous functions
 ## Functions
