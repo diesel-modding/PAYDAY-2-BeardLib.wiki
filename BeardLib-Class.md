@@ -6,7 +6,7 @@ Contains a few useful functions.
 
 ## Usable functions
 |Function|Description|
-|--|--|--|
+|--|--|
 |AddUpdater(String id, Function clbk, Boolean paused)|Adds an updater which is called after the update function is called. `id` being the ID of your updater, `clbk` is the function/callback, and `paused` determines if the updater should run when paused|
 |RemoveUpdater(String id)|Removes updater with id `id`|
 |CallOnNextUpdate(Function func, Boolean only_unpaused, Boolean only_paused)|Adds a function to be called in the next update. After it's called once it won't be called again unless you run this again. `only_unpaused` determines if the function should only run in unpaused state and `only_paused` is the opposite of it. If both `only_paused` and `only_unpaused` are not defined the function will run in both|
@@ -22,6 +22,7 @@ Contains a few useful functions.
 
 ## Core functions
 These functions are automatically called by BeardLib. Therefore, there's no point in calling them.
+
 |Function|Description|
 |--|--|
 |Init()|The initialization function of BeardLib|
