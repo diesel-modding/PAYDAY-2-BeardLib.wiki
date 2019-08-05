@@ -44,7 +44,7 @@ The main utilities class
 # json class
 Existing class added by BLT. BeardLib adds a special encoding and decoding function that add support for these values: Vector3, Color, Rotation, and callback.
 
-This class uses periods not a colon for function calls so you'd call it like: json.func().
+This class uses periods and not a colon for function calls; so you'd call it like: json.func().
 
 ## Functions
 |Function|Description
