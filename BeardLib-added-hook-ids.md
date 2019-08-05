@@ -1,7 +1,6 @@
-# BeardLib added hook ids
+# Hooks IDs
 Essentially these are hooks added by [Hooks:Register](https://payday-2-blt-docs.readthedocs.io/en/latest/lua/hooks/#hooksregisterhook-hook_id) which can be used [Hooks:Add](https://payday-2-blt-docs.readthedocs.io/en/latest/lua/hooks/#hooksaddhook-hook_id-id-func).
 
-## Hooks IDs
 |Hook ID|Description|
 |--|--|
 |BeardLibCreateCustomMenus|Called from the hook `MenuManagerInitialize`. This hook should be used to create all your menus (MenuHelperPlus). Receives the self of MenuManager|
