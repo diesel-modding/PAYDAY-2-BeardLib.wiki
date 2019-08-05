@@ -11,8 +11,8 @@ Remember, this class uses periods not colons. So you'd call it like this: string
 ### Get
 |Function|Return Type|Description
 |--|--|--|
-|pretty2(String str)|Converts `str` into a "pretty" string. Basically, it separates capitalized words with a space; so a string such as: "MyCoolString" would be "My Cool String"|
-|key(String str)|Returns the Idstring key of `str` (Basically Idstring(str):key())|
+|pretty2(String str)|String|Converts `str` into a "pretty" string. Basically, it separates capitalized words with a space; so a string such as: "MyCoolString" would be "My Cool String"|
+|key(String str)|String|Returns the Idstring key of `str` (Basically Idstring(str):key())|
 
 # Anonymous functions
 ## Functions
