@@ -9,8 +9,9 @@ Utilities are useful functions for bunch of purposes.
 * [Input](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/BeardLib.Utils.Input)
 * [XML](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/BeardLib.Utils.XML)
 * [String](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/String)
-# Worked on:
 * [TweakDataHelper](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/TweakDataHelper)
+
+# Worked on:
 * [MenuHelperPlus](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuHelperPlus)
 * [table](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/table)
 
