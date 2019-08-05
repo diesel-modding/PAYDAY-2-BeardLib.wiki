@@ -5,15 +5,14 @@ Utilities are useful functions for bunch of purposes.
 * [FileIO](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/FileIO)
 * [Hooks](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/Hook)
 * [Math](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/math)
-* [table](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/table)
-* [XML](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/BeardLib.Utils.XML)
-
-# Worked on:
-* [String](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/String)
-* [TweakDataHelper](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/TweakDataHelper)
-* [MenuHelperPlus](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuHelperPlus)
 * [Path](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/Path)
 * [BeardLib.Utils.Input](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/BeardLib.Utils.Input)
+* [XML](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/BeardLib.Utils.XML)
+* [String](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/String)
+# Worked on:
+* [TweakDataHelper](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/TweakDataHelper)
+* [MenuHelperPlus](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuHelperPlus)
+* [table](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/table)
 
 # BeardLib.Utils class
 The main utilities class
