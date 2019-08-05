@@ -8,7 +8,6 @@ Each framework gets added to this table: BeardLib.Frameworks. Each framework key
 BeardLib.Frameworks.base, BeardLib.Frameworks.add, and BeardLib.Frameworks.map. These are the classes you'd want to call to use functions such as `GetModByName`.
 
 # FrameworkBase
-The framework for mod overrides mods and add.xml.
 The base framework, all other frameworks inherit this framework.
 By itself, the framework loads any main.xml it finds inside **BLT** mods.
 
@@ -46,12 +45,15 @@ By itself, the framework loads any main.xml it finds inside **BLT** mods.
 |GetModByName(String name)|ModCore|Returns a mod based on a name. For example Sora HUD Reborn will return the Sora's HUD mod|
 
 # AddFramework
+The framework for mod overrides mods and add.xml.
+
 Inherits BaseFramework and does the following things:
 * Allows loading a file named "add.xml" which is a quick and dirty way of loading AddFiles by modifying the `FindMods` function to pickup these files.
 * Sets `_directory` to assets/mod_overrides
 
 # MapFramework
 The framework for custom maps basically your "Maps" folder.
+
 Inherits BaseFramework and does the following things:
 Sets `_directory` to "Maps"
 Sets `_ignored_folders` to {"backups", "prefabs"} to ignore the default editor folders|
