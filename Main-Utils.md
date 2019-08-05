@@ -43,6 +43,9 @@ The main utilities class
 |SetupXAudio()|A quick function to automatically setup BLT's XAudio stuff. Automatically called by BeardLib when adding sounds|
 # json class
 Existing class added by BLT. BeardLib adds a special encoding and decoding function that add support for these values: Vector3, Color, Rotation, and callback.
+
+This class uses periods not a colon for function calls so you'd call it like: json.func().
+
 ## Functions
 |Function|Description
 |--|--|
@@ -71,7 +74,7 @@ This function checks if `x` is a string and not null (allow_nil defaults to fals
 ## GetSubValues
 
 ```lua
-BeardLib:GetSubValues({
+BeardLib.Utils:GetSubValues({
     {test = false, test2 = "this wont come through"}, 
     {test = true, test3 = "this also wont come through"}
 }, "test")
