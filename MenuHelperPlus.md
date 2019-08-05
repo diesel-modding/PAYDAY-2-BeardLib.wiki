@@ -1,10 +1,12 @@
+Updated for version 3.38.
+
 MenuHelperPlus is effectively an extension on the 'MenuHelper' found in the base of BLT. So you will find that a lot of variable names will be the same (intentionally).
 
 Side note: `merge_data` will be used a lot in this page, effectively it means a table that should be merged using [table.merge](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/Main#tablemergebase_table-new_table). So extra variables that you want included can be put into that table and they will be added to the main table.
 
 # Functions
 
-## MenuHelperPlus:NewMenu(params)
+## MenuHelperPlus:NewMenu(Table params)
 
 This function will create a new menu, not a node a menu. As in 'start_menu' or 'pause_menu' which contains nodes.
 * `params` the table of parameters for the new menu
@@ -35,7 +37,7 @@ This function will create a new menu, not a node a menu. As in 'start_menu' or '
 * `init_node : legends :: pc` bool that determines if it should be shown when using a keyboard (Default is false)
 * `init_node : legends :: visible_callback` string representation of a function which would return a bool that determines if the legend is visible
 
-## MenuHelperPlus:NewNode(MenuName, params)
+## MenuHelperPlus:NewNode(String MenuName, Table params)
 
 This will create a node in the menu with the name `MenuName` and the parameters `params`
 * `MenuName` This is the **name** of the menu you wish to create the node in. (Defaults to "menu_main" at the menu and "menu_pause" when in-game)
@@ -63,7 +65,7 @@ This will create a node in the menu with the name `MenuName` and the parameters 
 * `legends :: visible_callback` string representation of a function which would return a bool that determines if the legend is visible
 * `callback_overwrite` string representation of the class that should overwrite the menu's default callback handler
 
-## MenuHelperPlus:AddLegend(MenuId, node_name, params)
+## MenuHelperPlus:AddLegend(String MenuId, String node_name, Table params)
 
 This function will add a legend to the node of name `node_name` with the parameters of `params`
 * `MenuId` The ID of the menu that the node is present in. (Defaults to "menu_main" at the menu and "menu_pause" when in-game)
@@ -73,13 +75,13 @@ This function will add a legend to the node of name `node_name` with the paramet
 * `params :: pc` bool that determines if it should be shown when using a keyboard (Default is false)
 * `params :: visible_callback` string representation of a function which would return a bool that determines if the legend is visible
 
-## MenuHelperPlus:GetNode(menu_name, node_name)
+## MenuHelperPlus:GetNode(String menu_name, String node_name)
 
 This function will return the node in menu `menu_name` with the name `node_name`
 * `menu_name` (Defaults to "menu_main" at the menu and "menu_pause" when in-game if the passed parameter is nil)
 * `node_name` Node name (Required)
 
-## MenuHelperPlus:AddButton(params)
+## MenuHelperPlus:AddButton(Table params)
 
 This function will add a normal button to a node of your choice with the parameters `params` that you define. returns the created item
 * `params` table of parameters (Required)
@@ -98,7 +100,7 @@ This function will add a normal button to a node of your choice with the paramet
 * `params : enabled` bool to set whether the button is enabled or disabled.
 * `params : position` index that the button should be inserted at in the node.
 
-## MenuHelperPlus:AddDivider(params)
+## MenuHelperPlus:AddDivider(Table params)
 
 Will create a divider in the node of your choice with the parameters `params` that you define. returns the created item.
 * `params` table of parameters (Required)
@@ -111,7 +113,7 @@ Will create a divider in the node of your choice with the parameters `params` th
 * `params : merge_data` table of data that should be merged with the table of parameters for the divider.
 * `params : position` index that the divider should be inserted at in the node.
 
-## MenuHelperPlus:AddToggle(params)
+## MenuHelperPlus:AddToggle(Table params)
 
 Will create a toggle button in the node of your choice with the parameters `params` that you define. returns the created item.
 * `params` table of parameters (Required)
@@ -130,7 +132,7 @@ Will create a toggle button in the node of your choice with the parameters `para
 * `params : enabled` bool to set whether the toggle is enabled or disabled.
 * `params : position` index that the toggle should be inserted at in the node.
 
-## MenuHelperPlus:AddSlider(params)
+## MenuHelperPlus:AddSlider(Table params)
 
 Will create a slider in the node of your choice with the parameters `params` that you define. returns the created item.
 * `params` table of parameters (Required)
@@ -152,7 +154,7 @@ Will create a slider in the node of your choice with the parameters `params` tha
 * `params : position` index that the slider should be inserted at in the node.
 
 
-## MenuHelperPlus:AddMultipleChoice(params)
+## MenuHelperPlus:AddMultipleChoice(Table params)
 
 Will create a multi-choice item in the node of your choice with the parameters `params` that you define. returns the created item.
 * `params` table of parameters (Required)
@@ -171,7 +173,7 @@ Will create a multi-choice item in the node of your choice with the parameters `
 * `params : enabled` bool to set whether the multi-choice is enabled or disabled.
 * `params : position` index that the multi-choice should be inserted at in the node.
 
-## MenuHelperPlus:AddKeybinding(params)
+## MenuHelperPlus:AddKeybinding(Table params)
 
 Will create a keybinding button in the node of your choice with the parameters `params` that you define. returns the created item.
 * `params` table of parameters (Required)
@@ -194,12 +196,18 @@ Will create a keybinding button in the node of your choice with the parameters `
 
 returns the table of menus that have been created through MenuHelperPlus.
 
-# Hooks
-
-## BeardLibCreateCustomMenus
-
-This hook should be used to create all your Menus
-
-## BeardLibCreateCustomNodesAndButtons
-
-This hook should be used to create your nodes and buttons.
+## MenuHelperPlus:AddColorButton(Table params)
+Will create a color button in the node of your choice with the parameters `params` that you define. returns the created item. The item is used to choose colors using a user friendly dialog.
+* `params` table of parameters (Required)
+* `params : id` unique name of the keybinding (Required)
+* `params : node` the node that the keybinding should be added to.
+* `params : menu` menu that the node is present in (Not needed if `node` is passed) (Defaults to "menu_main" at the menu and "menu_pause" when in-game)
+* `params : node_name` name of the node that the keybinding should be created on (Only required if `node` isn't passed)
+* `params : value` the Color value of the item (Defaults to Color.white)
+* `params : desc` string description of the keybinding. Can be localization ID.
+* `params : callback` string representation of the function that will be called on keybinding press. Should be a function that is present in the node's callback handler.
+* `params : disabled_colour` `Color` that should be used when the keybinding is disabled (Default = Color(0.25, 1, 1, 1))
+* `params : localized` bool to determine if the title of the keybinding should be localized.
+* `params : localized_help` bool to determine if the description of the keybinding should be localized.
+* `params : merge_data` table of data that should be merged with the table of parameters for the keybinding.
+* `params : position` index that the keybinding should be inserted at in the node.
