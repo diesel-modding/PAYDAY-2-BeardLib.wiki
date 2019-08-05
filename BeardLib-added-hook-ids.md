@@ -1,3 +1,5 @@
+Updated for version 3.38.
+
 # Hooks IDs
 Essentially these are hooks added by [Hooks:Register](https://payday-2-blt-docs.readthedocs.io/en/latest/lua/hooks/#hooksregisterhook-hook_id) which can be used [Hooks:Add](https://payday-2-blt-docs.readthedocs.io/en/latest/lua/hooks/#hooksaddhook-hook_id-id-func).
 
