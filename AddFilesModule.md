@@ -1,5 +1,5 @@
 # Module Definition
-Updated for version 3.37.
+Updated for version 3.38.
 
 The module inherits [BasicModuleBase](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/BasicModuleBase). 
 All parameters and functions of this class are inherited by the module.
