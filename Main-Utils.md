@@ -6,7 +6,7 @@ Utilities are useful functions for bunch of purposes.
 * [Hooks](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/Hook)
 * [Math](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/math)
 * [Path](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/Path)
-* [BeardLib.Utils.Input](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/BeardLib.Utils.Input)
+* [Input](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/BeardLib.Utils.Input)
 * [XML](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/BeardLib.Utils.XML)
 * [String](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/String)
 # Worked on:
