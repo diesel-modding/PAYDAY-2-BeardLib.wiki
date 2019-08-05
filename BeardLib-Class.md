@@ -4,7 +4,7 @@ Contains a few useful functions.
 
 ## Functions
 
-## Usable functions
+### Usable functions
 |Function|Description|
 |--|--|
 |AddUpdater(String id, Function clbk, Boolean paused)|Adds an updater which is called after the update function is called. `id` being the ID of your updater, `clbk` is the function/callback, and `paused` determines if the updater should run when paused|
@@ -20,7 +20,7 @@ Contains a few useful functions.
 |GetReaFilePath(...)|See [ModCore:GetReaFilePath](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/ModCore#get-functions)
 |RegisterHook(...)|See [ModCore:RegisterHook](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/ModCore#functions) 
 
-## Core functions
+### Core functions
 These functions are automatically called by BeardLib. Therefore, there's no point in calling them.
 
 |Function|Description|
