@@ -3,7 +3,6 @@ Updated for version 3.38.
  
 ## Functions
 
-## Usable functions
 |Function|Description|
 |--|--|
 |AddFile(String/Idstring ext, String/Idstring path, String file)|Adds a file to the game. Works in Linux. (Thanks Znix!) `ext` is the extension inside the game (See type [here](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/AddFilesModule#does-not-need-loadtrue)) `path` is the path **inside** the game and `file` is the path to the file including extension. <br>You should use this function if you are planning on adding files through lua as BeardLib also adds its to a list so some functions like `PackageManager:has` will return true.
