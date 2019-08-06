@@ -48,7 +48,7 @@ There are two ways of modding scriptdata:
 |merge_mode|String|How should the scriptdata mode be applied, the modes are:
 * `replace` Replaces the scriptdata entirely, default.
 * `merge` Merges with the scriptdata.
-* `script_merge` A dynamic merge with the script, allows you to remove specific parts of the scriptdata, merge with specific parts or replace specifc parts. You should read about script merge if you want to know how to use it: https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/Main-Utils#tablescript_mergebase_tbl-new_tbl You can see removal of a part in the example below|
+* `script_merge` A dynamic merge with the script, allows you to remove specific parts of the scriptdata, merge with specific parts or replace specifc parts. Read about script_merge [here](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/table#other) and see examples [here](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/table#script_merge-examples). You can see removal of a part in the example below|
     
 ## Examples
 
