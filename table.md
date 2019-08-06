@@ -1,5 +1,4 @@
 Updated for version 3.38
-This page is missing information about table.search, table.script_merge, and table.custom_insert.
 
 #  table
 Bunch of functions useful when dealing with tables.
