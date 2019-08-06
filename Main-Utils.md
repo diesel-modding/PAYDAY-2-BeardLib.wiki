@@ -11,8 +11,6 @@ Utilities are useful functions for bunch of purposes.
 * [String](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/String)
 * [TweakDataHelper](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/TweakDataHelper)
 * [MenuHelperPlus](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuHelperPlus)
-
-# Worked on:
 * [table](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/table)
 
 # BeardLib.Utils class
