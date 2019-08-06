@@ -45,10 +45,7 @@ There are two ways of modding scriptdata:
 |Parameter|Type|Description|
 |--|--|--|
 |use_clbk|String|Path/name to callback that would be called before scriptdata mod gets applied, if the callback returns true, the scriptdata mod will be applied. Can be "self.UseFunc" or "ClassClbk(class, 'UseFunc')"|
-|merge_mode|String|How should the scriptdata mode be applied, the modes are:
-* `replace` Replaces the scriptdata entirely, default.
-* `merge` Merges with the scriptdata.
-* `script_merge` A dynamic merge with the script, allows you to remove specific parts of the scriptdata, merge with specific parts or replace specifc parts. Read about script_merge [here](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/table#other) and see examples [here](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/table#script_merge-examples). You can see removal of a part in the example below|
+|merge_mode|String|How should the scriptdata mode be applied, the modes are:<ul><li>`replace` Replaces the scriptdata entirely, default.<li>`merge` Merges with the scriptdata.<li>`script_merge` A dynamic merge with the script, allows you to remove specific parts of the scriptdata, merge with specific parts or replace specifc parts. Read about script_merge [here](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/table#other) and see examples [here](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/table#script_merge-examples). You can see removal of a part in the example below|
     
 ## Examples
 
