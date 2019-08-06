@@ -3,7 +3,7 @@ Utilities are useful functions for bunch of purposes.
 
 # Utilities classes:
 * [FileIO](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/FileIO)
-* [Hooks](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/Hook)
+* [Hooks](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/Hooks)
 * [Math](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/math)
 * [Path](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/Path)
 * [Input](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/BeardLib.Utils.Input)
