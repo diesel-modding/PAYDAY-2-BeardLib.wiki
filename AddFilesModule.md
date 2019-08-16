@@ -108,7 +108,7 @@ df stands for diffuse and nm stands for normal.
 
 #### Current shortcuts:
 
-|Parameter|Description|
+|Meta|Description|
 |--|--|
 |unit_obj|Adds unit, model, and object (object and model **always** have the same path)|
 |unit_tex|Adds unit, model, object, material_config, and textures|
