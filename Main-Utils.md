@@ -31,7 +31,7 @@ The main utilities class
 |FindMod(String name)|ModCore|Searches a mod (All mods including these not in frameworks) with the name `name` and returns its ModCore class if it finds it; returns null if not found. If you know which framework the mod resides in, please use the [framework](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/Frameworks) functions|
 |ModExists(String name)|Boolean|Returns a boolean determining if the mod exists in the game|
 |ModLoaded(String name)|Boolean|Returns a boolean determining if the mod exists and is loaded (not disabled)|
-
+|FindModWithPath(String path)|ModCore|Returns a mod in `path`|
 
 ### Other
 |Function|Description
