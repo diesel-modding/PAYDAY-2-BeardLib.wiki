@@ -1,4 +1,5 @@
 * [Home](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/Home)
+* [BeardLib Class](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/BeardLib-Class)
 * [What is BeardLib?](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/What-is-BeardLib)
 * [Utils](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/Main-Utils)
 * [Frameworks](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/Frameworks)
@@ -6,3 +7,5 @@
 * [MenuHelperPlus](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/MenuHelperPlus/)
 * [Adding Files!](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/Adding-Files)
 * [MenuUI](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/MenuUI/)
+* [FileManager](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/FileManager)
+* [CustomPackageManager](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/CustomPackageManager)
