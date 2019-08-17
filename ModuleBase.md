@@ -33,7 +33,9 @@ _loose|Boolean|Decides if the module can be used a few times in the same mod. Tr
 |init(ModCore mod, Table config)|Initializes the module <br>`core_mod` The mod table. <br> `config` A table which contains the module configuration
 |Load()|Loads the module. This is called after the mod has been initialized and is ready to load the modules' code. **Note**: Not all modules use this function to load.
 |PostInit|A function called after all modules of the mod were loaded. This is useful when you need a little late point to load the module|
-|log(String str, ...)|A log function. Acts like string.format in terms of parameters|
+|Log(String str, ...)|A log function. The parameters act like string.format|
+Err(String str, ...)|Logs an error message to the console ([ERROR] + message). The parameters are like in string.format. The errors get logged and shown in errors dialog if developer mode is active|
+Warn(String str, ...)|Logs a warning message to the console ([WARN] + message). The parameters are like in string.format|
 |GetPath(String directory, String prev_dir)|A simple function used by some modules to join paths. if prev_dir is null it will use ModPath instead.
 
 # ItemModuleBase
