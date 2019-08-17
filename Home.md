@@ -14,6 +14,8 @@ Welcome to the PAYDAY-2 BeardLib wiki!
 * [MenuHelperPlus](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/MenuHelperPlus/)
 * [MapFramework](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/MapFramework)
 * [MenuUI](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/MenuUI)
+* [FileManager](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/FileManager)
+* [CustomPackageManager](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/CustomPackageManager)
 
 # Miscellaneous
 * [Main Utils](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/Main-Utils)
