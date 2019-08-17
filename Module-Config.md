@@ -19,6 +19,7 @@ Most modules will use [ModuleBase](https://github.com/GreatBigBushyBeard/PAYDAY-
 If you would like to see a full example see: [mod template](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/tree/master/mods/BeardLib/Examples/Mod%20template)
 
 ## Available Modules
+* [AddFilesModule](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/AddFilesModule)
 * [ClassesModule](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/ClassesModule)
 * [ContactModule](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/ContactModule)
 * [HooksModule](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/HooksModule)
@@ -42,14 +43,11 @@ If you would like to see a full example see: [mod template](https://github.com/G
 * [MaskPatternModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MaskPatternModule)
 * [ModulesModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/ModulesModule)
 * [TweakModifyModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/TweakModifyModule)
+* [MeleeModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MeleeModule)
+* [OptionModule](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/OptionModule)
 
 WIP Pages:
-* [NarrativeModule](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/NarrativeModule)
-* [LevelModule](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/LevelModule)
-* [OptionModule](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/OptionModule)
-* [AddFilesModule](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/AddFilesModule)
-* [InstanceModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/InstanceModule)
-* [MeleeModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MeleeModule)
+
 * [WeaponModModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/WeaponModModule)
 * [WeaponModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/WeaponModule)
 
