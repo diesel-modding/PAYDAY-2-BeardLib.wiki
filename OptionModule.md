@@ -140,3 +140,12 @@ The `option_group` is used for grouping of similar options, this will create a s
 See: [Mod Template](https://github.com/Luffyyy/BeardLib-Templates/blob/master/BLT%20Mod%20template/main.xml)
 
 # Functions
+|Function|Description|
+|--|--|
+|SetValue(String name, Any value)|Sets value of option `name` (can be a path to it example ui/hud/color1) to `value`|
+|GetValue(String name)|Returns the value of the option `name`
+|GetOption(String name)|Return the option `name`. The table pretty much has the same data as defined in the XML but also has "value"|
+|ResetToDefaultValues(String path, Boolean shallow, Boolean no)|Resets the options. `path` is the path to the option group that should be reset (leave as an empty string to reset all), `shallow` determines if the reset should only happen in the current table and not in the sub options too, `no_save` determines if after resetting the options the function shouldn't save the changes|
+|Save()|Saves the options|
+
+There are more functions but as they are mostly used in the class itself they are not defined here.
