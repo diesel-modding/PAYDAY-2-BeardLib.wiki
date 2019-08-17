@@ -28,6 +28,7 @@ InitModules()|Initializes all the modules that have been defined by the mod. Cal
 |AddModule(Table module_tbl)|Initializes a module and adds it to self._modules. This was separated from `InitModules()` so we could make the XMLModule work. Potentially this can be used to load any module in runtime|
 |Log(String str, ...)|A log function. The parameters act like string.format|
 Err(String str, ...)|Logs an error message to the console ([ERROR] + message). The parameters are like in string.format. The errors get logged and shown in errors dialog if developer mode is active|
+|LogErr(...)|Same as `Err` but never adds the error to the errors dialog|
 Warn(String str, ...)|Logs a warning message to the console ([WARN] + message). The parameters are like in string.format|
 |RegisterHook(String source_file, String file, Boolean pre)|Registers a script hook. <ul><li>`source_file` The file you wish to hook to.<li>`file` the file that should hook to it.<li>`pre` is the hook a pre hook?</ul>|
 |ForceDisable()|Disables the mod. Make sure to call this before the mod gets fully initialized. **This only disables the mod for the current lua state**|
