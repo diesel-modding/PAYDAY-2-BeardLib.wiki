@@ -36,6 +36,7 @@ _loose|Boolean|Decides if the module can be used a few times in the same mod. Tr
 |Log(String str, ...)|A log function. The parameters act like string.format|
 Err(String str, ...)|Logs an error message to the console ([ERROR] + message). The parameters are like in string.format. The errors get logged and shown in errors dialog if developer mode is active|
 Warn(String str, ...)|Logs a warning message to the console ([WARN] + message). The parameters are like in string.format|
+|LogErr(...)|Same as `Err` but never adds the error to the errors dialog|
 |GetPath(String directory, String prev_dir)|A simple function used by some modules to join paths. if prev_dir is null it will use ModPath instead.
 
 # ItemModuleBase
