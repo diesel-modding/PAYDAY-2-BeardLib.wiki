@@ -21,8 +21,8 @@ The name of the module you use as the meta of the module definition is 'Melee' o
 |id|String|The ID of the melee weapon|
 |based_on|String|An ID of an existing melee you want to base your melee on. Defaults to `kebar`. Full list here https://modworkshop.net/wiki.php?action=view&id=7#Melee
 |global_value|String|For packs of mods, a global id assigned to all. A nice way to label your mods. You'll still have to create the global value through [GlobalValueModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/GlobalValueModule)
-|third_unit|String|Optional path to the first person unit. Defaults to units/mods/weapons/wpn_mel_`id`/wpn_mel_`id` You still need to add it through [AddFiles](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/AddFiles) and all its dependencies such as object and material config.|
-|unit|String|Optional path to the third person unit Defaults to units/mods/weapons/wpn_mel_`id`/wpn_third_mel_`id`|
+|third_unit|String|Optional path to the first person unit. Defaults to units/mods/weapons/wpn_mel_`id`/wpn_third_mel_`id` You still need to add it through [AddFiles](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/AddFiles) and all its dependencies such as object and material config.|
+|unit|String|Optional path to the third person unit Defaults to units/mods/weapons/wpn_mel_`id`/wpn_mel_`id`|
 |name_id|String|Localization ID for the title (Defaults to bm_melee_ + `id`)
 |unlock_level|Integer|Have a level in which the melee will become available (1 to 100)|
 
