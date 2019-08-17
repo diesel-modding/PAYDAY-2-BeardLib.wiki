@@ -13,9 +13,9 @@ Contains a few useful functions.
 |RegisterModule(String key, Table module)|Registers a module with `key` which is the type_name of the module and `module` is the class/table of it. Unlike frameworks you must define this one if you create a module not using [MoudlesModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/ModulesModule).
 |DevLog(String str, ...)|A log function only called when in developer mode of BeardLib (see BeardLib's menu's options)|
 |ModError(ModCore mod, String str, ...)|Adds an error that should show up to the user in a dialog box. The errors are supposed to come from BeardLib mods' ModCore. `mod` is the ModCore of the mod, `str` is the string you want to log followed by `...` which is used for formatting|
-|Log(String str, ...)|Logs a message to the console. The parameters are like in string.format|
-|Err(String str, ...)|Logs an error message to the console ([ERROR] + message). The parameters are like in string.format|
-|Warn(String str, ...)|Logs a warning message to the console ([WARN] + message). The parameters are like in string.format|
+|Log(String str, ...)|A log function. The parameters act like string.format|
+Err(String str, ...)|Logs an error message to the console ([ERROR] + message). The parameters are like in string.format. The errors get logged and shown in errors dialog if developer mode is active|
+Warn(String str, ...)|Logs a warning message to the console ([WARN] + message). The parameters are like in string.format|
 |GetPath()|Returns the path of BeardLib. Should always be "mods/BeardLib"|
 |GetReaFilePath(...)|See [ModCore:GetReaFilePath](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/ModCore#get-functions)
 |RegisterHook(...)|See [ModCore:RegisterHook](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/ModCore#functions) 
