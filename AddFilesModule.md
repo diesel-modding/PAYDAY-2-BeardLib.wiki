@@ -34,7 +34,7 @@ The name of the module you use as the meta of the module definition is 'AddFiles
 |unload|Boolean|Determines if the file should be unloaded when the AddFilesModule is unloaded. [DEFAULT: true]|
 |reload|Boolean|Determines if the file should be called with PackageManager:reload after it has been added|
 |full_path|String|Allows you to define a full path instead of automatic path that is constructed from the `directory` value|
-|custom_cp|Boolean|Determines if addfiles shouldn't check if there's a cooked physics in the database for the unit you're loading and add one from BeardLib itself. Used only by units|
+|auto_cp|Boolean|Determines if an automatic cooked physics should be loaded. This means a cooked physics from BeardLib there isn't a need to create a file for it. This is highly recommended when your cooked physics is 0 bytes|
 
 ## `<add ...>`
 *Allows you to categorize your added files. Useful when you add a few units and want to keep track of the dependencies of the unit. Used in custom levels' add.xml.*
@@ -102,9 +102,12 @@ Shortcuts are mainly for units and are used to add units using special metas tha
 
 Units here don't need `force` to be turned on.
 
-All paths are supposed to be the same (except of course the extension). But, textures are path + _df and path + _nm.
-
-df stands for diffuse and nm stands for normal.
+#### Things to know:
+* Most paths are supposed to be the same (except of course the extension). But, things like textures are path + _df and path + _nm.
+* df stands for diffuse and nm stands for normal.
+* cc is the texture used for skins.
+* thq stands for (presumably) third-person high quality and are essentially the high quality third models. Mostly the templates already have the things in the material config setup so you don't have to touch it. That also has a cc variant (Weird I know).
+* `auto_cp` option above is actually turned on here by default. This means you don't have to include cooked_physics. If your unit does use cooked physics (meaning the cooked phyiscs file isn't 0kb) you should set this value to false.
 
 #### Current shortcuts:
 
@@ -119,10 +122,10 @@ df stands for diffuse and nm stands for normal.
 |unit_thq|Adds unit, model, object, material_config, textures, and _thq material_config (path + _thq)|
 |unit_mat_thq|Adds unit, model, object, material_config, and _thq material_config|
 |unit_npc|Adds unit, model, object, and npc unit (path + _npc)|
-|unit_cc|Adds unit, model, object, material_config, textures, _thq material_config, _cc material_config, and cc textures|
-|unit_mat_cc|Adds unit, model, object, material_config, _thq material_config, _cc material_config|
+|unit_cc|Adds unit, model, object, material_config, textures, _thq material_config, _cc material_config, _cc_thq material_config and _df_cc texture|
+|unit_mat_cc|Adds unit, model, object, material_config, _thq material_config, _cc material_config, and _cc_thq material config|
 |df_nm|Adds textures (path + _df and path + _nm)|
-|df_nm_cc|Adds textures and cc texture (path + _cc)|
+|df_nm_cc|Adds textures and cc texture (path + _df_cc)|
 |df_nm_cc_gsma|Adds textures, cc texture, and gsma texture (path + _gsma)|
 |df_nm_gsma|Adds textures, textures, and gsma texture|
 
@@ -134,7 +137,7 @@ Remember that these replace the meta name. So you'll write it like
 This will add a unit, model, and an object that are all located in `path` (path is a file path)
 If we were to use unit_tex it would add material_config too and textures which would be in path + _df, path + _nm
 
-The parameters these nodes accept are: `path`, `full_path`, `file_path`, and `custom_cp` (custom_cp only working in unit_x of course)
+The parameters these nodes accept are: `path`, `full_path`, `file_path`, and `auto_cp` (custom_cp only working in unit_x of course).
 
 Possibly in the future this list may expand. It's also possible that a feature will be added to add shortcuts.
 
@@ -144,3 +147,6 @@ Possibly in the future this list may expand. It's also possible that a feature w
 |--|--|
 |Load()|This is called normally by the module's init function, this is what adds all the files to the game that have been defined in the module definition|
 |Unload()|This will remove all the added files from the game's database. This is only called by default if the AddFilesModule has been added through the [LevelModule](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/LevelModule)|
+|LoadPackageConfig(...)|Same as in [CustomPackageManager](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/CustomPackageManager). Called in :Load()|
+|UnloadPackageConfig(...)|Same as in [CustomPackageManager](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/CustomPackageManager). Called in :Unload()|
+|AddFileWithCheck(...)|Same as in [CustomPackageManager](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/CustomPackageManager)|
