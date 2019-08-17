@@ -16,6 +16,7 @@ Contains a few useful functions.
 |Log(String str, ...)|A log function. The parameters act like string.format|
 Err(String str, ...)|Logs an error message to the console ([ERROR] + message). The parameters are like in string.format. The errors get logged and shown in errors dialog if developer mode is active|
 Warn(String str, ...)|Logs a warning message to the console ([WARN] + message). The parameters are like in string.format|
+|LogErr(...)|Same as `Err` but never adds the error to the errors dialog|
 |GetPath()|Returns the path of BeardLib. Should always be "mods/BeardLib"|
 |GetReaFilePath(...)|See [ModCore:GetReaFilePath](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/ModCore#get-functions)
 |RegisterHook(...)|See [ModCore:RegisterHook](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/ModCore#functions) 
