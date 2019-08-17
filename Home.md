@@ -9,6 +9,7 @@ Welcome to the PAYDAY-2 BeardLib wiki!
 [BeardLib Summary & FAQ](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/What-is-BeardLib)
 
 # Lua Classes
+* [BeardLib Class](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/BeardLib-Class)
 * [ModCore](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/ModCore)
 * [ModuleBase](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/ModuleBase)
 * [MenuHelperPlus](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/MenuHelperPlus/)
