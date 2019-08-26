@@ -1,14 +1,12 @@
-# ScripData
-
 ScriptData is essentially the XML format of payday 2. We have 3 types of them:
 
-## Custom XML
+# Custom XML
 The most common type of XML used in BeardLib. It's more friendly than the others when writing.
 Since it's mostly used, I will get into some things you should know when dealing with them. This should help you understand more or so what to write for modules too!
 
 ## Things to know
 
-#### What's a meta
+### What's a meta
 A meta or metatable is essentially the text that appears here: 
 ```xml
 <TEXT>
@@ -18,10 +16,10 @@ Not to be confused with values, they look like this:
 <TEXT my_value="Something">
 ```
 
-#### What is a table?
+### What is a table?
 A table is a lua table. It's essentially a place for data to be in. The game reads it and uses it to do many things.
 
-#### What's a node/The difference between a node and a table
+### What's a node/The difference between a node and a table
 A node is an XML thing only and both tables and values can nodes. A node is anything that is surrounded with <>. So same as <table> is a node <value_node> which is a value is a node.
 
 ### What are the cons of using Custom XML?
@@ -42,7 +40,7 @@ Now converting it to a lua table:
 ```
 See this? It created 2 tables. Both are the same table, but we now have a key and a number index when we probably just wanted MyData to be only a key.
 
-#### So how do we solve this?
+### So how do we solve this?
 Using [BeardLib.Utils.XML:Clean(...)](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/BeardLib.Utils.XML#other)! As the function's description says, it removes keys when they are not needed and indices when they are not needed. In this instance, it would remove the index since we don't have 2 nodes with the same meta name. 
 So if we convert it again (conversion function has a clean parameter which calls this function):
 ```lua
@@ -65,15 +63,18 @@ After cleanup, it will look like this:
 }
 ```
 You can use the shallow parameter to limit the cleanup only to the table that was provided and not sub tables.
-## Generic XML
+# Generic XML
 At first it may seem like "generic" type of XML. But no, this is a special type where every meta of a node is called "entry" and you define the meta (metatable value) alone. There's also data for indices and keys separately. Overall, this is better for more sensitive data (like mission files). See the cons of custom xml to understand. As this format doesn't have them.
 However, unlike Custom XML or XML itself even, this format is not meant for writing and only for quick data editing. Mostly because you need to change indices and such which can a lot of work.
 
-## Binary
+# Binary
 Essentially compiled data that once read in the game's code can be converted into a simple Lua table.
 
-## Actual XML
-Files like .unit, .object are your traditional XML files with pretty much no difference. You can know one is such when: the type of file is not compiled in the game files or you see something like this in the head of the file: 
+# Actual XML
+**Not actually ScriptData**
+
+You can see this format in files like .unit, .object. Pretty much traditional XML.
+You can know one is such when: the type of file is not compiled in the game files or you see something like this in the head of the file: 
 ```xml
 <?xml version="1.0"?>
 ```
