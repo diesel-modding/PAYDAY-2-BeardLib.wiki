@@ -9,15 +9,32 @@ Since it's mostly used, I will get into some things you should know when dealing
 ### What's a meta
 A meta or metatable is essentially the text that appears here: 
 ```xml
-<TEXT>
+<TEXT/>
 ```
+In lua it sometimes will be our key.
+
 Not to be confused with values, they look like this: 
 ```xml
-<TEXT my_value="Something">
+<TEXT my_value="Something"/>
 ```
 
 ### What is a table?
 A table is a lua table. It's essentially a place for data to be in. The game reads it and uses it to do many things.
+
+### How to write tables
+We either write it using just <table></table> or <table/> which is a table without a metatable defined. In code this will always be just an indexed table. Or we write for example <weapons></weapons> or <weapons/> which in code can be MyXMLData.weapons.
+
+### How to write values
+Normally to write values in keys we just write it on the head of the node like this: 
+```xml
+<table my_value="Something"/>
+```
+But what if we want a value that is on an index? We use value_node:
+```xml
+<table>
+    <value_node value="Something"/>
+</table>
+```
 
 ### What's a node/The difference between a node and a table
 A node is an XML thing only and both tables and values can nodes. A node is anything that is surrounded with <>. So same as <table> is a node <value_node> which is a value is a node.
