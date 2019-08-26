@@ -25,7 +25,12 @@ The name of the module you use as the meta of the module definition is 'Melee' o
 |unit|String|Optional path to the third person unit Defaults to units/mods/weapons/wpn_mel_`id`/wpn_mel_`id`|
 |name_id|String|Localization ID for the title (Defaults to bm_melee_ + `id`)
 |unlock_level|Integer|Have a level in which the melee will become available (1 to 100)|
-
+|type|String|Optional type of the melee. Defaults to based on melee's one|
+|stats|Table|Optional table that holds stats of the melee weapon.<ul><li>`min_damage` Minimum damage of the melee. The in-game damage is the value * 10. So 30 damage is 3. This damage logic applies to many damage values in the game<li>`max_damage`Maximum damage of the melee<li>`min_damage_effect`<li>`max_damage_effect`<li>`charge_time` Seconds to charge the melee fully.<li>`range` Range of the melee weapon<li>`concealment` Concealment of the melee.|
+|sounds|Table|Optional table of sounds. There are 5 keys and each has a value for the sound.<ul><li>`equip` sound when equipping the melee (switching to it).<li>`hit_air`Sound when hitting nothing.<li>`hit_gen`Generic hit sound<li>`hit_body`Hit sound for bodies<li>`charge` charging sound.</ul>
+|align_objects|Table|Optional table that is used to align the melee in specific hands or in both. Most melee weapons place it on "a_weapon_right". To place it on both you need both sides. "a_weapon_left" and "a_weapon_right". This is mostly not important if you based on already does that for you.
+|anim_global_param|String|Optional animation group for the melee|
+|melee_repeat_expire_t|Number|Number of seconds to retract the melee back when swinging/hitting with it|
 ### `<vr locked><offsets>...</offsets></vr>`
 *Optional settings for VR*
 
