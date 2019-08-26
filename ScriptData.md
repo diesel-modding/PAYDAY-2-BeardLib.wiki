@@ -1,4 +1,4 @@
-ScriptData is essentially the ways diesel uses to store data. We have 3 types of them (+ 1 which is not actually ScriptData):
+ScriptData is essentially the way diesel uses to store data. We have 3 types of them (+ 1 which is not actually ScriptData):
 
 # Custom XML
 The most common type of XML used in BeardLib. It's more friendly than the others when writing.
