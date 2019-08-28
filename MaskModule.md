@@ -45,4 +45,4 @@ This example is what you would put inside your main node within your [mod config
 This will add the mask `my_cool_mask`. You will still need to localize the title and description of the mask. In this case `bm_msk_my_cool_mask` and `bm_msk_my_cool_mask_desc` will need to be localized using [LocalizationModule](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/LocalizationModule). And add unit, object, material_config, textures and icon through [AddFiles](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/AddFiles)
 
 ### Template
-Download template here: https://github.com/Luffyyy/BeardLib-Templates/Mask%20template
+Download template here: https://github.com/ModWorkshop/BeardLib-Templates/Mask%20template
