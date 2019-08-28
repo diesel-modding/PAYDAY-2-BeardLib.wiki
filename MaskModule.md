@@ -39,10 +39,10 @@ The icon will be stored in guis/dlcs/mods/textures/pd2/blackmarket/icons/masks a
 This example is what you would put inside your main node within your [mod config](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/Module-Config)
 
 ```xml
-<Mask id="troll_dallas" unit="units/mods/masks/msk_troll_dallas/msk_troll_dallas" type="helmet"/>
+<Mask id="my_cool_mask" type="helmet"/>
 ```
 
-This will add the mask `troll_dallas`. You will still need to localize the title and description of the material. In this case `bm_msk_troll_dallas` and `bm_msk_troll_dallas_desc`  will need to be localized using [LocalizationModule](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/LocalizationModule). And add unit, object, material_config, textures and icon through [AddFiles](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/AddFiles)
+This will add the mask `my_cool_mask`. You will still need to localize the title and description of the mask. In this case `bm_msk_my_cool_mask` and `bm_msk_my_cool_mask_desc` will need to be localized using [LocalizationModule](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/LocalizationModule). And add unit, object, material_config, textures and icon through [AddFiles](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/AddFiles)
 
 ### Template
 Download template here: https://github.com/Luffyyy/BeardLib-Templates/Mask%20template
