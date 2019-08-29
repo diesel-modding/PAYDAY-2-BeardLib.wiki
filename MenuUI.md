@@ -1,4 +1,4 @@
-Updated for BeardLib version 3.35.
+Updated for BeardLib version 3.38.
 
 MenuUI is a built-in menu system in BeardLib that allows you to make menus that are simpler, faster and better looking than the current menu system PD2 has to offer.
 
@@ -35,6 +35,7 @@ However, be careful, as some values are handled by MenuUI and will change from w
 |name|String| The name of your MenuUI, can be used to identify it|
 |create_item|Function| The function will always get called when MenuUI finishes building, you don't have to use it if you're building your menu after managers.gui_data gets created but it's recommended to use it either way|
 |layer|Number| The layer is simply the drawing priority for the engine's GUI, if your menu is hidden by the default menus or any other menus you can increase this|
+|enabled|Boolean|Sets the menu enabled or disabled from the moment it's created|
 
 ### Colors/Customization
 | Parameter | Type | Description |
