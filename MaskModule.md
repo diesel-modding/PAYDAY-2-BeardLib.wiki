@@ -42,4 +42,4 @@ This example is what you would put inside your main node within your [mod config
 This will add the mask material `bubblewrap`. You will still need to localize the name of the material. In this case `material_bubblewrap_title` will need to be localized using [LocalizationModule](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/LocalizationModule). And add the texture which is currently `units/mods/matcaps/matcap_bubblewrap_df ` and icon through [AddFiles](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/AddFiles)
 
 ### Template
-Download template here: https://github.com/ModWorkshop/BeardLib-Templates/tree/master/Material-Template
+Download template [here](https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/ModWorkshop/BeardLib-Templates/tree/master/Mask-Template)
