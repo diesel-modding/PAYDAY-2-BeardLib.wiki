@@ -37,4 +37,4 @@ This example is what you would put inside your main node within your [mod config
 This will add the mask pattern `spade`. You will still need to localize the name of the pattern. In this case `pattern_spade_title` will need to be localized using [LocalizationModule](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/LocalizationModule). And add the texture which in this is in "units/mods/masks/shared_textures/pattern_spade" through [AddFiles](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/AddFiles)
 
 ### Template
-Download template here: https://github.com/Luffyyy/BeardLib-Templates/Patterns-Template
+Download template here: https://github.com/ModWorkshop/BeardLib-Templates/tree/master/Pattern-Template
