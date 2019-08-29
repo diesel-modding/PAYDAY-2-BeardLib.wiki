@@ -32,7 +32,7 @@ The main utilities class
 |ModExists(String name)|Boolean|Returns a boolean determining if the mod exists in the game|
 |ModLoaded(String name)|Boolean|Returns a boolean determining if the mod exists and is loaded (not disabled)|
 |FindModWithPath(String path)|ModCore|Returns a mod in `path`|
-
+|FindModWithMatchingPath(String path)|ModCore|Returns a mod with a path that matches `path`. For example the mod path is "mods/BeardLib". We pass the argument "mods/BeardLib/Hooks" to it and the function will return BeardLib because `path` matches with BeardLib's path. This is used to find mods even if the path is a folder inside of the mod|
 ### Other
 |Function|Description
 |--|--|
