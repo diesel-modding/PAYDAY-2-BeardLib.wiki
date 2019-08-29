@@ -26,7 +26,8 @@ Remember that this class is called using a colon not a period.
 |*CanWriteTo(String path)|Boolean|Returns true if path is writable. At the moment, returns true in Linux regardless|
 |GetFiles(String path)|Table|Returns a table of files in `path`|
 |GetFolders(String path)|Table|Returns a table of folders in `path`|
-
+|FileExists(String file)|Boolean|Returns true if a file in path `file` exists|
+|DirectoryExists(String folder)|Boolean|Return true if a folder in path `folder` exists|
 
 ### Other
 |Function|Description
