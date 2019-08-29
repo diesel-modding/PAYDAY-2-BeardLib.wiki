@@ -87,7 +87,7 @@ If you are using this module in a BLT mod.
 
 **Example of using `<add>`**
 ```xml
-<AddFiles directory="mod_assets">
+<AddFiles directory="assets">
     <texture path="guis/textures/my_texture"/>
     <add>
         <movie path="path/to/movie"/>
