@@ -3,6 +3,7 @@ Updated for version 3.38.
 Contains a few useful functions.
 
 ## Functions
+The BeardLib class inherits most of the functions found in [ModCore](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/ModCore)
 
 ### Usable functions
 |Function|Description|
@@ -11,15 +12,7 @@ Contains a few useful functions.
 |RemoveUpdater(String id)|Removes updater with id `id`|
 |CallOnNextUpdate(Function func, Boolean only_unpaused, Boolean only_paused)|Adds a function to be called in the next update. After it's called once it won't be called again unless you run this again. `only_unpaused` determines if the function should only run in unpaused state and `only_paused` is the opposite of it. If both `only_paused` and `only_unpaused` are not defined the function will run in both|
 |RegisterModule(String key, Table module)|Registers a module with `key` which is the type_name of the module and `module` is the class/table of it. Unlike frameworks you must define this one if you create a module not using [MoudlesModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/ModulesModule).
-|DevLog(String str, ...)|A log function only called when in developer mode of BeardLib (see BeardLib's menu's options)|
-|ModError(ModCore mod, String str, ...)|Adds an error that should show up to the user in a dialog box. The errors are supposed to come from BeardLib mods' ModCore. `mod` is the ModCore of the mod, `str` is the string you want to log followed by `...` which is used for formatting|
-|Log(String str, ...)|A log function. The parameters act like string.format|
-Err(String str, ...)|Logs an error message to the console ([ERROR] + message). The parameters are like in string.format. The errors get logged and shown in errors dialog if developer mode is active|
-Warn(String str, ...)|Logs a warning message to the console ([WARN] + message). The parameters are like in string.format|
-|LogErr(...)|Same as `Err` but never adds the error to the errors dialog|
 |GetPath()|Returns the path of BeardLib. Should always be "mods/BeardLib"|
-|GetReaFilePath(...)|See [ModCore:GetReaFilePath](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/ModCore#get-functions)
-|RegisterHook(...)|See [ModCore:RegisterHook](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/ModCore#functions) 
 
 ### Core functions
 These functions are automatically called by BeardLib. Therefore, there's no point in calling them.
