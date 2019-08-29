@@ -76,12 +76,12 @@ You can categorize them with comments.
 This example is what you would put inside your main node within your [mod config](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/Module-Config)
 
 ```xml
-<AddFiles directory="mod_assets">
+<AddFiles directory="assets">
     <texture path="guis/textures/my_texture"/>
 </AddFiles>
 ```
 For this example you would have your custom texture like this:
-mods/MyMod/mod_assets/guis/textures/my_texture.texture
+mods/MyMod/assets/guis/textures/my_texture.texture
 
 If you are using this module in a BLT mod.
 
