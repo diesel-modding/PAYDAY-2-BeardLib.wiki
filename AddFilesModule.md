@@ -19,22 +19,22 @@ The name of the module you use as the meta of the module definition is 'AddFiles
 |Parameter|Type|Description|
 |--|--|--|
 |directory|String|directory/path relative to the mods directory which contains all files to be added|
-|use_clbk|String|Pointer to a function which may return a value that determines if the AddFiles should be loaded|
+|use_clbk|String|Pointer to a function which should return a value that determines if the added files should be added. Example: "self:UseClbk"|
 |unload_on_restart|Boolean|Determines whether to unload files when the game is restarted|
-|force|Boolean|Forces all files to be added regardless if they are inside the database already (skips the check entirely)|
 
 ### `<extension path force load reload unload .../>`
 |Parameter|Type|Description|
 |--|--|--|
 |extension|String|The extension/type of the file you are adding|
-|path|String|Path of the file you wish to add (WITHOUT EXTENSION), relative to your mod's directory and the directory you may or may not have specified in the main node.[REQUIRED]|
-|force|Boolean|Determines if the file should be forced to be added even if a file with the extension and path is already in the database. This should be used if you wish to overwrite an existing file|
+|path|String|Path of the file you wish to add (**without the extension**), relative to your mod's directory and the directory you may or may not have specified in the main node.[REQUIRED]|
+|force|Boolean|Determines if the file should be forced to be added even if a file with the extension and path is already in the database. Defaults to true and __can be inherited from the parent node__|
 |force_if_not_loaded|Boolean|Sort of like `force` but checks if the file is not loaded in the **memory**|
-|load|Boolean|Determines if the file should be loaded through dyn_resource as soon as it is available|
-|unload|Boolean|Determines if the file should be unloaded when the AddFilesModule is unloaded. [DEFAULT: true]|
-|reload|Boolean|Determines if the file should be called with PackageManager:reload after it has been added|
+|load|Boolean|Determines if the file should be loaded through dyn_resource as soon as it is available. Defaults to false. __Can be inherited from the parent node__ Scroll down to know more about load|
+|unload|Boolean|Determines if the file should be unloaded when the AddFilesModule is unloaded. Defaults to true. __Can be inherited from the parent node__||
+|reload|Boolean|Determines if the file should be called with PackageManager:reload after it has been added. Defaults to false. __Can be inherited from the parent node__|
 |full_path|String|Allows you to define a full path instead of automatic path that is constructed from the `directory` value|
-|auto_cp|Boolean|Determines if an automatic cooked physics should be loaded. This means a cooked physics from BeardLib there isn't a need to create a file for it. This is highly recommended when your cooked physics is 0 bytes|
+|auto_cp|Boolean|Determines if an automatic cooked physics should be loaded. This means a cooked physics from BeardLib there isn't a need to create a file for it. This is highly recommended when your cooked physics is 0 bytes. Some units don't require a cooked_physics file. __Can be inherited from the parent node__|
+|use_clbk|String|Pointer to a function which should return a value that determines if the file should be added. Example: "self:UseClbk"|
 
 ## `<add ...>`
 *Allows you to categorize your added files. Useful when you add a few units and want to keep track of the dependencies of the unit. Used in custom levels' add.xml.*
@@ -44,7 +44,7 @@ The name of the module you use as the meta of the module definition is 'AddFiles
 **Note:** custom levels' add.xml use `path` and `type` parameter in their `<add>`. This is only used by the editor.
 You can categorize them with comments.
 
-## Types
+## Types/Load
 *Any file that exists in the game can be added through AddFiles. It doesn't mean all will load but most do.*
 ### Does not need `load=true`:
 *The files either don't need load at all (like textures). Or, are loaded automatically by BeardLib when they are used* 
@@ -69,6 +69,7 @@ You can categorize them with comments.
 ### Untested
 * merged_font
 * strings
+* bnk
 
 ## Example
 
@@ -98,16 +99,14 @@ If you are using this module in a BLT mod.
 ## Shortcuts
 Introduced in 3.38.
 
-Shortcuts are mainly for units and are used to add units using special metas that "guess" your files based on a path you provide. There are also some for textures. This let's you reduce the amount of copypasting you have to do in AddFiles.
-
-Units here don't need `force` to be turned on.
+Shortcuts are mainly for units and are used to add units using special metas that "guess" your files based on a path you provide. There are also some for textures. This let's you reduce the amount of copy pasting you have to do in AddFiles.
 
 #### Things to know:
 * Most paths are supposed to be the same (except of course the extension). But, things like textures are path + _df and path + _nm.
 * df stands for diffuse and nm stands for normal.
 * cc is the texture used for skins.
 * thq stands for (presumably) third-person high quality and are essentially the high quality third models. Mostly the templates already have the things in the material config setup so you don't have to touch it. That also has a cc variant (Weird I know).
-* `auto_cp` option above is actually turned on here by default. This means you don't have to include cooked_physics. If your unit does use cooked physics (meaning the cooked phyiscs file isn't 0kb) you should set this value to false.
+* `auto_cp` option above is actually turned on here by default. This means you don't have to include cooked_physics. If your unit does use cooked physics (meaning the cooked physics file isn't 0kb) you should set this value to false. In some cases, the unit doesn't need a cooked physics at all so there you should turn that off too.
 
 #### Current shortcuts:
 
