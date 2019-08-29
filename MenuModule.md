@@ -71,13 +71,12 @@ This example is what you would put inside your main node within your [mod config
 <Menu>
     <menu>
         <sub_menu key="Options"/>
-        <divider name="UpdateDivider" size="20"/>
-        <item_group key="AssetUpdates"/>
+        <divider name="Divider" size="20"/>
     </menu>
 </Menu>
 ```
 
-This will produce an options menu in the Mod Options node. With the Options sub_menu. A divider and the items from the menu for the AssetUpdates.
+This will produce an options menu in the Mod Options node. With the Options sub_menu. and a divider.
 
 ## Functions
 |Function|Description|
