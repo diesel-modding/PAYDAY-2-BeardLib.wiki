@@ -110,10 +110,3 @@ At the moment, BeardLib adds updates into mods manager as single mod updates and
 |_DownloadAssets()|The default download function if the provider doesn't have `download_file_func` set|
 |ViewMod()|Opens the page of the mod in the provider's site. Don't call this if provider doesn't have `page_url` set|
 |StoreDownloadedAssets(String data, String id)|The function that recieves the downloaded file and stores it. `data` is the data string of the file, basically all of the bytes and pieces of it. `id` is the ID of the download; the function doesn't use it.
-
-*Since the addition of the BeardLib mods manager, the functions below have almost no purpose. They'll still be kept though.*
-
-|Function|Description|
-|--|--|
-|BuildMenu(node)|Used by MenuModule to build a menu for the updater. `node` is parent node for the sub_menu that allows configuration/force updating of the mod/assets|
-|InitializeNode(node)|`node` parent node for the items that allows configuration/force updating of the mod/assets.|
