@@ -3,7 +3,7 @@ Updated for version 3.38.
 Contains a few useful functions.
 
 ## Functions
-The BeardLib class inherits most of the functions found in [ModCore](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/ModCore)
+The BeardLib class inherits most of the functions found in [ModCore](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/ModCore#functions)
 
 ### Usable functions
 |Function|Description|
