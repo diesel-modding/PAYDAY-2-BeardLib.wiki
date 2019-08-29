@@ -53,3 +53,6 @@ WIP Pages:
 
 Planned:
 * PrePlanningModule
+
+## Templates
+This repo holds a few useful templates: https://github.com/ModWorkshop/BeardLib-Templates
