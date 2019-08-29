@@ -57,10 +57,10 @@ Inherits BaseFramework and does the following things:
 * Sets `_directory` to assets/mod_overrides
 
 # MapFramework
-The framework for custom maps basically your "Maps" folder.
+The framework for custom maps basically your "maps" folder.
 
 Inherits BaseFramework and does the following things:
-Sets `_directory` to "Maps"
+Sets `_directory` to "maps"
 Sets `_ignored_folders` to {"backups", "prefabs"} to ignore the default editor folders|
 
 ## Functions
