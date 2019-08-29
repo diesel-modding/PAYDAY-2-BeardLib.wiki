@@ -103,4 +103,4 @@ The icon will be stored in guis/dlcs/mods/textures/pd2/blackmarket/icons/weapons
 
 ### Template
 Since this template is more complex and requires other modules (other than the usual AddFiles, Localization) You pretty much should depend on the template.
-Download template here: https://github.com/Luffyyy/BeardLib-Templates/Weapon%20template
+Download template [here](https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/ModWorkshop/BeardLib-Templates/tree/master/Weapon-Template)
