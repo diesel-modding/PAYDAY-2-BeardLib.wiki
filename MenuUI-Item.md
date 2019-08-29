@@ -1,4 +1,4 @@
-Updated for version 3.36.
+Updated for version 3.38.
 
 Back to [MenuUI](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuUI)
 
@@ -106,6 +106,7 @@ MyRandomMenu:Text("another_div")
 |scroll_color|Color|Color of any scroll (menu's scroll, context menu scroll etc)|
 |click_btn|Idstring|Sets the mouse button that runs the callback of the item|
 |range_color|Table|A table that has tables with starting and ending point of the text they want to color and then the color that text should be. For example {0, 10, Color.blue} will color characters 0 to 10 green. You can also put the starting point and then the color which would assume you want the color to continue until the end of text like  this: {10, Color.green}|
+|alone_in_row|Boolean|Determines if the item should be alone in a row (used only with align_method set to "centered_grid" or "reversed_centered_grid")|
 
 ## Animation values
 *Hopefully expanded in the future*
