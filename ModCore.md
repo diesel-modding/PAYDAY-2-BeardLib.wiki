@@ -47,7 +47,10 @@ GetRealFilePath(String path, Table lookup_tbl)|String|Returns a version of the p
 |Config()|Table|Returns self._config, the config (ie, xml) of the mod|
 |Priority()|Number|Returns self.Priority, the priority of the mod|
 |IsBLTMod()|Boolean|Returns true if the mod is a BLT mod (that uses BeardLib)|
-
+|Modules()|Table|Returns a table with all loaded modules|
+|GetModule(String type_name)|Any module|Return the first module with the type name `type_name`. Think of the type name as the meta name you put in your main.xml like "AddFiles"|
+|GetModuleIndex(ModuleBase m)|Number|Return the index of module `m`|
+|GetModules(String type_name)|Table|Returns a table of every module with type name `type_name`. Useful when the module can be added a few times in the mod (for example, weapons, update module, any module with _loose set to true)|
 
 ## `core_class` functions
 Functions to be used by `core_class` functions.
