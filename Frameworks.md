@@ -47,6 +47,11 @@ By itself, the framework loads any main.xml it finds inside **BLT** mods.
 # AddFramework
 The framework for mod overrides mods and add.xml.
 
+## Variables
+|Parameter|Type|Description|
+|--|--|--|
+|add_configs|Table|The table that holds all add.xml configs. Each config is stored in a mod path key.
+
 Inherits BaseFramework and does the following things:
 * Allows loading a file named "add.xml" which is a quick and dirty way of loading AddFiles by modifying the `FindMods` function to pickup these files.
 * Sets `_directory` to assets/mod_overrides
