@@ -56,4 +56,5 @@ Planned:
 
 ## Templates
 This repo holds a few useful templates: https://github.com/ModWorkshop/BeardLib-Templates
+
 BLT Mod Template [here](https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/ModWorkshop/BeardLib-Templates/tree/master/BLT-Template)
