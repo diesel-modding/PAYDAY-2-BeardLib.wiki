@@ -4,8 +4,9 @@ Updated for version 3.38.
 |Parameter|Type|Description|
 |--|--|--|
 |name|String|Optional name of the mod to be used for logging. Defaults to the folder name of the mod|
+|author|String|Optional name of the author of the mod. Will show up in the mods list|
 |global_key|String|Optional global key for the mod class. If it doesn't exist already it will create the global|
-|priority|Number|A number that determines the priority of the mod. Similiarly to BLT's priority, the higher it is the earlier the mod will load|
+|priority|Number|A number that determines the priority of the mod. Similarly to BLT's priority, the higher it is the earlier the mod will load|
 |min_lib_ver|Float|Minimum version of BeardLib that the mod can load in. If your mod uses a new feature that can cause issues/crashes in older versions, use this!
 |core_class|String|Path to the core class. If no class will be returned it will use ModCore as the class. If you have set a global key you can use that global key to add functions to your ModCore class. See in functions for the currently available functions|
 |load_first|Table|A table of strings of which modules to load first|
@@ -54,12 +55,15 @@ Just create the functions in the class inside core_class.
 
 |Function|Description|
 |--|--|
-|Init()|The function where you should write the initialzaition code for your mod. This is called after the modules get post initialized|
+|Init()|The function where you should write the initiailzation code for your mod. This is called after the modules get post initialized|
 |PreInit()|A function called earlier than `Init` this is before the modules get post initialized|
-|PreInitModules()|The earliest point. Before modules are even initalized. Use this function to check for errors before the mod fully loads using `ModError`.
+|PreInitModules()|The earliest point. Before modules are even initialized. Use this function to check for errors before the mod fully loads using `ModError`.
 
 ## Additional tips for core_class
-If you need an update function you can add one using BeardLib:AddUpdater(String id, Function clbk, Boolean paused) and remove it using RemoveUpdater(String id).
+* If you need an update function you can add one using BeardLib:AddUpdater(String id, Function clbk, Boolean paused) and remove it using RemoveUpdater(String id).
+
+* Automatic icon
+You can have BeardLib automatically load the mod icon and set it for you. Just create an icon.png in the root of your mod.
 
 # Template
 Download template here: https://github.com/Luffyyy/BeardLib-Templates/BLT%20Mod%20template
