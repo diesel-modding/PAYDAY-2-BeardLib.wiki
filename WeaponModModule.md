@@ -75,4 +75,4 @@ This will add another saw blade to the saw. Based on an existing saw blade. You 
 ```
 
 ### Template
-Download template here: https://github.com/Luffyyy/BeardLib-Templates/Weapon%20Mod%20template
+Download template (sight) [here](https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/ModWorkshop/BeardLib-Templates/tree/master/Sight-Template)
