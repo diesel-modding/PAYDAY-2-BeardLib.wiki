@@ -30,7 +30,7 @@ or
 ```xml
 <table/>
 ```
-which is a table without a metatable defined. In code this will always be just an indexed table. Or we write for example 
+which is a table without a metatable defined. In code this will always be just an indexed table. Or we can write for example 
 ```xml
 <weapons></weapons>
 ``` 
