@@ -22,7 +22,15 @@ Not to be confused with values, they look like this:
 A table is a lua table. It's essentially a place for data to be in. The game reads it and uses it to do many things.
 
 ### How to write tables
-We either write it using just <table></table> or <table/> which is a table without a metatable defined. In code this will always be just an indexed table. Or we write for example <weapons></weapons> or <weapons/> which in code can be MyXMLData.weapons.
+We either write it using just 
+```xml
+<table></table>
+``` 
+or
+```xml
+<table/>
+```
+which is a table without a metatable defined. In code this will always be just an indexed table. Or we write for example <weapons></weapons> or <weapons/> which in code can be MyXMLData.weapons.
 
 ### How to write values
 Normally to write values in keys we just write it on the head of the node like this: 
