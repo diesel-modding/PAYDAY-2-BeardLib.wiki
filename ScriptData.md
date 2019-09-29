@@ -30,7 +30,15 @@ or
 ```xml
 <table/>
 ```
-which is a table without a metatable defined. In code this will always be just an indexed table. Or we write for example <weapons></weapons> or <weapons/> which in code can be MyXMLData.weapons.
+which is a table without a metatable defined. In code this will always be just an indexed table. Or we write for example 
+```xml
+<weapons></weapons>
+``` 
+or 
+```xml
+<weapons/> 
+``` 
+which in code can be MyXMLData.weapons.
 
 ### How to write values
 Normally to write values in keys we just write it on the head of the node like this: 
