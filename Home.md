@@ -23,3 +23,4 @@ Welcome to the PAYDAY-2 BeardLib wiki!
 * [Modules](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/Module-Config)
 * [Adding Files!](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/Adding-Files)
 * [Hook IDs](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/BeardLib-added-hook-ids)
+* [Scriptdata](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/ScriptData)
