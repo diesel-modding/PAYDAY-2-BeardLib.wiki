@@ -53,7 +53,7 @@ But what if we want a value that is on an index? We use value_node:
 ```
 
 ### What's a node/The difference between a node and a table
-A node is an XML thing only and both tables and values can nodes. A node is anything that is surrounded with <>. So same as <table> is a node <value_node> which is a value is a node.
+A node is an XML thing only and both tables and values can be nodes. A node is anything that is surrounded with `<>`. So same as `<table>` is a node `<value_node>` is a node of a value.
 
 ### What are the cons of using Custom XML?
 **Not required to read for modules**
