@@ -10,7 +10,7 @@
 See [ModCore](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/ModCore) for the parameters in the root table of the xml.
 
 #### `<ModuleName name _force_search ... />`
-Most modules will use [ModuleBase](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/ModuleBase) as a base so all values and functions this has the other modules will have. You should read this before dealing with other modules.
+Most modules will use [ModuleBase](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/ModuleBase) as a base so all values and functions this has, the other modules will have. You should read this before dealing with other modules.
 
 * `ModuleName` The registered key of the module or the name of the class
 * `_force_search` Bool that determines if the global table should be searched to find the class with the name `ModuleName` if that name was not registered with BeardLib.
