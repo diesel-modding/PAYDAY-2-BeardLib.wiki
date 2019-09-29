@@ -98,7 +98,7 @@ After cleanup, it will look like this:
 You can use the shallow parameter to limit the cleanup only to the table that was provided and not sub tables.
 # Generic XML
 At first it may seem like "generic" type of XML. But no, this is a special type where every meta of a node is called "entry" and you define the meta (metatable value) alone. There's also data for indices and keys separately. Overall, this is better for more sensitive data (like mission files). See the cons of custom xml to understand. As this format doesn't have them.
-However, unlike Custom XML or XML itself even, this format is not meant for writing and only for quick data editing. Mostly because you need to change indices and such which can a lot of work.
+However, unlike Custom XML or XML itself even, this format is not meant for writing and only for quick data editing. Mostly because you need to change indices and such which can be a lot of work.
 
 # Binary
 Essentially compiled data that once read in the game's code can be converted into a simple Lua table.
