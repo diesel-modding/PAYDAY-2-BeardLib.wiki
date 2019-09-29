@@ -18,6 +18,8 @@ Most modules will use [ModuleBase](https://github.com/GreatBigBushyBeard/PAYDAY-
 
 If you would like to see a full example see: [mod template](https://github.com/ModWorkshop/BeardLib-Templates/tree/master/BLT-Template)
 
+It's recommended to read this if you are going to deal with scriptdata/XML files
+
 ## Available Modules
 * [AddFilesModule](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/AddFilesModule)
 * [ClassesModule](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/ClassesModule)
