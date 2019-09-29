@@ -16,7 +16,7 @@ Most modules will use [ModuleBase](https://github.com/GreatBigBushyBeard/PAYDAY-
 * `_force_search` Bool that determines if the global table should be searched to find the class with the name `ModuleName` if that name was not registered with BeardLib.
 
 
-If you would like to see a full example see: [mod template](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/tree/master/mods/BeardLib/Examples/Mod%20template)
+If you would like to see a full example see: [mod template](https://github.com/ModWorkshop/BeardLib-Templates/tree/master/BLT-Template)
 
 ## Available Modules
 * [AddFilesModule](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/AddFilesModule)
