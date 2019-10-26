@@ -44,6 +44,14 @@ The `name`, `desc`, `icon` and `banner` options are optional.
 |reward_amount|Integer|Has to be an integer that defines how much of `xp`, `cc`, `cash`, or `offshore` the player is going to receive.|
 |hidden_achievement|Boolean|Hides the details of the achievement such as the description, objective, icon and rank. Once unlocked, the details will appear.|
 
+## Example
+```xml
+<Achievements id="test_package" icon="guis/tamamo">
+        <achievement id="something" rank="2" name_id="third_ach_test_name" icon="guis/tamamo"/>
+        <achievement id="another_blablabla" rank="3"/>
+        <achievement id="fourth_new_achievement" rank="4"/>
+</Achievements>
+```
 
 ## CustomAchievementManager - Functions
 |Function|Description|
