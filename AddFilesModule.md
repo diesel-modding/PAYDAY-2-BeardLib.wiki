@@ -168,9 +168,11 @@ Now for the structure and explanation on values.
 </auto_generate>
 ```
 
-### `<auto_generate file directory full_directory ...>`
+### `<auto_generate file directory full_directory dev ...>`
 |Parameter|Type|Description|
 |--|--|--|
+|file|String|Path to the file that will be auto generated. Defaults to gen_add.xml (Do not confuse with add.xml. gen_add.xml is loaded by the module not framework)|
+|dev|Boolean|Currently used to auto generate regardless if the file exists. Will most likely requre developer mode to be on in the future.|
 |directory|String|directory/path relative to the mods directory which contains all files to be added|
 |full_directory|String|Allows you to define a full directory instead of a directory that is relative to the mod's path|
 
