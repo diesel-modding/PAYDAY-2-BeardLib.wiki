@@ -1,5 +1,5 @@
 # Module Definition
-Updated for version 3.38.
+Updated for version 4.0.
 
 The module inherits [BasicModuleBase](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/BasicModuleBase). 
 All parameters and functions of this class are inherited by the module.
@@ -139,6 +139,55 @@ If we were to use unit_tex it would add material_config too and textures which w
 The parameters these nodes accept are: `path`, `full_path`, `file_path`, and `auto_cp` (custom_cp only working in unit_x of course).
 
 Possibly in the future this list may expand. It's also possible that a feature will be added to add shortcuts.
+
+## Auto Generation
+Introduced in 4.0.
+
+A step up to shortcuts; now you can forget about adding entries every time.
+
+**Warning:** it's currently being tested and some things may not work as intended.
+
+To use this in the most simple way, you just need to add `auto_generated = "true"` to the AddFiles config.
+
+Need more options? Remove that auto_generated value and convert it:
+
+```xml
+<auto_generate>
+</auto_generate>
+```
+
+
+### XML Structure: 
+Now for the structure and explanation on values.
+
+```xml
+<auto_generate file directory full_directory ...>
+    <ignore_paths></ignore_paths>
+    <ignore_types></ignore_types>
+    <ignore_patterns></ignore_patterns>
+</auto_generate>
+```
+
+### `<auto_generate file directory full_directory ...>`
+|Parameter|Type|Description|
+|--|--|--|
+|directory|String|directory/path relative to the mods directory which contains all files to be added|
+|full_directory|String|Allows you to define a full directory instead of a directory that is relative to the mod's path|
+
+### `<ignore_paths>`
+To ignore a path, simply add inside of this `<value_node value="path/to/ignored/file">`
+This ignores a path without the extension.
+
+### `<ignore_types>`
+To ignore a type, simply add inside of this `<value_node value="font">`
+This ignores an extension.
+
+### `ignore_patterns`
+To ignore via a pattern. This checks the actual file path of the file.
+You can use it to get rid of a file with its extension.
+It checks if the path contains the pattern not equals to.
+
+Additionally, the 'pattern' name comes from its ability to use lua patterns, read [here](https://www.lua.org/pil/20.2.html) to utilize them
 
 
 ## Functions
