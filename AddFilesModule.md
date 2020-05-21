@@ -185,7 +185,8 @@ To ignore a type, simply add inside of this `<value_node value="font">`
 This ignores an extension.
 
 ### `ignore_patterns`
-To ignore via a pattern. This checks the actual file path of the file.
+To ignore via a pattern. Simply add inside of this `<value_node value="_grip">`.
+This checks the actual file path of the file.
 You can use it to get rid of a file with its extension.
 It checks if the path contains the pattern not equals to.
 
