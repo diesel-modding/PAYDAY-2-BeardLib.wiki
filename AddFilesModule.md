@@ -186,6 +186,9 @@ Now for the structure and how to do some things.
 
 ### `<auto_generate ...>`
 Uses the same parameters as `<AddFiles>`. It will inherit the top AddFiles's values.
+|Parameter|Type|Description|
+|--|--|--|
+file|String|Path to the file that will be auto generated. Defaults to gen_add.xml (Do not confuse with add.xml. gen_add.xml is loaded by the module not framework).
 
 ### `<ignore>`
 Let's you ignore files using: paths, types and patterns.
