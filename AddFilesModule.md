@@ -223,7 +223,7 @@ This will ignore all files that match this pattern. If you want to specify a typ
     <unit pattern="_barrel"/>
 </ignore>
 ```
-Remember! This uses lua patterns so you must be aware of the magic characters. The following characters must be escaped if you want to use them normally: `+, -, % and .` Escape them by placing a `%` before them. Generally, these shouldn't be used in file/folder names.
+Remember! This uses lua patterns so you must be aware of the magic characters. The following characters must be escaped if you want to use them normally: `+, -, . and %`. Escape them by placing a `%` before them. Generally, these shouldn't be used in file/folder names.
 
 ### `<set>`
 Uses similar syntax to ignore. So read that first.
