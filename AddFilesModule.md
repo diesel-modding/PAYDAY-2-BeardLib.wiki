@@ -147,51 +147,119 @@ A step up to shortcuts; now you can forget about adding entries every time.
 
 **Warning:** it's currently being tested and some things may not work as intended.
 
-To use this in the most simple way, you just need to add `auto_generated = "true"` to the AddFiles config.
+To use this in the most simple way, you just need to add `auto_generated="true"` to the AddFiles config.
 
-Need more options? Remove that auto_generated value and convert it:
+This will auto generate an xml which by default will be named `gen_add.xml`. 
+The file will be generated once and that's it. 
+
+If you want to have it generate every reload, go to the your mod's settings in the BeardLib Mods Manager and enable "Develop Mode". This will tell BeardLib that the mod is being developed and it should auto generate it every reload.
+
+Need more options? Remove that auto_generate value and convert it to:
 
 ```xml
 <auto_generate>
 </auto_generate>
 ```
 
-
 ### XML Structure: 
-Now for the structure and explanation on values.
+Now for the structure and how to do some things.
 
 ```xml
-<auto_generate file directory full_directory ...>
-    <ignore_paths></ignore_paths>
-    <ignore_types></ignore_types>
-    <ignore_patterns></ignore_patterns>
-</auto_generate>
+<AddFiles directory="assets">
+    <auto_generate ...>
+        <ignore>
+            <unit/> <!--Ignores type unit-->
+            <unit path/> <!--Ignores path + unit -->
+            <table path/> <!--Ignores path -->
+            <table pattern/> <!--Ignores all files matching the pattern -->
+        </ignore>
+        <set>
+            <unit .../> <!--Set any unit-->
+            <unit path .../> <!--Set unit with path-->
+            <table path .../> <!--Set any file equal to that path-->
+            <table .../> <!--Set any file-->
+            <table pattern .../> <!--Set any file matching the pattern-->
+        </set>
+    </auto_generate>
+</AddFiles>
 ```
 
-### `<auto_generate file directory full_directory dev ...>`
-|Parameter|Type|Description|
-|--|--|--|
-|file|String|Path to the file that will be auto generated. Defaults to gen_add.xml (Do not confuse with add.xml. gen_add.xml is loaded by the module not framework)|
-|dev|Boolean|Currently used to auto generate regardless if the file exists. Will most likely require developer mode to be on in the future.|
-|directory|String|directory/path relative to the mods directory which contains all files to be added|
-|full_directory|String|Allows you to define a full directory instead of a directory that is relative to the mod's path|
+### `<auto_generate ...>`
+Uses the same parameters as `<AddFiles>`. It will inherit the top AddFiles's values.
 
-### `<ignore_paths>`
-To ignore a path, simply add inside of this `<value_node value="path/to/ignored/file">`
-This ignores a path without the extension.
+### `<ignore>`
+Let's you ignore files using: paths, types and patterns.
+#### To ignore a type, simply write:
+```xml
+<ignore>
+    <unit/>
+</ignore>
+```
+#### To ignore a path, write:
+```xml
+<ignore>
+    <table path="path/to/file"/>
+</ignore>
+```
+This will ignore all paths that equal to "path/to/file"
+#### To ignore a path AND type, write:
+```xml
+<ignore>
+    <unit path="path/to/file"/>
+</ignore>
+```
+This will ignore a unit with the path "path/to/file"
+#### Patterns
+Patterns let you ignore multiple files that match the pattern you write. This utilizes lua patterns (which you can read in [here](https://www.lua.org/pil/20.2.html) about).
+Let's see an example:
+```xml
+<ignore>
+    <table pattern="_barrel"/>
+</ignore>
+```
+This will ignore all files that match this pattern. If you want to specify a type you'd write it like this:
+```xml
+<ignore>
+    <unit pattern="_barrel"/>
+</ignore>
+```
+Remember! This uses lua patterns so you must be aware of the magic characters. The following characters must be escaped if you want to use them normally: `+, -, % and .` Escape them by placing a `%` before them. Generally, these shouldn't be used in file/folder names.
 
-### `<ignore_types>`
-To ignore a type, simply add inside of this `<value_node value="font">`
-This ignores an extension.
+### `<set>`
+Uses similar syntax to ignore. So read that first.
 
-### `ignore_patterns`
-To ignore via a pattern. Simply add inside of this `<value_node value="_grip">`.
-This checks the actual file path of the file.
-You can use it to get rid of a file with its extension.
-It checks if the path contains the pattern not equals to.
+Not everything can be automated. And so, sometimes we need to set values for some files.
 
-Additionally, the 'pattern' name comes from its ability to use lua patterns, read [here](https://www.lua.org/pil/20.2.html) to utilize them
-
+#### Let's say you want to set load for all units:
+```xml
+<set>
+    <unit load="true"/>
+</set>
+```
+#### What about a specific unit?
+```xml
+<set>
+    <unit path="path/to/unit" load="true"/>
+</set>
+```
+#### Multiple values and setting them for all paths that equal:
+```xml
+<set>
+    <table path="path/to/unit" unload="true" load="true"/>
+</set>
+```
+#### And of course, patterns:
+```xml
+<ignore>
+    <table pattern="_barrel" load="true"/>
+</ignore>
+```
+Or a unit with patterns:
+```xml
+<ignore>
+    <unit pattern="_barrel" auto_cp="true"/>
+</ignore>
+```
 
 ## Functions
 |Function|Description|
