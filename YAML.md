@@ -4,6 +4,7 @@ Updated for version 4.0.
 *Added in version 4.0*
 
 A class used to parse YAML strings into tables. Great for localization (compared to JSON).
+
 Taken from https://github.com/exosite/lua-yaml
 The code is sligthly modified but generally function names are the same.
 
