@@ -1,4 +1,4 @@
-Updated for version 3.38.
+Updated for version 4.0.
 # BeardLib class
 Contains a few useful functions.
 
