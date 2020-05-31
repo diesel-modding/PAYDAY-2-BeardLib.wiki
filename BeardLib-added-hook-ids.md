@@ -1,7 +1,7 @@
-Updated for version 3.38.
+Updated for version 4.0.
 
 # Hooks IDs
-Essentially these are hooks added by [Hooks:Register](https://payday-2-blt-docs.readthedocs.io/en/latest/lua/hooks/#hooksregisterhook-hook_id) which can be used [Hooks:Add](https://payday-2-blt-docs.readthedocs.io/en/latest/lua/hooks/#hooksaddhook-hook_id-id-func).
+Essentially these are hooks added by Beardlib using [Hooks:Register](https://payday-2-blt-docs.readthedocs.io/en/latest/lua/hooks/#hooksregisterhook-hook_id) which can be used [Hooks:Add](https://payday-2-blt-docs.readthedocs.io/en/latest/lua/hooks/#hooksaddhook-hook_id-id-func).
 
 |Hook ID|Description|
 |--|--|
@@ -20,3 +20,5 @@ Essentially these are hooks added by [Hooks:Register](https://payday-2-blt-docs.
 |SetupInitManagers|Called after `Setup:init_managers` gets one parameter which is the self of Setup|
 |BeardLibCreateCustomProjectiles|Called after `BeardLibAddCustomWeaponModsToWeapons`. Was supposed to be used by the projectile module (An unstable module!)|
 |BeardLibPostCreateCustomProjectiles|Called after the initialization of WeaponTweakData. Was supposed to be used by the projectile module (An unstable module!)|
+|BeardLibPreInit|Called right before BeardLib gets initialized|
+|BeardLibPostInit|Called right after BeardLib gets initialized|
