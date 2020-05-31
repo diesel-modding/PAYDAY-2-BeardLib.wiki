@@ -63,6 +63,12 @@ Inherits BaseFramework and does the following things:
 Sets `_directory` to "Maps"
 Sets `_ignored_folders` to {"backups", "prefabs"} to ignore the default editor folders|
 
+# Modules of interest
+* [ContactModule](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/ContactModule)
+* [LevelModule](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/LevelModule)
+* [NarrativeModule](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/NarrativeModule)
+* [LocalizationModule](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/LocalizationModule)
+
 ## Functions
 |Function|Description|
 |--|--|
