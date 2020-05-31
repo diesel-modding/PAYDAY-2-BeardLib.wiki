@@ -1,6 +1,10 @@
-Updated for version 3.38.
+Updated for version 4.0.
+
 To understand how some functions work here read about [AddFilesModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/AddFilesModule)
-# CustomPackageManager class
+# BeardLibPackageManager class
+Used to be called CustomPackageManager.
+
+Access it using BeardLib.Managers.Package
 
 ## Variables
 |Function|Description|
@@ -16,7 +20,7 @@ To understand how some functions work here read about [AddFilesModule](https://g
 ### Get
 |Function|Return Type|Description|
 |--|--|--|
-|RegisterPackage(String id, String directory, Table config)|Boolean|Registers a package to be loaded using `PackageManager:load` or `CustomPackageManager:Load`. `id` is the ID (think of the "path" for normal package), `directory` the directory for the assets. Usually ModPath + "/assets" or "/Assets" the files inside the game will have the path *after* the defined directory, `config` is the package config. Almost identical to [AddFilesModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/AddFilesModule). And yes, this means that the config uses _meta values to know what file type is each table. It is recommended to use [PackageModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/PackageModule) to add custom packages|
+|RegisterPackage(String id, String directory, Table config)|Boolean|Registers a package to be loaded using `PackageManager:load` or `BeardLib.Managers.Package:Load`. `id` is the ID (think of the "path" for normal package), `directory` the directory for the assets. Usually ModPath + "/assets" or "/Assets" the files inside the game will have the path *after* the defined directory, `config` is the package config. Almost identical to [AddFilesModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/AddFilesModule). And yes, this means that the config uses _meta values to know what file type is each table. It is recommended to use [PackageModule](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/PackageModule) to add custom packages|
 |LoadPackage(String id)|Boolean|Loads a custom package. `id` is the id of the package|
 |UnloadPackage(String id)|Boolean|Unloads a custom package|
 |PackageLoaded(String id)|Boolean|Returns a boolean determining if the package is loaded|
