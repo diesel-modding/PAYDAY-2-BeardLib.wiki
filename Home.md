@@ -25,6 +25,7 @@ Welcome to the PAYDAY-2 BeardLib wiki!
 * [MenuHelperPlus](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuHelperPlus)
 * [table](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/table)
 * [Sync](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/SyncUtils)
+* [YAML](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/YAML)
 
 # Miscellaneous
 * [BeardLib Class](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/BeardLib-Class)
