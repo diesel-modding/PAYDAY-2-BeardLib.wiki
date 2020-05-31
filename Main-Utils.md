@@ -41,6 +41,7 @@ This class uses periods and not a colon for function calls; so you'd call it lik
 |--|--|--|
 |NotNil(...)|Any|Checks every value in parameters and returns the first value it finds that isn't null. Returns the null if no value was found. Useful when you want to differentiate between false and null|
 |type_name(Any value)|String|The same as CoreClass.type_name which returns the type of an object. But, adds support for tables that have `type_name` value in them (like MenuUI items). Which lets us differentiate between different tables|
+|CRC32Hash(String str)|Creates a CRC32 hash of a string. Good if you need something shorter than a Idstring key|
 
 # Examples
 
