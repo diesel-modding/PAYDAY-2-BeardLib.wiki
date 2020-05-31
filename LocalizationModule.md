@@ -1,4 +1,4 @@
-Updated for version 3.37.
+Updated for version 4.0.
 
 # Module Definition
 
@@ -26,7 +26,7 @@ The name of the module you use as the meta of the module definition is 'Localiza
 |Parameter|Type|Description|
 |--|--|--|
 |localization|String|The meta. Can be either `localization` or `loc`|
-|file|String|File name of the localization file relative to the ModPath (And `directory` if specified)|
+|file|String|File name of the localization file relative to the ModPath (And `directory` if specified). The file can be a json file or a YAML file (extension must end with .yaml to use YAML)|
 |language|String|Representation of the language that this localization file is for. Languages that are supported in the game already. Or were added through modding like Korean|
 
 ## Example
