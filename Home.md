@@ -8,19 +8,23 @@ Welcome to the PAYDAY-2 BeardLib wiki!
 
 [BeardLib Summary & FAQ](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/What-is-BeardLib)
 
-# Lua Classes
+# Managers
+* [BeardLibFileManager](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/BeardLibFileManager)
+* [BeardLibPackageManager](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/BeardLibPackageManager)
+
+# Utilities
+* [MenuHelperPlus](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/MenuHelperPlus/)
+* [Main Utils](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/Main-Utils)
+
+# Miscellaneous
 * [BeardLib Class](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/BeardLib-Class)
 * [ModCore](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/ModCore)
 * [ModuleBase](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/ModuleBase)
-* [MenuHelperPlus](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/MenuHelperPlus/)
-* [MapFramework](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/MapFramework)
-* [MenuUI](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/MenuUI)
-* [FileManager](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/FileManager)
-* [CustomPackageManager](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/CustomPackageManager)
-
-# Miscellaneous
-* [Main Utils](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/Main-Utils)
 * [Modules](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/Module-Config)
+* [MenuUI](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/MenuUI)
 * [Adding Files!](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/Adding-Files)
 * [Hook IDs](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/BeardLib-added-hook-ids)
 * [Scriptdata](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/ScriptData)
+
+# Frameworks
+* [MapFramework](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/MapFramework)
