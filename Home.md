@@ -13,8 +13,18 @@ Welcome to the PAYDAY-2 BeardLib wiki!
 * [BeardLibPackageManager](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/BeardLibPackageManager)
 
 # Utilities
-* [MenuHelperPlus](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/MenuHelperPlus/)
-* [Main Utils](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/Main-Utils)
+* [Main Utils](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/Main-Utils)
+* [FileIO](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/FileIO)
+* [Hooks](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/Hooks)
+* [Math](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/math)
+* [Path](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/Path)
+* [Input](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/BeardLib.Utils.Input)
+* [XML](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/BeardLib.Utils.XML)
+* [String](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/String)
+* [TweakDataHelper](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/TweakDataHelper)
+* [MenuHelperPlus](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/MenuHelperPlus)
+* [table](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/table)
+* [Sync](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/SyncUtils)
 
 # Miscellaneous
 * [BeardLib Class](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/BeardLib-Class)
