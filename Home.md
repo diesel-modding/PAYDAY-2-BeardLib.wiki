@@ -37,4 +37,6 @@ Welcome to the PAYDAY-2 BeardLib wiki!
 * [Scriptdata](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/ScriptData)
 
 # Frameworks
-* [MapFramework](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/MapFramework)
+* [Base](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/Frameworks#frameworkbase)
+* [Map](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/Frameworks#mapframework)
+* [Add](https://github.com/simon-wh/PAYDAY-2-BeardLib/wiki/Frameworks#addframework)
