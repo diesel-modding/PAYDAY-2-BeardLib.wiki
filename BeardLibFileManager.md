@@ -1,6 +1,9 @@
-Updated for version 3.38.
-# FileManager class
- 
+Updated for version 4.0.
+# BeardLibFileManager class
+*Used to be called FileManager*
+
+Access it via BeardLib.Managers.File
+
 ## Functions
 
 |Function|Description|
