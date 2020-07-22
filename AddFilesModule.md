@@ -147,7 +147,7 @@ A step up to shortcuts; now you can forget about adding entries every time.
 
 **Warning:** it's currently being tested and some things may not work as intended.
 
-To use this in the most simple way, you just need to add `auto_generated="true"` to the AddFiles config.
+To use this in the most simple way, you just need to add `auto_generate="true"` to the AddFiles config.
 
 This will auto generate an xml which by default will be named `gen_add.xml`. 
 The file will be generated once and that's it. 
