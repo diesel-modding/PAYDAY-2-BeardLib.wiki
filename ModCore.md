@@ -69,4 +69,4 @@ Just create the functions in the class inside core_class.
 You can have BeardLib automatically load the mod icon and set it for you. Just create an icon.png in the root of your mod.
 
 # Template
-Download template here: https://github.com/Luffyyy/BeardLib-Templates/BLT%20Mod%20template
+Download template here: https://github.com/Luffyyy/BeardLib-Templates/tree/master/BLT-Template
