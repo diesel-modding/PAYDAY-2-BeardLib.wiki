@@ -28,15 +28,17 @@ The name of the module you use as the meta of the module definition is 'AssetUpd
 |id|String/Number|The id of the mod on the server|
 |provider|String|The provider of updates for the mod/assets. Currently implemented: `modworkshop`, `Paydaymods` and `Payday2Concepts`|
 |install_directory|String|The directory that contains the folder for the mod|
-|use_local_path|Boolean|(defaults to true) Determines if the folder of the mod should be used as the folder that is being updated|
-|use_local_dir|Boolean|(defaults to true) Determines if the location of the mod should be used as the installation directory|
+|use_local_path|Boolean|(Defaults to true) Determines if the folder of the mod should be used as the folder that is being updated|
+|use_local_dir|Boolean|(Defaults to true) Determines if the location of the mod should be used as the installation directory|
 |folder_name|String/Table|the folder name(s) that are being updated|
-|version|String/Number|(optional) The current version of the mod. Every time you update the mod, you should increase the version number. For example, from 1.11 to 1.12, just make sure the number is larger than the older one. Generally, you can use any string or number you want for updates. Version check for Modworkshop only checks if the version equals to the curent version and not if it's lower|
-|version_file|String|(optional) The version file which is used to determine the current version of the mod. Defaults to InstallDirectory/FirstFolderName/version.txt. To assign this you can do it as just a path relative to the InstallDirectory|
+|version|String/Number|(Optional) The current version of the mod. Every time you update the mod, you should increase the version number. For example, from 1.11 to 1.12, just make sure the number is larger than the older one. Generally, you can use any string or number you want for updates. Version check for Modworkshop only checks if the version equals to the curent version and not if it's lower|
+|version_file|String|(Optional) The version file which is used to determine the current version of the mod. Defaults to InstallDirectory/FirstFolderName/version.txt. To assign this you can do it as just a path relative to the InstallDirectory|
 |important|Boolean|If set to true, every time the mod will receive an update, the game will notify the user with a dialog (By default, the update will show up in the updates counter in the main menu without notifying the user directly). Use it only if updating the mod is crucial (For example, BeardLib updates are important)|
-|is_standalone|Boolean|(defaults to true) Mostly used for custom maps. Where users can download them by joining a game. However, this shouldn't apply to all maps due to some maps needing assets/code which means the map cannot run without these important assets/code. Setting `is_standalone` to false will disable it. And, users will simply disconnect from the server if they don't have the map|
-|download_url|String|Download URL of the mod/assets. **Used only by custom map downloaders! Use it only when the provider you have is not part of BeardLib and you wish the map to be downloadable through the game**| 
+|is_standalone|Boolean|(Defaults to true) Mostly used for custom maps. Where users can download them by joining a game. However, this shouldn't apply to all maps due to some maps needing assets/code which means the map cannot run without these important assets/code. Setting `is_standalone` to false will disable it. And, users will simply disconnect from the server if they don't have the map|
+|dont_delete|Boolean|(Defaults to false)  Doesn't delete the mod folder when updating. This is useful if your mod contains things users might want to change and you don't wish for that content to be deleted each update|
+***
 
+|dont_delete|Boolean||
 ## Example
 
 This example is what you would put inside your main node within your [mod config](https://github.com/GreatBigBushyBeard/PAYDAY-2-BeardLib/wiki/Module-Config)
